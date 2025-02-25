@@ -1,0 +1,67 @@
+import Hero from "@/layout/home/hero/Hero";
+import Instructor from "./Insturctor";
+import "./Style.css";
+import Footer from "@/layout/home/footer/Footer";
+
+
+const instructors = [
+    {   id: 1,
+        name: "Manideep",
+        role: "Marketing Instructor",
+        image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2021/03/instructor-02-free-img.jpg",
+        description: "Experienced marketing instructor with a passion for teaching."
+    },
+    {    id: 2,
+        name: "Rajashekar",
+        role: "Marketing Instructor",
+        image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2020/02/instructor-04-free-img.jpg",
+        description: "Expert in digital marketing and social media strategies."
+    },
+    {    id: 3,
+        name: "Rajashekar",
+        role: "Marketing Instructor",
+        image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2020/02/instructor-03-free-img.jpg",
+        description: "Specializes in content marketing and brand management."
+    },
+]
+
+export default function Instructors() {
+    return (
+      <div className='bodyContainer'>
+        <Hero />
+        <div className="relative bg-teal-600 bg-opacity-80">
+          <div className="relative max-w-7xl mx-auto px-6 pt-32 pb-32 ">
+            <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
+            Instructors
+            </h1>
+            <p className=" text-white/90 mb-12 max-w-2xl">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+            </p>
+          </div>
+          <div className="absolute bottom-0 left-0 right-0 ">
+            <svg className="fill-gray-50" viewBox="0 -2 1439 120" xmlns="http://www.w3.org/2000/svg">
+              <path d="M0 120L48 105C96 90 192 60 288 47.5C384 35 480 40 576 55C672 70 768 95 864 100C960 105 1056 90 1152 75C1248 60 1344 45 1392 37.5L1440 30V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0Z"/>
+            </svg>
+          </div>
+        </div>
+        <div className="relative grid lg:grid-cols-12 bg-white pt-3">
+          <div className="col-span-3 flex flex-col justify-center ps-20 pe-20">
+          <p className=" text-md font-bold">Teacher With Vision</p>
+          <h1 className="text-2xl font-bold mt-3">Our Instructors</h1>
+          </div>
+          <div className=" ps-20 pe-20 pb-20 col-span-7">
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
+              sed do eiusmod tempor 
+              incididunt ut labore et dolore magna aliqua. 
+              Ut enim ad minim.</p>
+          </div>
+        </div>
+        <div className="grid md:grid-cols-12 mx-auto ps-10 gap-4 pe-10 bg-white">
+          {instructors.map((instructor) => (
+              <Instructor key={instructor.id} details={instructor}/>
+          ))}
+        </div>
+        <div><Footer/></div>
+      </div>
+    );
+  }

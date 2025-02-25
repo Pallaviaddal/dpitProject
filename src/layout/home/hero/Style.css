@@ -1,0 +1,5 @@
+.bg-container{
+    background-color: rgba(0, 121, 145, 0.5);
+    height: 90vh;
+    border-bottom-right-radius: 150px;
+}

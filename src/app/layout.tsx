@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Open_Sans, Poppins } from "next/font/google";
 import "./globals.css";
 
+
 const poppins = Poppins({
   subsets: ["latin"],
   variable: "--font-poppins",
@@ -21,16 +22,18 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({
-  children,
+  children
 }: Readonly<{
   children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
+      
       <body
         className={`${poppins.variable} ${openSans.variable} bg-[#ffffff] font-openSans antialiased`}
       >
         {children}
+    
       </body>
     </html>
   );
