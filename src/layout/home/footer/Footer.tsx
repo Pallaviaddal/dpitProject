@@ -4,7 +4,7 @@ import * as React from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
-import { Facebook, Instagram, Linkedin, Send, Twitter } from "lucide-react";
+import { Facebook, Instagram, Linkedin, Send, Twitter,PhoneCall, Youtube } from "lucide-react";
 import Link from "next/link";
 
 const Footer = () => {
@@ -37,16 +37,16 @@ const Footer = () => {
           <div>
             <h3 className="mb-4 text-lg font-semibold">Quick Links</h3>
             <nav className="space-y-2 text-sm">
-              <Link href="#" className="block transition-colors hover:text-primary">
+              <Link href="/" className="block transition-colors hover:text-primary">
                 Home
               </Link>
-              <Link href="#" className="block transition-colors hover:text-primary">
+              <Link href="/about" className="block transition-colors hover:text-primary">
                 About Us
               </Link>
-              <Link href="#" className="block transition-colors hover:text-primary">
+              <Link href="/courses" className="block transition-colors hover:text-primary">
                 Courses
               </Link>
-              <Link href="#" className="block transition-colors hover:text-primary">
+              <Link href="/contact" className="block transition-colors hover:text-primary">
                 Contact
               </Link>
             </nav>
@@ -60,7 +60,7 @@ const Footer = () => {
                 500060
               </p>
               <p>
-                Phone: <a href="tel:+918309048425 ">+91 8309048425 </a>
+                Phone: <a href="tel:+918309048425">+91 8309048425 </a>
               </p>
               <p>
                 Email: <a href="mailto:info@datapulseinfotech.com">info@datapulseinfotech.com</a>
@@ -73,23 +73,10 @@ const Footer = () => {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Button variant="outline" size="icon" className="rounded-full">
-                      <Facebook className="h-4 w-4" />
-                      <span className="sr-only">Facebook</span>
-                    </Button>
-                  </TooltipTrigger>
-                  <TooltipContent>
-                    <p>Follow us on Facebook</p>
-                  </TooltipContent>
-                </Tooltip>
-              </TooltipProvider>
-              <TooltipProvider>
-                <Tooltip>
-                  <TooltipTrigger asChild>
-                    <Button variant="outline" size="icon" className="rounded-full">
+                    <Link href="https://x.com/datapulse2050"  className="rounded-full p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
                       <Twitter className="h-4 w-4" />
                       <span className="sr-only">Twitter</span>
-                    </Button>
+                    </Link>
                   </TooltipTrigger>
                   <TooltipContent>
                     <p>Follow us on Twitter</p>
@@ -99,10 +86,10 @@ const Footer = () => {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Button variant="outline" size="icon" className="rounded-full">
+                    <Link href="https://www.instagram.com/datapulse52/profilecard/?igsh=MWlxem1vZzFlaDg2YQ==" className="rounded-full p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
                       <Instagram className="h-4 w-4" />
                       <span className="sr-only">Instagram</span>
-                    </Button>
+                    </Link>
                   </TooltipTrigger>
                   <TooltipContent>
                     <p>Follow us on Instagram</p>
@@ -112,10 +99,36 @@ const Footer = () => {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Button variant="outline" size="icon" className="rounded-full">
+                    <Link href="https://www.linkedin.com/groups/14589161/" className="rounded-full p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
                       <Linkedin className="h-4 w-4" />
                       <span className="sr-only">LinkedIn</span>
-                    </Button>
+                    </Link>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    <p>Connect with us on LinkedIn</p>
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Link href="https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy" className="rounded-full p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                      <PhoneCall className="h-4 w-4" />
+                      <span className="sr-only">LinkedIn</span>
+                    </Link>
+                  </TooltipTrigger>
+                  <TooltipContent>
+                    <p>Connect with us on LinkedIn</p>
+                  </TooltipContent>
+                </Tooltip>
+              </TooltipProvider>
+              <TooltipProvider>
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Link href="https://m.youtube.com/channel/UCxYAfQ3kuwPpjurHSIpAb1Q" className="rounded-full p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                      <Youtube className="h-4 w-4" />
+                      <span className="sr-only">LinkedIn</span>
+                    </Link>
                   </TooltipTrigger>
                   <TooltipContent>
                     <p>Connect with us on LinkedIn</p>
@@ -129,17 +142,7 @@ const Footer = () => {
           <p className="text-sm text-muted-foreground">
             Copyright ©2025 Datapulseinfotech. All rights reserved.
           </p>
-          <nav className="flex gap-4 text-sm">
-            <a href="#" className="transition-colors hover:text-primary">
-              Privacy Policy
-            </a>
-            <a href="#" className="transition-colors hover:text-primary">
-              Terms of Service
-            </a>
-            <a href="#" className="transition-colors hover:text-primary">
-              Cookie Settings
-            </a>
-          </nav>
+          <p className="text-sm text-muted-foreground">Powered by Online Courses</p>
         </div>
       </div>
     </footer>

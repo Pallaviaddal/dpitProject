@@ -42,7 +42,7 @@ const Testimonials = () => {
           {testimonialsData
             .slice(0, showAll ? undefined : maxDisplayed)
             .map((testimonial, index) => (
-              <Card key={index} className="w-80 h-auto mb-5 p-5 relative bg-card hover:bg-pink-200 shadow-pink-900/50 border-border">
+              <Card key={index} className="w-80 h-auto mb-5 p-5 relative bg-card hover:bg-green-200 shadow-green-900/50 border-border">
                 <div className="flex items-center">
                   <Image
                     src={testimonial.image}

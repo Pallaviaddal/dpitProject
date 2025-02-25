@@ -2,11 +2,12 @@ import CourseCard1 from "@/components/course-card/CourseCard1";
 import { Button } from "@/components/ui/button";
 import courses from "@/lib/content/courses";
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 import React from "react";
 
 const Courses = () => {
   return (
-    <div className="container max-w-7xl mx-auto">
+    <div className="relative bg-gray-50">
       <section className="py-24">
         <div className="container mx-auto px-4">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-start">
@@ -17,20 +18,20 @@ const Courses = () => {
               </h3>
             </div>
             <div className="space-y-6">
-              <p className="text text-muted-foreground leading-relaxed">
+              <p className="text text-muted-foreground  leading-relaxed">
                 Discover our curated selection of courses designed to elevate your skills and
                 advance your career. From cutting-edge technology to timeless business strategies,
                 our expert-led programs offer practical knowledge and hands-on experience to help
                 you thrive in today&apos;s competitive landscape.
               </p>
-              <Button size="lg" className="group">
+              <Link href="/courses" className="group  flex flex-row bg-black w-48 text-white px-6 py-2 rounded-full  transition-colors duration-200">
                 View All Courses
-                <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </Button>
+                <ArrowRight className="ml-2 mt-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
+              </Link>
             </div>
           </div>
         </div>
-        <div className="flex gap-5 justify-between pt-24">
+        <div className="pt-24 ps-10 pe-10 grid gap-12 lg:grid-cols-3 lg:gap-16">
           {courses.map((course) => (
             <CourseCard1 key={course.id} {...course} />
           ))}

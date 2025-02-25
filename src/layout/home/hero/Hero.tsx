@@ -1,43 +1,94 @@
-import React from "react";
+'use client';
+import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import HeroSlider from "./HeroSlider";
+
+import { Menu, X } from 'lucide-react';
 
 const Hero = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const navItems = [
+    { name: 'Home', href: '/' },
+    { name: 'Courses', href: '/courses' },
+    { name: 'About Us', href: '/about' },
+    { name: 'Instructors', href: '/instructors' },
+    { name: 'Contact', href: '/contact' },
+  ];
   return (
-    <div>
-      <div className="px-10 flex items-center justify-between border-b bg-white">
-        <div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img width={"200"} src="/assets/logo.jpeg" alt="Data pulse info tech logo" />
-        </div>
-        <div>
-          <nav>
-            <ul className="flex gap-10 text-sm font-medium">
-              <li>
-                <Link href="">Home</Link>
-              </li>
-              <li>
-                <Link href="">About Us</Link>
-              </li>
-              <li>
-                <Link href="">Our Courses</Link>
-              </li>
-              <li>
-                <Link href="">Enquiry</Link>
-              </li>
-              <li>
-                <Link href="">Contact Us</Link>
-              </li>
-            </ul>
+    <>
+      <div className=" ">
+          <nav className="flex items-center justify-between w-full z-50 transition-all duration-300 py-4 px-20 bg-teal-600   bg-opacity-80 ">
+            <div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <Link href={"/"}><img width={"200"} src="https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png" alt="Data pulse info tech logo" /></Link>
+            </div>
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <div className="flex justify-between h-16">
+                {/* Desktop Navigation */}
+                <div className="hidden md:flex gap-2 ps-20 items-center space-x-8">
+                  {navItems.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="text-gray-700  hover:text-primary transition-colors duration-200 font-medium"
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
+                  <Link
+                    href="/get-started"
+                    className=" bg-orange-500 hover:bg-teal-600 px-6 py-2 rounded-full  transition-colors duration-200"
+                  >
+                    START LEARNING
+                  </Link>
+                </div>
+
+                {/* Mobile menu button */}
+                <div className="md:hidden flex items-center">
+                  <button
+                    onClick={() => setIsMenuOpen(!isMenuOpen)}
+                    className="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-gray-900 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary"
+                  >
+                    <span className="sr-only">Open main menu</span>
+                    {isMenuOpen ? (
+                      <X className="block h-6 w-6" />
+                    ) : (
+                      <Menu className="block h-6 w-6" />
+                    )}
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            {/* Mobile menu */}
+            {isMenuOpen && (
+              <div className="md:hidden">
+                <div className="px-2 pt-2 pb-3 space-y-2 sm:px-3">
+                  {navItems.map((item) => (
+                    <Link
+                      key={item.name}
+                      href={item.href}
+                      className="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
+                      onClick={() => setIsMenuOpen(false)}
+                    >
+                      {item.name}
+                    </Link>
+                  ))}
+                  <Link
+                    href="/get-started"
+                    className="block px-3 py-2 rounded-md text-base font-medium bg-primary text-primary-foreground hover:bg-primary/90"
+                    onClick={() => setIsMenuOpen(false)}
+                  >
+                    START LEARNING
+                  </Link>
+                </div>
+              </div>
+            )}
           </nav>
         </div>
-        <div>
-          <Button>Login / Signup</Button>
-        </div>
-      </div>
-      <HeroSlider />
-    </div>
+      
+    </>
   );
 };
 

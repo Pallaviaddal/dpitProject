@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import React from "react";
+import Link from "next/link";
 import {
   Card,
   CardHeader,
@@ -19,10 +20,10 @@ interface CourseCard1Props {
   image: string;
 }
 
-export default function CourseCard1({ id, title, description, rating, image }: CourseCard1Props) {
+export default function CourseCard1({ id, title, description, rating, image}: CourseCard1Props) {
   return (
     <Card key={id} className="flex flex-col">
-      <img src={image} alt={title} className="w-full h-64 object-cover rounded-t-lg" />
+      <img src={image} alt={title} className="" />
       <CardHeader>
         <CardTitle>{title}</CardTitle>
         <CardDescription>{description}</CardDescription>
@@ -31,7 +32,10 @@ export default function CourseCard1({ id, title, description, rating, image }: C
         <StarRating rating={Number(rating)} />
       </CardContent>
       <CardFooter className="mt-auto">
-        <Button className="w-full">View Course</Button>
+        <div className=" bg-orange-500 hover:bg-teal-600 px-3 py-1 rounded-full">
+          <Link href={`/courses/${id}`} className="w-full">View Course</Link>
+        </div>
+        {/* <Button className="w-full">View Course</Button> */}
       </CardFooter>
     </Card>
   );
