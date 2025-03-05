@@ -1,9 +1,10 @@
 import Hero from "@/layout/home/hero/Hero";
 import "./Style.css";
-import { Button } from "@/components/ui/button";
+
 import { MapPin,Mail,Phone,PhoneCall,Twitter, Instagram, Linkedin,Youtube } from 'lucide-react';
 import Footer from "@/layout/home/footer/Footer";
 import Link from "next/link";
+import AnimationContact from "./AnimationContact";
 export default function Contact() {
   return (
     <div className='bodyContainer'>
@@ -24,7 +25,7 @@ export default function Contact() {
         </div>
       </div>
       <div className="relative bg-white">
-        <div className="grid md:grid-cols-12 gap-6">
+        <div className="grid md:grid-cols-12 gap-6 container max-w-7xl mx-auto">
           <div className="md:col-span-6 p-10">
             <p className="text-3xl font-bold">Contact Us</p>
             <p className="pt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus,
@@ -47,19 +48,19 @@ export default function Contact() {
                 <p className="mt-2 font-bold">Keep in Touch</p>
               </div>
               <div className="md:col-span-9 flex flex-row">
-                <Link href="https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                <Link href="https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-black hover:text-white">
                   <PhoneCall className="h-4 w-4" />
                 </Link>
-                <Link href="https://m.youtube.com/channel/UCxYAfQ3kuwPpjurHSIpAb1Q" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                <Link href="https://m.youtube.com/channel/UCxYAfQ3kuwPpjurHSIpAb1Q" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-black hover:text-white ">
                   <Youtube className="h-4 w-4" />
                 </Link>
-                <Link href="https://www.linkedin.com/groups/14589161/" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                <Link href="https://www.linkedin.com/groups/14589161/" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-black hover:text-white ">
                   <Linkedin className="h-4 w-4" />
                 </Link>
-                <Link href="https://www.instagram.com/datapulse52/profilecard/?igsh=MWlxem1vZzFlaDg2YQ==" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                <Link href="https://www.instagram.com/datapulse52/profilecard/?igsh=MWlxem1vZzFlaDg2YQ==" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-black hover:text-white ">
                   <Instagram className="h-4 w-4" />
                 </Link>
-                <Link href="https://x.com/datapulse2050" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-accent hover:text-accent-foreground">
+                <Link href="https://x.com/datapulse2050" className="rounded-full me-6 p-3 border border-input bg-background hover:bg-black hover:text-white ">
                   <Twitter className="h-4 w-4" />
                 </Link>
               </div>
@@ -69,17 +70,7 @@ export default function Contact() {
             </div>
           </div>
           <div className="md:col-span-6 ms-10 me-10 flex flex-col justify-center p-10 rounded-lg border bg-card drop-shadow-[0_35px_35px_rgba(0,0,0,0.25)] text-card-foreground shadow-lg m-auto">
-            <h1 className="font-bold text-lg">Have Questions?</h1>
-            <p className="mt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-            <div className="mt-5">
-              <input type="text" className="w-full border rounded-lg p-2" placeholder="Enter your name" />
-              <input type="text" className="w-full mt-3 border rounded-lg p-2" placeholder="Email Address" />
-              <input type="text" className="w-full mt-3 border rounded-lg p-2" placeholder="Subject" />
-              <textarea className="w-full mt-3 border rounded-lg p-2" rows={5} placeholder="Your Message"></textarea>
-              <Button className="rounded-full bg-orange-500 hover:bg-teal-600 text-white mt-3">
-                SEND MESSAGE
-              </Button>
-            </div>
+              <AnimationContact/>
           </div>
         </div>
         <Footer />

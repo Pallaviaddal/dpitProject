@@ -22,7 +22,7 @@ interface CourseCard1Props {
 
 export default function CourseCard1({ id, title, description, rating, image}: CourseCard1Props) {
   return (
-    <Card key={id} className="flex flex-col">
+    <Card key={id} className="flex flex-col transition delay-50 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110 ">
       <img src={image} alt={title} className="" />
       <CardHeader>
         <CardTitle>{title}</CardTitle>

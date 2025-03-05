@@ -28,6 +28,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        
+      </head>
       
       <body
         className={`${poppins.variable} ${openSans.variable} bg-[#ffffff] font-openSans antialiased`}

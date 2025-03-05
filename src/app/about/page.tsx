@@ -1,6 +1,7 @@
 import Footer from "@/layout/home/footer/Footer";
 import Hero from "@/layout/home/hero/Hero";
 import "./Style.css";
+import AnimatedSection from "./AnimationText";
 
 
 export default function About() {
@@ -23,32 +24,15 @@ export default function About() {
           </div>
         </div>
         <div className="relative bg-white">
-          <div className="grid gap-6 pt-10 lg:grid-cols-2 lg:gap-12">
-            <div className="text-4xl font-bold tracking-tight  pb-5 ps-10  underline underline-offset-8">
-              <h1>What We're All About</h1>
-            </div>
-            <div className="mt-2">
-              <p className="text-md text-muted-foreground ps-10 pe-20">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do 
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-              </p>
-            </div>
+          <div >
+            <AnimatedSection/>
           </div>
-          <div className="grid gap-6 lg:grid-cols-2 pt-20 lg:gap-12">
-            <div className=" ps-5">
-              <img src="https://thescalers.com/wp-content/uploads/2022/08/Software-engineers-are-in-the-US.jpg" className="bg-cyan-300 shadow-xl hover:hue-rotate-15 hover:shadow-blue-300/60 drop-shadow-[0_35px_35px_rgba(0,0,0,0.25)]" alt="about us" />
-            </div>
-            <div className="pe-[100px] flex flex-col justify-center">
-              <h5 className="text-3xl font-bold tracking-tight pb-5 mt-5 ps-10 underline underline-offset-8">Learn Something Every Day</h5>
-              <p className="text-md text-muted-foreground leading-relaxed ps-10">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do 
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
-              </p>
-            </div>
+          <div>
+            
           </div>
           <div>
             <div >
-              <div className="grid lg:grid-cols-12 gap-3 mt-10">
+              <div className="grid lg:grid-cols-12 gap-3 mt-10 container max-w-7xl mx-auto">
                 <div className="flex flex-col justify-center col-span-3 p-4">
                   <h3 className="text-md font-bold text-center">Our Vision</h3>
                   <h1 className="text-3xl mt-3 text-center font-bold tracking-lose">
@@ -76,22 +60,22 @@ export default function About() {
                   </div>
                 </div>
               </div>
-              <div className="aboutCourse text-white mt-10">
+              <div className="aboutCourse text-white mt-10 ">
                 <div className="aboutBackgrund">
-                  <div className="grid gap-6 lg:grid-cols-3 lg:gap-16 pt-20 ps-5 pe-5 pb-20">
-                    <div className="pt-4 ps-5">
+                  <div className="grid gap-6 lg:grid-cols-3 lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto">
+                    <div className="pt-4">
                         <h3 className="text-md font-bold">Learn From Industry Leaders</h3>
                         <p>
                           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.
                         </p>     
                     </div>
-                    <div className="pt-4 ps-5">
+                    <div className="pt-4">
                       <h3 className="text-md font-bold">Learn at Your Own Pace</h3>
                       <p>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.
                       </p>     
                     </div>
-                    <div className="pt-4 ps-5">
+                    <div className="pt-4 ">
                       <h3 className="text-md font-bold">Professional Certification</h3>
                       <p>
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.
@@ -102,8 +86,8 @@ export default function About() {
               </div>
             </div>
           </div>
-        </div>
         <Footer />
+        </div>
         
         </div>
     );

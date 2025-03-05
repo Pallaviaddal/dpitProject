@@ -44,22 +44,26 @@ export default function Instructors() {
             </svg>
           </div>
         </div>
-        <div className="relative grid lg:grid-cols-12 bg-white pt-3">
-          <div className="col-span-3 flex flex-col justify-center ps-20 pe-20">
-          <p className=" text-md font-bold">Teacher With Vision</p>
-          <h1 className="text-2xl font-bold mt-3">Our Instructors</h1>
-          </div>
-          <div className=" ps-20 pe-20 pb-20 col-span-7">
-            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
-              sed do eiusmod tempor 
-              incididunt ut labore et dolore magna aliqua. 
-              Ut enim ad minim.</p>
+        <div className="bg-white">
+          <div className="relative grid lg:grid-cols-12 pt-3  container max-w-7xl mx-auto">
+            <div className="col-span-4 flex flex-col justify-center">
+            <p className=" text-md font-bold">Teacher With Vision</p>
+            <h1 className="text-2xl font-bold mt-3">Our Instructors</h1>
+            </div>
+            <div className=" py-20 col-span-8">
+              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
+                sed do eiusmod tempor 
+                incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim.</p>
+            </div>
           </div>
         </div>
-        <div className="grid md:grid-cols-12 mx-auto ps-10 gap-4 pe-10 bg-white">
-          {instructors.map((instructor) => (
-              <Instructor key={instructor.id} details={instructor}/>
-          ))}
+        <div className="bg-white">
+          <div className="grid md:grid-cols-12  mx-auto  gap-20  container max-w-7xl mx-auto">
+            {instructors.map((instructor) => (
+                <Instructor key={instructor.id} details={instructor}/>
+            ))}
+          </div>
         </div>
         <div><Footer/></div>
       </div>

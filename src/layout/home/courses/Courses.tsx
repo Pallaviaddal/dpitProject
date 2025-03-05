@@ -8,8 +8,8 @@ import React from "react";
 const Courses = () => {
   return (
     <div className="relative bg-gray-50">
-      <section className="py-24">
-        <div className="container mx-auto px-4">
+      <section className="py-10 container max-w-7xl mx-auto">
+        <div>
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-start">
             <div className="flex-1 space-y-4">
               <h2 className="text-lg font-medium text-muted-foreground">Our popular courses</h2>
@@ -24,7 +24,7 @@ const Courses = () => {
                 our expert-led programs offer practical knowledge and hands-on experience to help
                 you thrive in today&apos;s competitive landscape.
               </p>
-              <Link href="/courses" className="group  flex flex-row bg-black w-48 text-white px-6 py-2 rounded-full  transition-colors duration-200">
+              <Link href="/courses" className="group transition delay-150 duration-300 ease-in-out hover:-translate-y-0 hover:scale-110 hover:bg-teal-500 flex flex-row bg-orange-500 w-48 text-white px-6 py-2 rounded-full  transition-colors duration-200">
                 View All Courses
                 <ArrowRight className="ml-2 mt-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>

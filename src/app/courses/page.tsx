@@ -27,8 +27,8 @@ export default function Courses() {
             </svg>
           </div>
         </div>
-        <div className="relative bg-gray-50">
-          <section className="py-24">
+        <div className="relative bg-gray-50 ">
+          <section className="py-24 container max-w-7xl mx-auto">
             <div className="container mx-auto px-4">
               <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-start">
                 <div className="flex-1 space-y-4">
@@ -44,14 +44,10 @@ export default function Courses() {
                     our expert-led programs offer practical knowledge and hands-on experience to help
                     you thrive in today&apos;s competitive landscape.
                   </p>
-                  <Button size="lg" className="group">
-                    View All Courses
-                    <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
-                  </Button>
                 </div>
               </div>
             </div>
-            <div className="pt-24 ps-10 pe-10 grid gap-12 lg:grid-cols-3 lg:gap-16">
+            <div className="pt-24 ps-10 pe-10 grid gap-12  lg:grid-cols-3 lg:gap-16">
               {courses.map((course) => (
                 <CourseCard1 key={course.id} {...course} />
               ))}

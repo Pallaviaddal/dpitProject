@@ -18,7 +18,7 @@ const Testimonials = () => {
 
   return (
     <div className="container max-w-7xl mx-auto">
-      <div className="flex flex-col items-center justify-center pt-5">
+      <div className="flex flex-col items-center  justify-center pt-5">
         <div className="flex flex-col gap-5 mb-8">
           <h2 className="text-center text-4xl font-medium">What Our Students Say</h2>
           <p className="text-center text-muted-foreground">
@@ -42,7 +42,7 @@ const Testimonials = () => {
           {testimonialsData
             .slice(0, showAll ? undefined : maxDisplayed)
             .map((testimonial, index) => (
-              <Card key={index} className="w-80 h-auto mb-5 p-5 relative bg-card hover:bg-green-200 shadow-green-900/50 border-border">
+              <Card key={index} className="w-80 h-auto p-5 relative bg-card m-auto hover:bg-green-300 bg-green-50 shadow-green-900/50 border-border">
                 <div className="flex items-center">
                   <Image
                     src={testimonial.image}
@@ -66,7 +66,7 @@ const Testimonials = () => {
         {testimonialsData.length > maxDisplayed && !showAll && (
           <>
             {/* <div className="absolute bottom-0 left-0 w-full h-20 bg-gradient-to-t from-background to-transparent" /> */}
-            <div className="flex justify-center mt-5">
+            <div className="flex justify-center  mt-5">
               <Button variant="default" onClick={() => setShowAll(true)}>
                 Load More
               </Button>
