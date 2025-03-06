@@ -15,7 +15,6 @@ const Home = () => {
       <Courses />
       <WhyChooseUs />
       <Testimonials />
-      <Footer />
     </div>
   );
 };

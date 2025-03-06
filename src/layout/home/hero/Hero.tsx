@@ -1,6 +1,6 @@
 'use client';
 import { useState } from "react";
-import { Button } from "@/components/ui/button";
+import { Bot } from 'lucide-react';
 import Link from "next/link";
 
 import { Menu, X } from 'lucide-react';
@@ -14,19 +14,20 @@ const Hero = () => {
     { name: 'About Us', href: '/about' },
     { name: 'Instructors', href: '/instructors' },
     { name: 'Contact', href: '/contact' },
+    // { name: 'ChatBot', href: '/chatbot' },
   ];
   return (
     <>
-      <div className="bg-teal-600   bg-opacity-80">
-        <nav className="flex items-center justify-between w-full z-50 transition-all duration-300 py-4 px-20 container max-w-7xl mx-auto ">
+      <div className="bg-teal-600  bg-opacity-80 ">
+        <nav className="flex items-center justify-between w-full z-80 transition-all duration-300 py-4 container max-w-7xl mx-auto sm">
           <div>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <Link href={"/"}><img width={"200"} src="https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png" alt="Data pulse info tech logo" /></Link>
           </div>
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="max-w-7xl mx-auto px-4 md:px-6 lg:px-8">
             <div className="flex justify-between h-16">
               {/* Desktop Navigation */}
-              <div className="hidden md:flex gap-2 ps-20 items-center space-x-8">
+              <div className="hidden lg:flex gap-2 ps-20 items-center space-x-8">
                 {navItems.map((item) => (
                   <Link
                     key={item.name}
@@ -37,6 +38,12 @@ const Hero = () => {
                   </Link>
                 ))}
                 <Link
+                  href="/chatbot"
+                  className="text-gray-700 flex hover:text-primary transition-colors duration-200 font-medium"
+                >
+                  <Bot className="me-1"/> ChatBot
+                </Link>
+                <Link
                   href="/get-started"
                   className=" bg-orange-500 hover:bg-teal-600 px-6 py-2 rounded-full  transition-colors duration-200"
                 >
@@ -45,10 +52,10 @@ const Hero = () => {
               </div>
 
               {/* Mobile menu button */}
-              <div className="md:hidden flex  items-start">
+              <div className="lg:hidden flex justify-betweem items-center">
                 <button
                   onClick={() => setIsMenuOpen(!isMenuOpen)}
-                  className="inline-flex items-center justify-center p-2 rounded-md text-gray-700 hover:text-gray-900 hover:bg-gray-150 outline-none focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary"
+                  className="inline-flex items-center flex justify-end p-2 rounded-md text-gray-700 hover:text-gray-900 hover:bg-gray-150 outline-none focus:outline-none focus:ring-2 focus:ring-inset focus:ring-primary"
                 >
                   <span className="sr-only ">Open main menu</span>
                   {isMenuOpen ? (
@@ -63,8 +70,8 @@ const Hero = () => {
 
           {/* Mobile menu */}
           {isMenuOpen && (
-            <div className="md:hidden">
-              <div className="px-2 pt-2 pb-3 space-y-2 sm:px-3">
+            <div className="lg:hidden">
+              <div className="px-2 pt-2 pb-3 space-y-2 md:px-3">
                 {navItems.map((item) => (
                   <Link
                     key={item.name}

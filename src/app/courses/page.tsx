@@ -22,13 +22,13 @@ export default function Courses() {
             </p>
           </div>
           <div className="absolute bottom-0 left-0 right-0 ">
-            <svg className="fill-gray-50" viewBox="0 -2 1435 120" xmlns="http://www.w3.org/2000/svg">
+            <svg className="fill-gray-50" viewBox="0 -3 1435 120" xmlns="http://www.w3.org/2000/svg">
               <path d="M0 120L48 105C96 90 192 60 288 47.5C384 35 480 40 576 55C672 70 768 95 864 100C960 105 1056 90 1152 75C1248 60 1344 45 1392 37.5L1440 30V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0Z"/>
             </svg>
           </div>
         </div>
         <div className="relative bg-gray-50 ">
-          <section className="py-24 container max-w-7xl mx-auto">
+          <section className="pt-10 container max-w-7xl mx-auto">
             <div className="container mx-auto px-4">
               <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-start">
                 <div className="flex-1 space-y-4">
@@ -47,14 +47,14 @@ export default function Courses() {
                 </div>
               </div>
             </div>
-            <div className="pt-24 ps-10 pe-10 grid gap-12  lg:grid-cols-3 lg:gap-16">
+            <div className=" ps-10 pe-10 grid gap-12 pt-10 lg:grid-cols-3 lg:gap-16">
               {courses.map((course) => (
                 <CourseCard1 key={course.id} {...course} />
               ))}
             </div>
           </section>
-        </div>
         <Footer />
+        </div>
         </div>
       </>
     );

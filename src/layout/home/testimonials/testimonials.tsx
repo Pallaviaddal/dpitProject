@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 
 import testimonialsData from "@/lib/content/testimonials";
+import Footer from "../footer/Footer";
 
 const Testimonials = () => {
   const [showAll, setShowAll] = useState(false);
@@ -17,11 +18,11 @@ const Testimonials = () => {
   const maxDisplayed = 6;
 
   return (
-    <div className="container max-w-7xl mx-auto">
-      <div className="flex flex-col items-center  justify-center pt-5">
+    <div className="bg-white">
+      <div className="flex flex-col items-center p-4 justify-center container max-w-7xl mx-auto">
         <div className="flex flex-col gap-5 mb-8">
           <h2 className="text-center text-4xl font-medium">What Our Students Say</h2>
-          <p className="text-center text-muted-foreground">
+          <p className=" text-muted-foreground p-4">
             {description.split("<br />").map((line, i) => (
               <span key={i}>
                 {line}
@@ -32,7 +33,7 @@ const Testimonials = () => {
         </div>
       </div>
 
-      <div className="relative">
+      <div className="relative container p-4 max-w-7xl mx-auto">
         <div
           className={cn(
             "flex justify-center items-center gap-5 flex-wrap",
@@ -66,7 +67,7 @@ const Testimonials = () => {
         {testimonialsData.length > maxDisplayed && !showAll && (
           <>
             {/* <div className="absolute bottom-0 left-0 w-full h-20 bg-gradient-to-t from-background to-transparent" /> */}
-            <div className="flex justify-center  mt-5">
+            <div className="flex justify-center pb-10 mt-5">
               <Button variant="default" onClick={() => setShowAll(true)}>
                 Load More
               </Button>
@@ -74,6 +75,7 @@ const Testimonials = () => {
           </>
         )}
       </div>
+      <Footer/>
     </div>
   );
 };

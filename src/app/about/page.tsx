@@ -23,8 +23,8 @@ export default function About() {
             </svg>
           </div>
         </div>
-        <div className="relative bg-white">
-          <div >
+        <div className="relative bg-white ">
+          <div className="ps-4 pe-4">
             <AnimatedSection/>
           </div>
           <div>
@@ -32,21 +32,21 @@ export default function About() {
           </div>
           <div>
             <div >
-              <div className="grid lg:grid-cols-12 gap-3 mt-10 container max-w-7xl mx-auto">
-                <div className="flex flex-col justify-center col-span-3 p-4">
+              <div className="grid lg:grid-cols-12 gap-3 container max-w-7xl mx-auto p-4">
+                <div className="flex flex-col justify-center col-span-3">
                   <h3 className="text-md font-bold text-center">Our Vision</h3>
                   <h1 className="text-3xl mt-3 text-center font-bold tracking-lose">
                     Who We Are
                   </h1></div>
                 <div className="lg:col-span-9 p-4">
-                  <h4 className="text-xl w-lg mt-4 mb-4 font-bold tracking-lose">"It is impossible for a man to learn what he thinks he already knows."</h4>
+                  <h4 className="text-xl w-lg  mb-4 font-bold tracking-lose">"It is impossible for a man to learn what he thinks he already knows."</h4>
                   <p className="text-md text-muted-foreground ">
                   Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do 
                   eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.
                   </p>
                   <div className="grid lg:col-span-9 gap-4">
                     
-                      <p className="text-md text-muted-foreground ">
+                      <p className="text-md text-muted-foreground">
                         Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
                         sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
                         Ut enim ad minim veniam, quis nostrud exercitation ullamco 
@@ -62,8 +62,8 @@ export default function About() {
               </div>
               <div className="aboutCourse text-white mt-10 ">
                 <div className="aboutBackgrund">
-                  <div className="grid gap-6 lg:grid-cols-3 lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto">
-                    <div className="pt-4">
+                  <div className="grid gap-6 lg:grid-cols-3 text-center  lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto">
+                    <div className="pt-4 ">
                         <h3 className="text-md font-bold">Learn From Industry Leaders</h3>
                         <p>
                           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.

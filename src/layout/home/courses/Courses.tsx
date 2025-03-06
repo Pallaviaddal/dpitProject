@@ -9,7 +9,7 @@ const Courses = () => {
   return (
     <div className="relative bg-gray-50">
       <section className="py-10 container max-w-7xl mx-auto">
-        <div>
+        <div className="p-5">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-start">
             <div className="flex-1 space-y-4">
               <h2 className="text-lg font-medium text-muted-foreground">Our popular courses</h2>

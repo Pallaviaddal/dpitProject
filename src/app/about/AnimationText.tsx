@@ -14,7 +14,7 @@ const MultiAnimation = () => {
         initial={{ opacity: 0, x: -100 }}
         animate={inView1 ? { opacity: 1, x: 0 } : { opacity: 0, x: -100 }}
         transition={{ duration: 0.8, ease: "easeOut" }}
-        className="grid gap-6 py-20 lg:grid-cols-2 lg:gap-12 container max-w-7xl mx-auto "
+        className="grid gap-6 py-10 lg:grid-cols-2 lg:gap-12 container max-w-7xl mx-auto "
       >
         <div className="text-4xl  font-bold flex flex-col justify-center tracking-tight  underline underline-offset-8">
         <h1>What We're All About</h1>
@@ -33,7 +33,7 @@ const MultiAnimation = () => {
         initial={{ opacity: 0, scale: 0.8 }}
         animate={inView2 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.8 }}
         transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
-        className="grid gap-6 lg:grid-cols-2 py-20 lg:gap-12 container max-w-7xl mx-auto"
+        className="grid gap-6 lg:grid-cols-2 py-10 lg:gap-12 container max-w-7xl mx-auto"
       >
        <div className="">
               <img src="https://thescalers.com/wp-content/uploads/2022/08/Software-engineers-are-in-the-US.jpg" className="bg-cyan-300 shadow-xl hover:hue-rotate-15 hover:shadow-blue-300/60 drop-shadow-[0_35px_35px_rgba(0,0,0,0.25)]" alt="about us" />

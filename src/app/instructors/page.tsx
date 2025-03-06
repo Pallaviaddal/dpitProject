@@ -30,8 +30,8 @@ export default function Instructors() {
       <div className='bodyContainer'>
         <Hero />
         <div className="relative bg-teal-600 bg-opacity-80">
-          <div className="relative max-w-7xl mx-auto px-6 pt-32 pb-32 ">
-            <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
+          <div className="relative max-w-7xl mx-auto px-6 pt-32 pb-32">
+            <h1 className="text-5xl font-bold text-white mb-6 max-w-2xl">
             Instructors
             </h1>
             <p className=" text-white/90 mb-12 max-w-2xl">
@@ -44,9 +44,9 @@ export default function Instructors() {
             </svg>
           </div>
         </div>
-        <div className="bg-white">
+        <div className="bg-white p-4">
           <div className="relative grid lg:grid-cols-12 pt-3  container max-w-7xl mx-auto">
-            <div className="col-span-4 flex flex-col justify-center">
+            <div className="col-span-5 flex flex-col p-4 justify-center">
             <p className=" text-md font-bold">Teacher With Vision</p>
             <h1 className="text-2xl font-bold mt-3">Our Instructors</h1>
             </div>
@@ -58,14 +58,16 @@ export default function Instructors() {
             </div>
           </div>
         </div>
-        <div className="bg-white">
-          <div className="grid md:grid-cols-12  mx-auto  gap-20  container max-w-7xl mx-auto">
+        <div className="">
+        <div className="bg-white p-4">
+          <div className="grid md:grid-cols-12 pb-10 mx-auto  gap-20  container max-w-7xl mx-auto">
             {instructors.map((instructor) => (
                 <Instructor key={instructor.id} details={instructor}/>
             ))}
           </div>
+        <Footer/>
         </div>
-        <div><Footer/></div>
+        </div>
       </div>
     );
   }

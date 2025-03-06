@@ -29,8 +29,8 @@ const features: Feature[] = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-16 px-4 md:px-6 lg:px-8 relative">
-      <div className="absolute inset-0 bg-[linear-gradient(to_right,#8988882c_1px,transparent_1px),linear-gradient(to_bottom,#8988882c_1px,transparent_1px)] bg-[size:25px_40px] [mask-image:radial-gradient(ellipse_80%_100%_at_50%_0%,#000_70%,transparent_110%)]"></div>
+    <section className="py-16 px-4 md:px-6 bg-white lg:px-8 relative">
+      <div className="absolute inset-0 p-4 bg-[linear-gradient(to_right,#8988882c_1px,transparent_1px),linear-gradient(to_bottom,#8988882c_1px,transparent_1px)] bg-[size:25px_40px] [mask-image:radial-gradient(ellipse_80%_100%_at_50%_0%,#000_70%,transparent_110%)]"></div>
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left Column - Headers */}
