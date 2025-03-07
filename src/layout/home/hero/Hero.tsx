@@ -83,8 +83,15 @@ const Hero = () => {
                   </Link>
                 ))}
                 <Link
+                  href="/chatbot"
+                  className="block px-3 py-2 pb-3 flex rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  <Bot className="me-2"/> ChatBot
+                </Link>
+                <Link
                   href="/get-started"
-                  className="block px-3 py-2 rounded-md text-base font-medium bg-primary text-primary-foreground hover:bg-primary/90"
+                  className="block px-3 py-3 rounded-md text-base font-medium bg-primary text-primary-foreground hover:bg-primary/90"
                   onClick={() => setIsMenuOpen(false)}
                 >
                   START LEARNING

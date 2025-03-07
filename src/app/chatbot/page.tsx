@@ -1,103 +1,159 @@
-"use client";
-import React, { useState } from "react";
-import OpenAi from "openai";
+'use client';
 
-const openai = new OpenAi({
-  apiKey: process.env.NEXT_PUBLIC_OPENAI_API_KEY || "", // Ensure a default if key is undefined
-  dangerouslyAllowBrowser: true,
-});
+import { useState, useEffect } from 'react';
+import { Bot, User, Send } from 'lucide-react';
+import { Button } from '@/components/ui/button';
+import { Card } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
 
-export default function ChatBot() {
-  const [userInput, setUserInput] = useState<string>("");
-  const [chatHistory, setChatHistory] = useState<{ role: 'user' | 'assistant'; content: string }[]>([]);
-  const [isLoading, setIsLoading] = useState<boolean>(false);
+const prompts = {
+  help: "I'm here to help! Please let me know what you need assistance with.\n\nYou can ask me about:\n- Features\n- Pricing\n- Contact information\n\nOr click one of the quick options below.",
+  features: "Our main features include:\n- 24/7 Support\n- Quick Response Time\n- Expert Assistance",
+  contact: "You can reach us at support@example.com or call us at 1-800-123-4567.",
+  courses: "We are provideing courses like:\n\n-Python\n-Web Development\n-Data Science",
+  instructor: "Python (Rajashekar)\nWeb Development (Banesh)\nData Science (Rajashekar)"
+};
 
-  const handleUserInput = async () => {
-    setIsLoading(true);
-    setChatHistory((prevChat) => [
-      ...prevChat,
-      { role: "user", content: userInput },
+export default function Home() {
+  const [input, setInput] = useState('');
+  const [messages, setMessages] = useState<Array<{ type: 'user' | 'bot'; text: string }>>([]);
+
+  useEffect(() => {
+    setMessages([
+      { type: 'bot', text: "Hello! How can I assist you today?" }
     ]);
+  }, []);
 
-    try {
-      const chatCompletion = await openai.chat.completions.create({
-        messages: [...chatHistory, { role: "user", content: userInput }],
-        model: "gpt-3.5-turbo",
-      });
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!input.trim()) return;
 
-      setChatHistory((prevChat) => [
-        ...prevChat,
-        {
-          role: "assistant",
-          content: chatCompletion.choices[0].message.content ?? "",
-        },
-      ]);
-    } catch (error) {
-      console.error("Error with OpenAI API:", error);
-      setChatHistory((prevChat) => [
-        ...prevChat,
-        { role: "assistant", content: "Sorry, something went wrong." },
-      ]);
-    } finally {
-      setUserInput("");
-      setIsLoading(false);
+    // Add user message
+    const userMessage = { type: 'user' as const, text: input };
+    
+    // Generate response based on input (case-insensitive)
+    const userInputLower = input.toLowerCase();
+    
+    // Check if any keyword matches
+    let matched = false;
+    let botResponse = '';
+    
+    Object.entries(prompts).forEach(([key, value]) => {
+      if (userInputLower.includes(key.toLowerCase())) {
+        botResponse = value;
+        matched = true;
+      }
+    });
+    
+    // If no match found, redirect to help
+    if (!matched) {
+      botResponse = "I'm not sure I understand. Let me help you with some options.\n\n" + prompts.help;
     }
+    
+    const botMessage = { type: 'bot' as const, text: botResponse };
+
+    setMessages(prev => [...prev, userMessage, botMessage]);
+    setInput('');
+  };
+
+  const handleQuickOption = (option: keyof typeof prompts) => {
+    const userMessage = { type: 'user' as const, text: option };
+    const botMessage = { type: 'bot' as const, text: prompts[option] };
+    setMessages(prev => [...prev, userMessage, botMessage]);
   };
 
   return (
-    <div className="bg-gray-100 min-h-screen flex flex-col justify-center items-center">
-      <div className="w-full max-w-screen-md bg-white p-4 rounded-lg shadow-md">
-        <div className="mb-4">
-          <div className="text-4xl font-bold text-blue-800 mb-2">
-            Chatbot Assistant
-          </div>
-          <p className="text-gray-600 text-lg">
-            Welcome to the future of AI-powered Assistant. Ask me anything!!!
+    <div className="min-h-screen bg-gradient-to-b from-gray-50 to-gray-100 dark:from-gray-900 dark:to-gray-800 p-4">
+      <div className="max-w-3xl mx-auto space-y-8">
+        <div className="text-center space-y-2">
+          <h1 className="text-4xl font-bold text-gray-900 dark:text-white">
+            AI Assistant
+          </h1>
+          <p className="text-gray-500 dark:text-gray-400">
+            Ask me anything
           </p>
         </div>
 
-        {/* Chat History */}
-        <div className="mb-4" style={{ height: "400px", overflow: "auto" }}>
-          {chatHistory.map((message, index) => (
-            <div key={index}>
-              <div className={`${message.role === 'user' ? 'text-left' : 'text-right'} mb-2`}>
-                {/* You can use this space for additional styling or avatars */}
-              </div>
-              <div
-                className={`rounded-full p-2 max-w-md mx-4 inline-block ${
-                  message.role === 'user' ? 'bg-blue-300 text-blue-800' : 'bg-green-300 text-green-800'
-                }`}
-              >
-                {message.role === 'user' ? 'H' : 'A'}
-              </div>
-              <div
-                className={`max-w-md mx-4 my-4 inline-block ${
-                  message.role === 'user' ? 'bg-blue-100 text-blue-800' : 'bg-green-100 text-green-800'
-                } p-2 rounded-md`}
-              >
-                {message.content}
-              </div>
+        <Card className="p-6">
+          <div className="space-y-4">
+            <div className="space-y-4 mb-6 h-[400px] overflow-y-auto">
+              {messages.map((message, index) => (
+                <div
+                  key={index}
+                  className={`flex ${
+                    message.type === 'user' ? 'justify-end' : 'justify-start'
+                  }`}
+                >
+                  <div
+                    className={`flex items-start gap-3 rounded-lg p-4 max-w-[90%] ${
+                      message.type === 'user'
+                        ? 'bg-green-300 text-black-foreground'
+                        : 'bg-muted'
+                    }`}
+                  >
+                    {message.type === 'user' ? (
+                      <User className="w-5 h-5 mt-1" />
+                    ) : (
+                      <Bot className="w-5 h-5 mt-1" />
+                    )}
+                    <p className="whitespace-pre-wrap">{message.text}</p>
+                  </div>
+                </div>
+              ))}
             </div>
-          ))}
-        </div>
 
-        {/* User Input Section */}
-        <div className="flex">
-          <input
-            type="text"
-            placeholder="Ask me something..."
-            value={userInput}
-            onChange={(e) => setUserInput(e.target.value)}
-            className="flex-1 p-2 rounded-l-lg"
-          />
-          <button
-            onClick={handleUserInput}
-            disabled={isLoading}
-            className={`p-2 rounded-r-lg ${isLoading ? 'bg-gray-500' : 'bg-blue-500 hover:bg-blue-600'} text-white`}
-          >
-            {isLoading ? "Loading..." : "Ask"}
-          </button>
-        </div>
+            <div className="flex flex-wrap gap-2 mb-4">
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => handleQuickOption('help')}
+              >
+                Help
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => handleQuickOption('courses')}
+              >
+                Courses
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => handleQuickOption('instructor')}
+              >
+                Instructors
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => handleQuickOption('features')}
+              >
+                Features
+              </Button>
+              <Button
+                variant="outline"
+                size="sm"
+                onClick={() => handleQuickOption('contact')}
+              >
+                Contact
+              </Button>
+              
+            </div>
+
+            <form onSubmit={handleSubmit} className="flex gap-2">
+              <Input
+                value={input}
+                onChange={(e) => setInput(e.target.value)}
+                placeholder="Type your message..."
+                className="flex-1"
+              />
+              <Button type="submit" size="icon">
+                <Send className="h-4 w-4" />
+              </Button>
+            </form>
+          </div>
+        </Card>
       </div>
     </div>
   );
