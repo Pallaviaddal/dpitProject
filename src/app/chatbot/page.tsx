@@ -1,22 +1,51 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, JSX } from 'react';
 import { Bot, User, Send } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
+import Link from 'next/link';
 
 const prompts = {
-  help: "I'm here to help! Please let me know what you need assistance with.\n\nYou can ask me about:\n- Features\n- Pricing\n- Contact information\n\nOr click one of the quick options below.",
+  help: (
+    <span>
+      I'm here to help! Please let me know what you need assistance with.
+      <br />
+      You can ask me about:
+      <br />
+      - <Link href="courses" className="text-teal-500 hover:text-blue-500">Courses</Link>
+      <br />
+      - <Link href="about" className="text-teal-500 hover:text-blue-500">Feature</Link>
+      <br />
+      - <Link href="/contact" className="text-teal-500 hover:text-blue-500">Contact</Link>
+      <br />
+      - <Link href="/instructors" className="text-teal-500 hover:text-blue-500">Instructor</Link>
+      <br />
+      - <Link href="/contact" className="text-teal-500 hover:text-blue-500">Contact information</Link>
+      <br />
+      Or click one of the quick options below.
+    </span>
+  ),
   features: "Our main features include:\n- 24/7 Support\n- Quick Response Time\n- Expert Assistance",
   contact: "You can reach us at support@example.com or call us at 1-800-123-4567.",
-  courses: "We are provideing courses like:\n\n-Python\n-Web Development\n-Data Science",
+  courses: (
+    <span>
+      We are providing courses like:
+      <br />
+      - <Link href="/courses/python" className="text-teal-500 hover:text-blue-500">Python</Link>
+      <br />
+      - <Link href="/courses/web-development" className="text-teal-500 hover:text-blue-500">Web Development</Link>
+      <br />
+      - <Link href="/courses/data-science" className="text-teal-500 hover:text-blue-500">Data Science</Link>
+    </span>
+  ),
   instructor: "Python (Rajashekar)\nWeb Development (Banesh)\nData Science (Rajashekar)"
 };
 
 export default function Home() {
   const [input, setInput] = useState('');
-  const [messages, setMessages] = useState<Array<{ type: 'user' | 'bot'; text: string }>>([]);
+  const [messages, setMessages] = useState<Array<{ type: 'user' | 'bot'; text: string | JSX.Element }>>([]);
 
   useEffect(() => {
     setMessages([
@@ -28,15 +57,11 @@ export default function Home() {
     e.preventDefault();
     if (!input.trim()) return;
 
-    // Add user message
     const userMessage = { type: 'user' as const, text: input };
-    
-    // Generate response based on input (case-insensitive)
     const userInputLower = input.toLowerCase();
     
-    // Check if any keyword matches
     let matched = false;
-    let botResponse = '';
+    let botResponse: string | JSX.Element = '';
     
     Object.entries(prompts).forEach(([key, value]) => {
       if (userInputLower.includes(key.toLowerCase())) {
@@ -45,13 +70,11 @@ export default function Home() {
       }
     });
     
-    // If no match found, redirect to help
     if (!matched) {
       botResponse = "I'm not sure I understand. Let me help you with some options.\n\n" + prompts.help;
     }
     
     const botMessage = { type: 'bot' as const, text: botResponse };
-
     setMessages(prev => [...prev, userMessage, botMessage]);
     setInput('');
   };
@@ -103,42 +126,21 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap gap-2 mb-4">
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleQuickOption('help')}
-              >
+              <Button variant="outline" size="sm" onClick={() => handleQuickOption('help')}>
                 Help
               </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleQuickOption('courses')}
-              >
+              <Button variant="outline" size="sm" onClick={() => handleQuickOption('courses')}>
                 Courses
               </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleQuickOption('instructor')}
-              >
+              <Button variant="outline" size="sm" onClick={() => handleQuickOption('instructor')}>
                 Instructors
               </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleQuickOption('features')}
-              >
+              <Button variant="outline" size="sm" onClick={() => handleQuickOption('features')}>
                 Features
               </Button>
-              <Button
-                variant="outline"
-                size="sm"
-                onClick={() => handleQuickOption('contact')}
-              >
+              <Button variant="outline" size="sm" onClick={() => handleQuickOption('contact')}>
                 Contact
               </Button>
-              
             </div>
 
             <form onSubmit={handleSubmit} className="flex gap-2">
