@@ -2,6 +2,7 @@ import Hero from "@/layout/home/hero/Hero";
 import Instructor from "./Insturctor";
 import "./Style.css";
 import Footer from "@/layout/home/footer/Footer";
+import FloatingChatBot from "@/layout/home/hero/FloatingChatBot";
 
 
 const instructors = [
@@ -39,18 +40,18 @@ export default function Instructors() {
             </p>
           </div>
           <div className="absolute bottom-0 left-0 right-0 ">
-            <svg className="fill-gray-50" viewBox="0 -2 1439 120" xmlns="http://www.w3.org/2000/svg">
+            <svg className="fill-white" viewBox="0 -2 1439 120" xmlns="http://www.w3.org/2000/svg">
               <path d="M0 120L48 105C96 90 192 60 288 47.5C384 35 480 40 576 55C672 70 768 95 864 100C960 105 1056 90 1152 75C1248 60 1344 45 1392 37.5L1440 30V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0Z"/>
             </svg>
           </div>
         </div>
         <div className="bg-white p-4">
-          <div className="relative grid lg:grid-cols-12 pt-3  container max-w-7xl mx-auto">
+          <div className="relative grid lg:grid-cols-12   container max-w-7xl mx-auto">
             <div className="col-span-5 flex flex-col p-4 justify-center">
             <p className=" text-md font-bold">Teacher With Vision</p>
-            <h1 className="text-2xl font-bold mt-3">Our Instructors</h1>
+            <h1 className="text-2xl font-bold">Our Instructors</h1>
             </div>
-            <div className=" py-20 col-span-8">
+            <div className=" py-10  col-span-8 md:ps-10 md:pe-10 lg:p-3">
               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
                 sed do eiusmod tempor 
                 incididunt ut labore et dolore magna aliqua. 
@@ -66,6 +67,7 @@ export default function Instructors() {
             ))}
           </div>
         <Footer/>
+        <FloatingChatBot/>
         </div>
         </div>
       </div>

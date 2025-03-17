@@ -4,6 +4,7 @@ import { Bot } from 'lucide-react';
 import Link from "next/link";
 
 import { Menu, X } from 'lucide-react';
+// import FloatingChatBot from './FloatingChatBot';
 
 const Hero = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -37,12 +38,6 @@ const Hero = () => {
                     {item.name}
                   </Link>
                 ))}
-                <Link
-                  href="/chatbot"
-                  className="text-gray-700 flex hover:text-primary transition-colors duration-200 font-medium"
-                >
-                  <Bot className="me-1"/> ChatBot
-                </Link>
                 <Link
                   href="/get-started"
                   className=" bg-orange-500 hover:bg-teal-600 px-6 py-2 rounded-full  transition-colors duration-200"
@@ -83,13 +78,6 @@ const Hero = () => {
                   </Link>
                 ))}
                 <Link
-                  href="/chatbot"
-                  className="block px-3 py-2 pb-3 flex rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  <Bot className="me-2"/> ChatBot
-                </Link>
-                <Link
                   href="/get-started"
                   className="block px-3 py-3 rounded-md text-base font-medium bg-primary text-primary-foreground hover:bg-primary/90"
                   onClick={() => setIsMenuOpen(false)}
@@ -101,7 +89,7 @@ const Hero = () => {
           )}
         </nav>
       </div>
-
+      
     </>
   );
 };

@@ -24,11 +24,11 @@ const prompts = {
       <br />
       - <Link href="/contact" className="text-teal-500 hover:text-blue-500">Contact information</Link>
       <br />
-      Or click one of the quick options below.
+      Or click one of the quick options Above.
     </span>
   ),
   features: "Our main features include:\n- 24/7 Support\n- Quick Response Time\n- Expert Assistance",
-  contact: "You can reach us at support@example.com or call us at 1-800-123-4567.",
+  contact: "You can reach us at info@datapulseinfotech.com or call us at +91 8309048425.",
   courses: (
     <span>
       We are providing courses like:

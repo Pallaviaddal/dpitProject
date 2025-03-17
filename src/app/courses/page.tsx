@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import courses from "@/lib/content/courses";
 import { ArrowRight } from "lucide-react";
 import Footer from '@/layout/home/footer/Footer';
+import FloatingChatBot from '@/layout/home/hero/FloatingChatBot';
 
 export default function Courses() {
     return (
@@ -54,6 +55,7 @@ export default function Courses() {
             </div>
           </section>
         <Footer />
+        <FloatingChatBot/>
         </div>
         </div>
       </>
