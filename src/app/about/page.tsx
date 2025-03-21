@@ -36,7 +36,7 @@ export default function About() {
               <div className="grid lg:grid-cols-12 gap-3 container max-w-7xl mx-auto p-4">
                 <div className="flex flex-col justify-center col-span-3">
                   <h3 className="text-md font-bold text-center">Our Vision</h3>
-                  <h1 className="text-3xl mt-3 text-center font-bold tracking-lose">
+                  <h1 className="text-3xl mt-3 text-center font-bold tracking-lose underline underline-offset-8">
                     Who We Are
                   </h1></div>
                 <div className="lg:col-span-9 p-4">
@@ -47,7 +47,7 @@ export default function About() {
                   </p>
                   <div className="grid lg:col-span-9 gap-4">
                     
-                      <p className="text-md text-muted-foreground">
+                      <p className="text-md text-muted-foreground text-justify">
                         Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
                         sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
                         Ut enim ad minim veniam, quis nostrud exercitation ullamco 

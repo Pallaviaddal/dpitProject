@@ -1,0 +1,34 @@
+/* [project]/src/app/about/Style.css [app-client] (css) */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.bodyContainer {
+  font-family: Roboto, sans-serif;
+  background-color: #22323d;
+  background-image: url("https://thumbs.dreamstime.com/b/agile-software-development-business-internet-techology-concept-100573268.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  height: 80%;
+}
+
+.bg-container {
+  background-color: #00799180;
+  height: 100vh;
+}
+
+.aboutCourse {
+  background-image: url("https://ik.imagekit.io/edtechdigit/usaii/content/images/impact-of-integrating-artificial-intelligence-in-software-engineering.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  backface-visibility: visible;
+}
+
+.aboutBackgrund {
+  backdrop-filter: invert(40%);
+}
+
+/*# sourceMappingURL=src_app_about_Style_b52d8e.css.map*/

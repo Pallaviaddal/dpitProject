@@ -31,12 +31,10 @@ export default function RootLayout({
       <head>
         
       </head>
-      
       <body
         className={`${poppins.variable} ${openSans.variable} bg-[#ffffff] font-openSans antialiased`}
       >
         {children}
-    
       </body>
     </html>
   );

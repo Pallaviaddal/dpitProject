@@ -59,16 +59,16 @@ export default function Instructors() {
             </div>
           </div>
         </div>
-        <div className="">
-        <div className="bg-white p-4">
-          <div className="grid md:grid-cols-12 pb-10 mx-auto  gap-20  container max-w-7xl mx-auto">
-            {instructors.map((instructor) => (
-                <Instructor key={instructor.id} details={instructor}/>
-            ))}
+        <div className="bg-white">
+          <div className="bg-white p-4">
+            <div className="grid md:grid-cols-12 pb-10  gap-20  container max-w-7xl mx-auto">
+              {instructors.map((instructor) => (
+                  <Instructor key={instructor.id} details={instructor}/>
+              ))}
+            </div>
           </div>
         <Footer/>
         <FloatingChatBot/>
-        </div>
         </div>
       </div>
     );

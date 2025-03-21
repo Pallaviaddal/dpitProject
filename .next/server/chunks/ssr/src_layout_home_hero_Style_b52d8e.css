@@ -1,0 +1,18 @@
+/* [project]/src/layout/home/hero/Style.css [app-client] (css) */
+.bg-container {
+  background-color: #00799180;
+  height: 100vh;
+  border-bottom-right-radius: 150px;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+a:hover {
+  text-decoration: none;
+  color: #000;
+}
+
+/*# sourceMappingURL=src_layout_home_hero_Style_b52d8e.css.map*/

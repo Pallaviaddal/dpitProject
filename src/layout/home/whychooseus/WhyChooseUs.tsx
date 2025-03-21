@@ -1,4 +1,5 @@
-import { Crown, Clock, Award, type LucideIcon } from "lucide-react";
+import { Crown, Clock, Award,Globe , type LucideIcon } from "lucide-react";
+import AnimationWhychooseuse from "./AnimationWhychooseuse";
 
 interface Feature {
   icon: LucideIcon;
@@ -11,20 +12,27 @@ const features: Feature[] = [
     icon: Crown,
     title: "Best Industry Leaders",
     description:
-      "Learn from top industry experts who bring real-world experience and cutting-edge knowledge to every lesson, ensuring you receive the highest quality education.",
+      "Learn from top industry experts with years of real-world experience. Our instructors bring cutting-edge knowledge and hands-on insights to every lesson, ensuring you receive the highest quality education.",
   },
   {
     icon: Clock,
     title: "Learn Online at Your Own Pace",
     description:
-      "Flexible learning designed around your schedule. Access course materials 24/7 and progress through lessons at a pace that works best for you.",
+      "We offer both online and offline learning options, giving you the flexibility to study anytime, anywhere. Our 24/7 accessible course materials allow you to learn at a pace that suits your schedule.",
   },
   {
     icon: Award,
-    title: "Professional Certification",
+    title: "Hands-On Learning with Real Projects",
     description:
-      "Earn industry-recognized certificates upon completion. Our certifications are valued by employers and demonstrate your expertise in the field.",
+      "Gain practical experience by working on real-world projects. Our project-based learning approach ensures that you can apply your skills confidently in a professional setting.",
   },
+  {
+    icon: Globe ,
+    title: "Community & Networking Opportunities",
+    description:
+      "Join a thriving community of tech enthusiasts, mentors, and industry leaders. Collaborate, share ideas, and grow your professional network through our exclusive events and workshops.",
+  },
+ 
 ];
 
 export default function WhyChooseUs() {
@@ -34,27 +42,19 @@ export default function WhyChooseUs() {
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left Column - Headers */}
-          <div className="space-y-4">
-            <h2 className="text-lg font-medium text-muted-foreground">Features of Our Courses</h2>
-            <h3 className="text-4xl font-bold tracking-tight">Why Choose Us?</h3>
-            <p className="text-lg text-muted-foreground">
-              Discover why thousands of students trust our platform for their educational journey.
-              We combine expertise, flexibility, and quality to deliver an unmatched learning
-              experience.
-            </p>
-          </div>
+            <div className="my-auto"><AnimationWhychooseuse/></div>
 
           {/* Right Column - Features */}
           <div className="space-y-6">
             {features.map((feature, index) => (
               <div key={index}>
                 <div className="flex gap-4 p-6">
-                  <div className="rounded-full bg-[#FF8A3D] p-3 h-fit">
+                  <div className="rounded-full bg-teal-600  p-2 h-fit">
                     <feature.icon className="h-6 w-6 text-white" />
                   </div>
                   <div className="space-y-2">
                     <h4 className="text-xl font-semibold">{feature.title}</h4>
-                    <p className="text-muted-foreground">{feature.description}</p>
+                    <p className="text-muted-foreground text-justify">{feature.description}</p>
                   </div>
                 </div>
               </div>

@@ -5,23 +5,23 @@ import Link from 'next/link';
 function HeroSlider() {
   return (
     <>
-      <div className="relative  bg-teal-600 bg-opacity-80">
-      <div className="relative  max-w-7xl mx-auto px-6 pt-32 pb-32">
+      <div className="relative bg-teal-600 bg-opacity-80">
+      <div className="relative  max-w-7xl mx-auto px-6 pt-20 pb-32">
         <div className="flex items-center space-x-2 mb-8">
           <PlayCircle className="text-orange-500 h-6 w-6" />
           <span className="text-white font-medium">ON-DEMAND VIDEO TRAINING</span>
         </div>
-        <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
-          Education Opens up the Mind
+        <h1 className="text-4xl font-bold text-white mb-6 max-w-2xl">
+          Learn Software Skills Anytime, Anywhere | DataPulse Info Tech
         </h1>
-        <p className="text-xl text-white/90 mb-12 max-w-2xl">
-          Unlock your potential with our comprehensive online courses. Learn from industry experts and advance your career with practical skills that matter.
+        <p className="text-xl text-white/90 mb-12 max-w-xl">
+        Join DataPulse Info Tech to master software skills online or offline. Learn from industry experts and build a future-proof career.
         </p>
         <div className="flex space-x-4 mb-10">
           <button className="bg-orange-500 text-sm/8 text-white px-2 py-2 lg:px-8 lg:py-3 rounded-xl lg:rounded-full hover:bg-teal-600 transition-colors">
             START COURSE
           </button>
-          <Link href="/courses" className="border-2 text-sm/8 border-white text-white px-2 py-2 lg:px-8 lg:py-2 rounded-xl lg:rounded-full hover:bg-white/10 transition-colors">
+          <Link href="/courses" className="border-2 text-sm/8  border-white text-white  lg:px-8 lg:py-3 rounded-xl lg:rounded-full hover:bg-white/10 hover:text-white transition-colors">
             ALL COURSES
           </Link>
         </div>

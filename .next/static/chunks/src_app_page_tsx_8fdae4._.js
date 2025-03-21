@@ -5,9 +5,13 @@
 (globalThis.TURBOPACK_CHUNK_LISTS = globalThis.TURBOPACK_CHUNK_LISTS || []).push({
   "path": "static/chunks/src_app_page_tsx_8fdae4._.js",
   "chunks": [
-    "static/chunks/node_modules_5b89fb._.js",
-    "static/chunks/src_e28919._.js",
-    "static/chunks/node_modules_swiper_477798._.css"
+    "static/chunks/src_33b7f8._.js",
+    "static/chunks/node_modules_next_42b0de._.js",
+    "static/chunks/node_modules_@headlessui_react_dist_dcb3a6._.js",
+    "static/chunks/node_modules_@floating-ui_react_dist_c1a64d._.js",
+    "static/chunks/node_modules_framer-motion_dist_es_ea6903._.js",
+    "static/chunks/node_modules_07e488._.js",
+    "static/chunks/src_layout_home_16fd54._.css"
   ],
   "source": "dynamic"
 });

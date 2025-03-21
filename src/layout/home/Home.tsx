@@ -7,16 +7,18 @@ import Footer from "./footer/Footer";
 import "./Style.css";
 import HeroSlider from "./hero/HeroSlider";
 
-const Home = () => {
+
+function Home() {
   return (
     <div className="bodyContainer">
       <Hero />
-      <HeroSlider/>
+      <HeroSlider />
       <Courses />
       <WhyChooseUs />
       <Testimonials />
+     
     </div>
   );
-};
+}
 
 export default Home;

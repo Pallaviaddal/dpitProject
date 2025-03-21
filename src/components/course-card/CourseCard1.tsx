@@ -22,8 +22,8 @@ interface CourseCard1Props {
 
 export default function CourseCard1({ id, title, description, rating, image}: CourseCard1Props) {
   return (
-    <Card key={id} className="flex flex-col transition delay-50 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110 ">
-      <img src={image} alt={title} className="" />
+    <Card key={id} className="flex  flex-col transition delay-50 duration-200 ease-in-out hover:-translate-y-1 hover:scale-110 ">
+      <img src={image} alt={title} className="w-full h-48" style={{borderTopLeftRadius: '8px',borderTopRightRadius:'8px'}} />
       <CardHeader>
         <CardTitle>{title}</CardTitle>
         <CardDescription>{description}</CardDescription>
@@ -32,8 +32,8 @@ export default function CourseCard1({ id, title, description, rating, image}: Co
         <StarRating rating={Number(rating)} />
       </CardContent>
       <CardFooter className="mt-auto">
-        <div className=" bg-orange-500 hover:bg-teal-600 px-3 py-1 rounded-full">
-          <Link href={`/courses/${id}`} className="w-full">View Course</Link>
+        <div className=" bg-orange-500  hover:bg-teal-600 px-3 py-1 rounded-full">
+          <Link href={`/courses/${id}`} className="w-full text-gray-900">View Course</Link>
         </div>
         {/* <Button className="w-full">View Course</Button> */}
       </CardFooter>

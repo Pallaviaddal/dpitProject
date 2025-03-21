@@ -10,7 +10,7 @@ export default function Contact() {
   return (
     <div className='bodyContainer'>
       <Hero />
-      <div className="relative bg-teal-600 bg-opacity-80">
+      <div className="relative bg-teal-600 bg-opacity-80 pt-24">
           <div className="relative max-w-7xl mx-auto p-4 pt-32 pb-32 ">
             <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
               Contact Us
@@ -53,7 +53,7 @@ export default function Contact() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Link href="https://x.com/datapulse2050"  className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white">
+                    <Link href="https://x.com/datapulse2050"  className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white  text-gray-900">
                       <Twitter className="h-4 w-4" />
                       <span className="sr-only">Twitter</span>
                     </Link>
@@ -66,7 +66,7 @@ export default function Contact() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Link href="https://www.instagram.com/datapulse52/profilecard/?igsh=MWlxem1vZzFlaDg2YQ==" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white">
+                    <Link href="https://www.instagram.com/datapulse52/profilecard/?igsh=MWlxem1vZzFlaDg2YQ==" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white  text-gray-900">
                       <Instagram className="h-4 w-4" />
                       <span className="sr-only">Instagram</span>
                     </Link>
@@ -79,7 +79,7 @@ export default function Contact() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Link href="https://www.linkedin.com/groups/14589161/" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white">
+                    <Link href="https://www.linkedin.com/groups/14589161/" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white  text-gray-900">
                       <Linkedin className="h-4 w-4" />
                       <span className="sr-only">LinkedIn</span>
                     </Link>
@@ -92,7 +92,7 @@ export default function Contact() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Link href="https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white">
+                    <Link href="https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white  text-gray-900">
                       <PhoneCall className="h-4 w-4" />
                       <span className="sr-only">LinkedIn</span>
                     </Link>
@@ -105,7 +105,7 @@ export default function Contact() {
               <TooltipProvider>
                 <Tooltip>
                   <TooltipTrigger asChild>
-                    <Link href="https://m.youtube.com/channel/UCxYAfQ3kuwPpjurHSIpAb1Q" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white">
+                    <Link href="https://m.youtube.com/channel/UCxYAfQ3kuwPpjurHSIpAb1Q" className="rounded-full p-2 border border-input bg-background hover:bg-black hover:text-white  text-gray-900">
                       <Youtube className="h-4 w-4" />
                       <span className="sr-only">LinkedIn</span>
                     </Link>

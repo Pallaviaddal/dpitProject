@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack://[project]/src/layout/home/hero/Style.css"],"sourcesContent":[".bg-container{\r\n    background-color: rgba(0, 121, 145, 0.5);\r\n    height: 100vh;\r\n    border-bottom-right-radius: 150px;\r\n}\r\na{\r\n    text-decoration: none;\r\n    color: black;\r\n  }\r\n  a:hover{\r\n    text-decoration: none;\r\n    color: black;\r\n  }"],"names":[],"mappings":"AAAA;;;;;;AAKA;;;;;AAIE"}},
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

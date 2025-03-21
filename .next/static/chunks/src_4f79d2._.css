@@ -1,0 +1,33 @@
+/* [project]/src/app/courses/Style.css [app-client] (css) */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.bodyContainer {
+  font-family: Roboto, sans-serif;
+  background-color: #22323d;
+  background-image: url("https://t3.ftcdn.net/jpg/03/48/39/74/360_F_348397404_wXuf22GUPNAh67htBZZnaDSx3Bj92yep.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  height: 100vh;
+}
+
+.bg-container {
+  background-color: #00799180;
+  height: 50vh;
+  border-bottom-right-radius: 100px;
+}
+
+
+/* [project]/src/layout/home/hero/Style.css [app-client] (css) */
+.bg-container {
+  background-color: #00799180;
+  height: 90vh;
+  border-bottom-right-radius: 150px;
+}
+
+
+/*# sourceMappingURL=src_4f79d2._.css.map*/

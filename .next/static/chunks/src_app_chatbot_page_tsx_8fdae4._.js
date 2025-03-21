@@ -1,0 +1,12 @@
+(globalThis.TURBOPACK = globalThis.TURBOPACK || []).push([
+    "static/chunks/src_app_chatbot_page_tsx_8fdae4._.js",
+    {},
+]);
+(globalThis.TURBOPACK_CHUNK_LISTS = globalThis.TURBOPACK_CHUNK_LISTS || []).push({
+  "path": "static/chunks/src_app_chatbot_page_tsx_8fdae4._.js",
+  "chunks": [
+    "static/chunks/node_modules_357f3e._.js",
+    "static/chunks/src_9eb5b2._.js"
+  ],
+  "source": "dynamic"
+});

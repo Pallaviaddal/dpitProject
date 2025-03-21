@@ -33,12 +33,12 @@ function Community() {
     return (
         <>
             {/* Community Section */}
-            <div className="flex justify-center w-full bg-gray-100 py-24">
+            <div className="flex justify-center w-full bg-gray-100 py-24 mt-10">
                 <div className="flex flex-col items-center justify-center w-full">
                     <h3 className="text-4xl font-bold tracking-tight">
                         Join Our Community
                     </h3>
-                    <p className="text-md mt-2 font-medium text-muted-foreground">
+                    <p className="text-md mt-2 ps-5 text-muted-foreground">
                         Enter your email address to register for our newsletter subscription!
                     </p>
                     <form className="w-full flex flex-col items-center">
@@ -67,8 +67,6 @@ function Community() {
                     </form>
                 </div>
             </div>
-
-            {/* Popup - Only show when email is valid */}
             {showPopup && (
                 <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center">
                     <div className="bg-white p-6 rounded-lg shadow-lg w-96">
@@ -79,8 +77,6 @@ function Community() {
                             </button>
                         </div>
                         <p className="text-gray-600 mt-2">Please complete your details below:</p>
-
-                        {/* Form Inside Popup */}
                         <form className="flex flex-col mt-4">
                             <label className="text-md font-bold">Name:</label>
                             <input type="text" placeholder="Enter your name" className="p-2 border rounded-md" required />

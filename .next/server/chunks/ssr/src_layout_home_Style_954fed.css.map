@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/DreconProjects/dpit/src/layout/home/Style.css"],"sourcesContent":["*{\r\n    padding: 0;\r\n    margin: 0;\r\n}\r\n.bodyContainer{\r\n    font-family: 'Roboto', sans-serif;\r\n    background-color: rgb(34, 50, 61);\r\n    background-image: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');\r\n    background-size: cover;\r\n    background-repeat: no-repeat;\r\n    background-attachment: fixed;\r\n    background-position: center;\r\n    height: 100vh;\r\n\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;AAIA"}},
+    {"offset": {"line": 16, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

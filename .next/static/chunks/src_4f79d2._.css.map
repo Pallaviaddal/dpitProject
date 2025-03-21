@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/DreconProjects/dpit/src/app/courses/Style.css"],"sourcesContent":["*{\r\n    padding: 0;\r\n    margin: 0;\r\n}\r\n.bodyContainer{\r\n    font-family: 'Roboto', sans-serif;\r\n    background-color: rgb(34, 50, 61);\r\n    background-image: url('https://t3.ftcdn.net/jpg/03/48/39/74/360_F_348397404_wXuf22GUPNAh67htBZZnaDSx3Bj92yep.jpg');\r\n    background-size: cover;\r\n    background-repeat: no-repeat;\r\n    background-attachment: fixed;\r\n    background-position: center;\r\n    \r\n    height: 100vh;\r\n\r\n}\r\n.bg-container{\r\n    background-color: rgba(0, 121, 145, 0.5);\r\n    height: 50vh;\r\n    border-bottom-right-radius: 100px;\r\n}"],"names":[],"mappings":"AAAA;;;;;AAIA;;;;;;;;;;;AAYA"}},
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 25, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/DreconProjects/dpit/src/layout/home/hero/Style.css"],"sourcesContent":[".bg-container{\r\n    background-color: rgba(0, 121, 145, 0.5);\r\n    height: 90vh;\r\n    border-bottom-right-radius: 150px;\r\n}"],"names":[],"mappings":"AAAA"}},
+    {"offset": {"line": 30, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

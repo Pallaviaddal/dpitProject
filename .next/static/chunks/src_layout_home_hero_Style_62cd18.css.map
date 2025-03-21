@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/DreconProjects/dpit/src/layout/home/hero/Style.css"],"sourcesContent":[".bg-container{\r\n    background-color: rgba(0, 121, 145, 0.5);\r\n    height: 90vh;\r\n    border-bottom-right-radius: 150px;\r\n}"],"names":[],"mappings":"AAAA"}},
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

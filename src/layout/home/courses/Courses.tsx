@@ -18,13 +18,11 @@ const Courses = () => {
               </h3>
             </div>
             <div className="space-y-6">
-              <p className="text text-muted-foreground  leading-relaxed">
-                Discover our curated selection of courses designed to elevate your skills and
-                advance your career. From cutting-edge technology to timeless business strategies,
-                our expert-led programs offer practical knowledge and hands-on experience to help
-                you thrive in today&apos;s competitive landscape.
+              <p className="text text-muted-foreground text-justify leading-relaxed">
+              Master the most in-demand technologies and frameworks in the industry. 
+              Our courses cover the latest tools to help you build real-world applications with confidence.
               </p>
-              <Link href="/courses" className="group transition delay-150 duration-300 ease-in-out hover:-translate-y-0 hover:scale-110 hover:bg-teal-500 flex flex-row bg-orange-500 w-48 text-white px-6 py-2 rounded-full  transition-colors duration-200">
+              <Link href="/courses" className="group transition delay-150 no-underline duration-300 ease-in-out hover:-translate-y-0 hover:scale-110 hover:bg-teal-500 flex flex-row bg-orange-500 w-48 text-white px-6 py-2 rounded-full  transition-colors duration-200">
                 View All Courses
                 <ArrowRight className="ml-2 mt-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>

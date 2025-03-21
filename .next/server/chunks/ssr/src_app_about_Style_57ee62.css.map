@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/DreconProjects/dpit/src/app/about/Style.css"],"sourcesContent":["*{\r\n    padding: 0;\r\n    margin: 0;\r\n}\r\n.bodyContainer{\r\n    font-family: 'Roboto', sans-serif;\r\n    background-color: rgb(34, 50, 61);\r\n    background-image: url('https://thumbs.dreamstime.com/b/agile-software-development-business-internet-techology-concept-100573268.jpg');\r\n    background-size: cover;\r\n    background-repeat: no-repeat;\r\n    background-attachment: fixed;\r\n    background-position: center;\r\n    height: 80%;\r\n    \r\n}\r\n.bg-container{\r\n    background-color: rgba(0, 121, 145, 0.5);\r\n    height: 100vh;\r\n}\r\n.aboutCourse{\r\n    background-image: url('https://ik.imagekit.io/edtechdigit/usaii/content/images/impact-of-integrating-artificial-intelligence-in-software-engineering.jpg');\r\n   \r\n    /* background-repeat: no-repeat; */\r\n    /* position: relative; */\r\n    background-size: cover;\r\n    background-attachment: fixed;\r\n    backface-visibility: visible;\r\n    \r\n    \r\n}\r\n.aboutBackgrund{\r\n    backdrop-filter:invert(40%);\r\n    \r\n}"],"names":[],"mappings":"AAAA;;;;;AAIA;;;;;;;;;;;AAWA;;;;;AAIA;;;;;;;AAWA"}},
+    {"offset": {"line": 32, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

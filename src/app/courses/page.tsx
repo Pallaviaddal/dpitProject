@@ -2,9 +2,7 @@ import React from 'react'
 import './Style.css'
 import Hero from '@/layout/home/hero/Hero';
 import CourseCard1 from "@/components/course-card/CourseCard1";
-import { Button } from "@/components/ui/button";
 import courses from "@/lib/content/courses";
-import { ArrowRight } from "lucide-react";
 import Footer from '@/layout/home/footer/Footer';
 import FloatingChatBot from '@/layout/home/hero/FloatingChatBot';
 
@@ -38,12 +36,10 @@ export default function Courses() {
                     Expand your knowledge with our courses
                   </h3>
                 </div>
-                <div className="space-y-6">
-                  <p className="text text-muted-foreground leading-relaxed">
-                    Discover our curated selection of courses designed to elevate your skills and
-                    advance your career. From cutting-edge technology to timeless business strategies,
-                    our expert-led programs offer practical knowledge and hands-on experience to help
-                    you thrive in today&apos;s competitive landscape.
+                <div className="space-y-6 ">
+                  <p className="text text-muted-foreground leading-relaxed text-justify">
+                    Master the most in-demand technologies and frameworks in the industry. 
+                    Our courses cover the latest tools to help you build real-world applications with confidence.
                   </p>
                 </div>
               </div>

@@ -1,0 +1,26 @@
+/* [project]/src/app/contact/Style.css [app-client] (css) */
+* {
+  padding: 0;
+  margin: 0;
+  overflow-x: none;
+}
+
+.bodyContainer {
+  font-family: Roboto, sans-serif;
+  background-color: #22323d;
+  background-image: url("https://thumbs.dreamstime.com/b/agile-software-development-business-internet-techology-concept-100573268.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  height: 80%;
+}
+
+.bg-container {
+  background-color: #00799180;
+  height: 50vh;
+  border-bottom-right-radius: 100px;
+}
+
+
+/*# sourceMappingURL=src_app_contact_Style_83f6c9.css.map*/

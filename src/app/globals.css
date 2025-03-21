@@ -5,6 +5,14 @@
 body {
   font-family: Arial, Helvetica, sans-serif;
 }
+Link{
+  text-decoration: none;
+  color: black;
+}
+Link:hover{
+  text-decoration: none;
+  color: black;
+}
 
 @layer base {
   :root {
