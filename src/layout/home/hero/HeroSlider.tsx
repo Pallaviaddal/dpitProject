@@ -21,7 +21,7 @@ function HeroSlider() {
           <button className="bg-orange-500 text-sm/8 text-white px-2 py-2 lg:px-8 lg:py-3 rounded-xl lg:rounded-full hover:bg-teal-600 transition-colors">
             START COURSE
           </button>
-          <Link href="/courses" className="border-2 text-sm/8  border-white text-white  lg:px-8 lg:py-3 rounded-xl lg:rounded-full hover:bg-white/10 hover:text-white transition-colors">
+          <Link href="/courses" className="border-2 text-sm/8 px-2 py-2 border-white text-white  lg:px-8 lg:py-3 rounded-xl lg:rounded-full hover:bg-white/10 hover:text-white transition-colors">
             ALL COURSES
           </Link>
         </div>

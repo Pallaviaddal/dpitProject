@@ -1,16 +1,44 @@
 "use client";
-
+import { SetStateAction, useState } from "react";
 import * as React from "react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { Instagram, Linkedin, Send, Twitter,PhoneCall, Youtube } from "lucide-react";
 import Link from "next/link";
 import Community from "../community/Community";
 
+import { Button, Input } from "@headlessui/react";
+
 const Footer = () => {
-  const [email, setEmail] = React.useState("");
-  const [isValid, setIsValid] = React.useState(false);
+  const [email, setEmail] = useState("");
+    const [message, setMessage] = useState("");
+    const [showPopup, setShowPopup] = useState(false);
+
+    const validateEmail = (email: string) => {
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // Basic email validation
+        return emailRegex.test(email);
+    }
+
+
+    const handleEmailChange = (e: { target: { value: SetStateAction<string>; }; }) => {
+        setEmail(e.target.value);
+        setMessage(""); // Clear previous messages
+    };
+
+    const handleSubscribe = (e: { preventDefault: () => void; }) => {
+        e.preventDefault();
+        if (!email.trim()) {
+            setMessage("⚠️ Please enter a valid email.");
+            setShowPopup(false);
+        } else if (!validateEmail(email)) {
+            setMessage("⚠️ Email must contain '@', '.', and a valid domain (e.g., .com, .org).");
+            setShowPopup(false);
+        } else {
+            setMessage(""); // Clear error message
+            setShowPopup(true); // Show the popup
+        }
+      };
+
   return (
     <>
     <Community/>
@@ -22,40 +50,68 @@ const Footer = () => {
             <p className="mb-6 text-muted-foreground">
               Join our newsletter for the latest updates and exclusive offers.
             </p>
-            <form className="relative" onSubmit={(e) => {
-                e.preventDefault();
-                if (isValid) {
-                  window.location.href = "https://www.linkedin.com/groups/14589161/";
-                }
-              }}>
-              <Input
-                type="email"
-                placeholder="Enter your email"
-                className="pr-12 backdrop-blur-sm"
-                value={email}
-                onChange={(e) => {
-                  setEmail(e.target.value);
-                  setIsValid(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e.target.value));
-                }}
-                required
-              />
-              <Button
-                type="button"
-                size="icon"
-                className={`absolute right-1 top-1 h-8 w-8 rounded-full transition-transform hover:scale-105 ${
-                  isValid ? "bg-gray-800 text-white" : "bg-gray-400 cursor-not-allowed"
-                }`}
-                disabled={!isValid}
-                onClick={() => {
-                  if (isValid) {
-                    window.location.href = "https://www.linkedin.com/groups/14589161/";
-                  }
-                }}
-              >
-                <Send className="h-4 w-4 text-white" />
-              </Button>
+            <form className="w-full relative flex flex-col items-center">
+                <Input
+                    type="email"
+                    placeholder="Enter your email"
+                    className="p-2 w-80 mt-2 px-4 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
+                    value={email}
+                    onChange={handleEmailChange}
+                    required
+                />
+                {message && (
+                    <p className={`text-sm mt-1 ${message.includes("⚠️") ? "text-red-500" : "text-green-500"}`}>
+                        {message}
+                    </p>
+                )}
+                <Button
+                    type="submit"
+                    className={`absolute right-1 top-1 h-8 w-8 rounded-full transition-transform hover:scale-105
+                    ${!email.trim() ? "bg-gray-400 mt-2 me-2 cursor-not-allowed": "bg-gray-800 mt-2 me-2 text-white"}`}
+                    onClick={handleSubscribe}
+                    disabled={!email.trim()}
+                >
+                    <Send className="h-4 w-4 m-2 text-gray-100" />
+                </Button>
             </form>
+            {showPopup && (
+                <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center">
+                    <div className="bg-white p-6 rounded-lg shadow-lg w-96">
+                        <div className="flex justify-between items-center">
+                            <h3 className="text-lg font-bold">🎉 Subscription Successful!</h3>
+                            <button onClick={() => setShowPopup(false)} className="text-gray-500 hover:text-black">
+                                ✖
+                            </button>
+                        </div>
+                        <p className="text-gray-600 mt-2">Please complete your details below:</p>
+                        <form className="flex flex-col mt-4">
+                            <label className="text-md font-bold">Name:</label>
+                            <input type="text" placeholder="Enter your name" className="p-2 border rounded-md" required />
 
+                            <label className="text-md mt-2 font-bold">Phone:</label>
+                            <input type="tel" placeholder="Enter your phone" className="p-2 mb-2 border rounded-md" required  pattern="[0-9]{10}"/>
+
+                            <label className="text-md mt-2 font-bold">Email:</label>
+                            <input type="email" value={email} className="p-2 border rounded-md bg-gray-100" disabled />
+
+                            <label className="text-md mt-2 font-bold">Education Status:</label>
+                            <input type="text" placeholder="Enter your education status" className="p-2 border rounded-md" required />
+
+                            <label className="text-md mt-2 font-bold">Select Course:</label>
+                            <select className="p-2 border rounded-md mt-2" required>
+                                <option value="Python">Python</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="Digital Marketing">Digital Marketing</option>
+                                <option value="Data Engineering">Data Engineering</option>
+                            </select>
+
+                            <button type="submit" className="bg-orange-500 text-white p-2 rounded-md mt-4 hover:bg-teal-600">
+                                Submit
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            )}
             <div className="absolute -right-4 top-0 h-24 w-24 rounded-full bg-primary/10 blur-2xl" />
           </div>
           <div>

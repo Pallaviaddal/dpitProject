@@ -16,15 +16,15 @@ function classNames(...classes: string[]) {
 export default function Hero() {
   return (
     <Disclosure as="nav" className="bg-teal-600 bg-opacity-80 pt-5">
-      <div className="my-auto max-w-7xl px-2 md:px-6 lg:px-8">
+      <div className="my-auto w-full px-2 md:px-6 lg:px-8">
         <div className="relative flex h-16 items-center justify-center">
           {/* Logo */}
-          <div className="flex shrink-0 items-center">
+          <div className="">
             <Link href="/">
               <img
-                alt="Your Company"
+                alt="DPI Logo"
                 src="https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png"
-                width={"200"} className='ms-10'
+                width={"200"} className=''
               />
             </Link>
           </div>
@@ -42,13 +42,13 @@ export default function Hero() {
                       item.current
                         ? 'bg-gray-900 text-white'
                         : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-white',
-                      'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[15px]'
+                      'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[17px]'
                     )}
                   >
                     {item.name}
                   </a>
                 ))}
-              <a href="/get-started" className=" bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-2 rounded-full lg:text-sm transition-colors duration-200">
+              <a href="/get-started" className=" bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-3 rounded-full lg:text-sm transition-colors duration-200">
               START LEARNING</a>
               </div>
             </div>
@@ -83,8 +83,8 @@ export default function Hero() {
               {item.name}
             </DisclosureButton>
           ))}
-              <div className='sm:py-5'>
-              <a href="/get-started" className=" bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-2 rounded-full transition-colors duration-200">
+              <div className='py-5 lg:py-0'>
+              <a href="/get-started" className=" bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-3 rounded-full transition-colors duration-200">
               START LEARNING</a>
               </div>
         </div>
