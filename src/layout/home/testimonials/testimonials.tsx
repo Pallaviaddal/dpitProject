@@ -19,9 +19,10 @@ const Testimonials = () => {
   const maxDisplayed = 6;
 
   return (
-    <div className="bg-white">
+    <>
+      <div className=" bg-gray-50">
       <div className="flex flex-col items-center p-4 justify-center container max-w-7xl mx-auto">
-        <div className="flex flex-col gap-5 mb-8">
+        <div className="flex flex-col gap-5 my-8">
           <h2 className="text-center text-4xl font-medium">What Our Students Say</h2>
           <p className=" text-muted-foreground p-4">
             {description.split("<br />").map((line, i) => (
@@ -76,8 +77,9 @@ const Testimonials = () => {
           </>
         )}
       </div>
-      <Footer/>
     </div>
+      <Footer/>
+    </>
   );
 };
 

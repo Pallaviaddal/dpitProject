@@ -44,7 +44,7 @@ export default function Courses() {
                 </div>
               </div>
             </div>
-            <div className=" ps-10 pe-10 grid gap-12 pt-10 lg:grid-cols-3 lg:gap-16">
+            <div className=" ps-10 pe-10 grid gap-12 py-10 lg:grid-cols-3 md:grid-cols-2 lg:gap-16">
               {courses.map((course) => (
                 <CourseCard1 key={course.id} {...course} />
               ))}

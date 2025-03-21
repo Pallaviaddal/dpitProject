@@ -42,7 +42,7 @@ const Footer = () => {
   return (
     <>
     <Community/>
-      <footer className="relative text-foreground transition-colors duration-300">
+      <footer className="relative text-foreground transition-colors bg-white duration-300">
       <div className="container mx-auto px-4 py-12 md:px-6 lg:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="relative">
@@ -54,7 +54,7 @@ const Footer = () => {
                 <Input
                     type="email"
                     placeholder="Enter your email"
-                    className="p-2 w-80 mt-2 px-4 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
+                    className="p-2 w-full mt-2 px-4 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary"
                     value={email}
                     onChange={handleEmailChange}
                     required

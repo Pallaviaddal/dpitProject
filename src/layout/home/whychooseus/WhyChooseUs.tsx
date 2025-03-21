@@ -37,18 +37,18 @@ const features: Feature[] = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="py-16 px-4 md:px-6 bg-white lg:px-8 relative">
-      <div className="absolute inset-0 p-4 bg-[linear-gradient(to_right,#8988882c_1px,transparent_1px),linear-gradient(to_bottom,#8988882c_1px,transparent_1px)] bg-[size:25px_40px] [mask-image:radial-gradient(ellipse_80%_100%_at_50%_0%,#000_70%,transparent_110%)]"></div>
+    <section className="py-16 px-4 md:px-6  bg-gray-50 lg:px-8 relative">
+      <div className="absolute inset-0 p-4 "></div>
       <div className="max-w-7xl mx-auto">
         <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left Column - Headers */}
             <div className="my-auto"><AnimationWhychooseuse/></div>
 
           {/* Right Column - Features */}
-          <div className="space-y-6">
+          <div className="">
             {features.map((feature, index) => (
               <div key={index}>
-                <div className="flex gap-4 p-6">
+                <div className="flex gap-4 px-6 py-3">
                   <div className="rounded-full bg-teal-600  p-2 h-fit">
                     <feature.icon className="h-6 w-6 text-white" />
                   </div>
