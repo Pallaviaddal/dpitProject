@@ -7,16 +7,16 @@ const testimonialsData: {
 }[] = [
   {
     image:
-      "https://images.unsplash.com/photo-1633332755192-727a05c4013d?q=80&w=1780&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    text: "I'm blown away by the versatility of the components in this library. They make UI development a breeze!",
+      "https://datapulseinfotech.com/wp-content/uploads/2024/07/WhatsApp-Image-2024-07-12-at-3.41.03-PM-265x300.jpeg",
+    text: `The course was extremely informative and helpful, the trainer was very thorough and knowledgeable. I have since tried use some of the handling techniques  from the trainer.- Rajeshwari`,
     name: "Alice Johnson",
     username: "@alicejohnson",
     social: "https://i.imgur.com/VRtqhGC.png",
   },
   {
     image:
-      "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1780&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    text: "Using this component library has significantly speed up our development process. The quality and ease of integration are remarkable!",
+      "https://datapulseinfotech.com/wp-content/uploads/2024/07/WhatsApp-Image-2024-07-12-at-3.41.03-PM-1.jpeg",
+    text: " This course was useful for my work life. I have struggled in the past but doing this course I have a good knowledge and know the right functionalities for coding.- Aziz  ",
     name: "David Smith",
     username: "@davidsmith",
     social: "https://i.imgur.com/VRtqhGC.png",

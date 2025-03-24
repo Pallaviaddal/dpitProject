@@ -18,15 +18,16 @@
     height: 100vh;
 }
 .aboutCourse{
-    background-image: url('https://ik.imagekit.io/edtechdigit/usaii/content/images/impact-of-integrating-artificial-intelligence-in-software-engineering.jpg');
-   
+    background-image:url('https://ik.imagekit.io/edtechdigit/usaii/content/images/impact-of-integrating-artificial-intelligence-in-software-engineering.jpg');
+    height:max-content;
     background-size: cover;
     background-attachment: fixed;
-    backface-visibility: visible;
-    
-    
+    backface-visibility: visible;   
+    color: rgb(255, 255, 255);
+    background-blend-mode:saturation;
 }
 .aboutBackgrund{
-    backdrop-filter:invert(40%);
+    background-color: rgba(20, 184, 166,.8);
     
 }
+

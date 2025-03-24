@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack://[project]/src/layout/home/details/Style.css"],"sourcesContent":[".aboutCourse{\r\n    background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3lzdGVtfGVufDB8fDB8fHww');\r\n    height:max-content;\r\n    background-size: cover;\r\n    background-attachment: fixed;\r\n    backface-visibility: visible;   \r\n    color: rgb(255, 255, 255);\r\n    background-blend-mode:saturation;\r\n}\r\n.aboutBackgrund{\r\n    background-color: rgba(20, 184, 166,.8);\r\n}\r\n"],"names":[],"mappings":"AAAA;;;;;;;;;;AASA"}},
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

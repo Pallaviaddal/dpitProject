@@ -17,7 +17,7 @@ function Home() {
       <CourseIcons/>
       <WhyChooseUs />
       <Courses />
-      <Details />
+      {/* <Details /> */}
       <Testimonials />
      
     </div>

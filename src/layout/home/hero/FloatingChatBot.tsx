@@ -108,7 +108,7 @@ function FloatingChatBot() {
       </button>
 
       {showPopup && (
-        <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-end p-3 items-center">
+        <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-end p-3 lg:items-end items-center lg:pb-24">
           <div className="bg-white p-6 rounded-lg shadow-lg w-96">
             
             <div className="flex justify-between items-center">

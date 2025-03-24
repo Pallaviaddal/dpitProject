@@ -62,7 +62,7 @@ export default function About() {
                 </div>
               </div>
               <div className="aboutCourse text-white mt-10 ">
-                <div className="aboutBackgrund">
+                <div className="bg-teal-600 bg-opacity-70">
                   <div className="grid gap-6 lg:grid-cols-3 text-center  lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto">
                     <div className="pt-4 ">
                         <h3 className="text-md font-bold">Learn From Industry Leaders</h3>

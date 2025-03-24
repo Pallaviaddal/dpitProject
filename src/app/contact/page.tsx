@@ -44,7 +44,7 @@ export default function Contact() {
               <Phone className="pe-2 me-2"/>
               <p>+91 8309048425</p>
             </div>
-            <div className="flex mt-3 flex-row grid md:grid-cols-12 sm:grid-cols-12 gap-2">
+            <div className="mt-3 flex-row grid md:grid-cols-12 sm:grid-cols-12 gap-2">
               <div className="md:col-span-3">
                 <p className="mt-2 font-bold">Keep in Touch</p>
               </div>
@@ -122,7 +122,7 @@ export default function Contact() {
              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3807.93531386352!2d78.51849287547296!3d17.366845383516864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb98f685555555%3A0xeb8881c9de2c0cd8!2sData%20Pulse%20Infotech!5e0!3m2!1sen!2sin!4v1740485773051!5m2!1sen!2sin" className="w-full h-64" allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
-          <div className="md:col-span-6 ms-10 me-10 flex flex-col justify-center p-10 rounded-lg border bg-card drop-shadow-[0_35px_35px_rgba(0,0,0,0.25)] text-card-foreground shadow-lg m-auto">
+          <div className="md:col-span-6 ms-10 me-10 mb-10 flex flex-col justify-center p-10 rounded-lg border bg-card shadow-lg text-card-foreground  m-auto">
               <AnimationContact/>
           </div>
         </div>

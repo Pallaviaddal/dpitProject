@@ -90,19 +90,19 @@ function Hero() {
         className: "bg-teal-600 bg-opacity-80 pt-5",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "my-auto max-w-7xl px-2 md:px-6 lg:px-8",
+                className: "my-auto w-full px-2 md:px-6 lg:px-8",
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "relative flex h-16 items-center justify-center",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "flex shrink-0 items-center",
+                            className: "",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                 href: "/",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
-                                    alt: "Your Company",
+                                    alt: "DPI Logo",
                                     src: "https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png",
                                     width: "200",
-                                    className: "ms-10"
+                                    className: ""
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/home/hero/Hero.tsx",
                                     lineNumber: 24,
@@ -128,7 +128,7 @@ function Hero() {
                                         navigation.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                 href: item.href,
                                                 "aria-current": item.current ? 'page' : undefined,
-                                                className: classNames(item.current ? 'bg-gray-900 text-white' : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-white', 'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[15px]'),
+                                                className: classNames(item.current ? 'bg-gray-900 text-white' : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-white', 'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[17px]'),
                                                 children: item.name
                                             }, item.name, false, {
                                                 fileName: "[project]/src/layout/home/hero/Hero.tsx",
@@ -137,7 +137,7 @@ function Hero() {
                                             }, this)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                             href: "/get-started",
-                                            className: " bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-2 rounded-full lg:text-sm transition-colors duration-200",
+                                            className: " bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-3 rounded-full lg:text-sm transition-colors duration-200",
                                             children: "START LEARNING"
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/home/hero/Hero.tsx",
@@ -210,10 +210,10 @@ function Hero() {
                                 columnNumber: 13
                             }, this)),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "sm:py-5",
+                            className: "py-5 lg:py-0",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "/get-started",
-                                className: " bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-2 rounded-full transition-colors duration-200",
+                                className: " bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-3 rounded-full transition-colors duration-200",
                                 children: "START LEARNING"
                             }, void 0, false, {
                                 fileName: "[project]/src/layout/home/hero/Hero.tsx",
@@ -505,7 +505,7 @@ function About() {
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                     className: "aboutCourse text-white mt-10 ",
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "aboutBackgrund",
+                                        className: "bg-teal-600 bg-opacity-70",
                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "grid gap-6 lg:grid-cols-3 text-center  lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto",
                                             children: [

@@ -22,13 +22,16 @@
 
 .aboutCourse {
   background-image: url("https://ik.imagekit.io/edtechdigit/usaii/content/images/impact-of-integrating-artificial-intelligence-in-software-engineering.jpg");
+  height: max-content;
   background-size: cover;
   background-attachment: fixed;
   backface-visibility: visible;
+  color: #fff;
+  background-blend-mode: saturation;
 }
 
 .aboutBackgrund {
-  backdrop-filter: invert(40%);
+  background-color: #14b8a6cc;
 }
 
 

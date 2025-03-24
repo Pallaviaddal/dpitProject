@@ -1,0 +1,63 @@
+/* [project]/src/layout/home/Style.css [app-client] (css) */
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.bodyContainer {
+  font-family: Roboto, sans-serif;
+  background-color: #22323d;
+  background-image: url("https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  height: 80%;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+a:hover {
+  text-decoration: none;
+  color: #000;
+}
+
+
+/* [project]/src/layout/home/hero/Style.css [app-client] (css) */
+.bg-container {
+  background-color: #00799180;
+  height: 100vh;
+  border-bottom-right-radius: 150px;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+a:hover {
+  text-decoration: none;
+  color: #000;
+}
+
+
+/* [project]/src/layout/home/details/Style.css [app-client] (css) */
+.aboutCourse {
+  background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3lzdGVtfGVufDB8fDB8fHww");
+  height: max-content;
+  background-size: cover;
+  background-attachment: fixed;
+  backface-visibility: visible;
+  color: #fff;
+  background-blend-mode: saturation;
+}
+
+.aboutBackgrund {
+  background-color: #14b8a6cc;
+}
+
+
+/*# sourceMappingURL=src_layout_home_80226e._.css.map*/
