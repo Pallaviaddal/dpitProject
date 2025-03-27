@@ -35,8 +35,10 @@ export default function Instructors() {
             <h1 className="text-5xl font-bold text-white mb-6 max-w-2xl">
             Instructors
             </h1>
-            <p className=" text-white/90 mb-12 max-w-2xl">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+            <p className=" text-white/90 mb-12 text-lg max-w-2xl">
+                At Pulse Infotech Edutech, our instructors are more than just teachers—they are industry experts, mentors, 
+                and innovators dedicated to shaping the future of learning. With extensive experience in cutting-edge technologies, 
+                real-world problem-solving, and industry best practices, they bring practical knowledge and hands-on expertise to every lesson.
             </p>
           </div>
           <div className="absolute bottom-0 left-0 right-0 ">
@@ -52,10 +54,8 @@ export default function Instructors() {
             <h1 className="text-2xl font-bold">Our Instructors</h1>
             </div>
             <div className=" py-10  col-span-8 md:ps-10 md:pe-10 lg:p-3">
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
-                sed do eiusmod tempor 
-                incididunt ut labore et dolore magna aliqua. 
-                Ut enim ad minim.</p>
+              <p>At Data Pulse Infotech, our instructors don’t just 
+                impart knowledge—they ignite curiosity, inspire innovation, and empower learners to take control of their future.</p>
             </div>
           </div>
         </div>

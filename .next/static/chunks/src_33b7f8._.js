@@ -468,306 +468,67 @@ __turbopack_esm__({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
-;
-var _s = __turbopack_refresh__.signature();
 ;
 function Community() {
-    _s();
-    const [email, setEmail] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
-    const [message, setMessage] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])("");
-    const [showPopup, setShowPopup] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(false);
-    const validateEmail = (email)=>{
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // Basic email validation
-        return emailRegex.test(email);
-    };
-    const handleEmailChange = (e)=>{
-        setEmail(e.target.value);
-        setMessage(""); // Clear previous messages
-    };
-    const handleSubscribe = (e)=>{
-        e.preventDefault();
-        if (!email.trim()) {
-            setMessage("⚠️ Please enter a valid email.");
-            setShowPopup(false);
-        } else if (!validateEmail(email)) {
-            setMessage("⚠️ Email must contain '@', '.', and a valid domain (e.g., .com, .org).");
-            setShowPopup(false);
-        } else {
-            setMessage(""); // Clear error message
-            setShowPopup(true); // Show the popup
-        }
-    };
+    // const [email, setEmail] = useState("");
+    // const [message, setMessage] = useState("");
+    // const [showPopup, setShowPopup] = useState(false);
+    // const validateEmail = (email: string) => {
+    //     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // Basic email validation
+    //     return emailRegex.test(email);
+    // };
+    // const handleEmailChange = (e: { target: { value: SetStateAction<string>; }; }) => {
+    //     setEmail(e.target.value);
+    //     setMessage(""); // Clear previous messages
+    // };
+    // const handleSubscribe = (e: { preventDefault: () => void; }) => {
+    //     e.preventDefault();
+    //     if (!email.trim()) {
+    //         setMessage("⚠️ Please enter a valid email.");
+    //         setShowPopup(false);
+    //     } else if (!validateEmail(email)) {
+    //         setMessage("⚠️ Email must contain '@', '.', and a valid domain (e.g., .com, .org).");
+    //         setShowPopup(false);
+    //     } else {
+    //         setMessage(""); // Clear error message
+    //         setShowPopup(true); // Show the popup
+    //     }
+    // };
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
-        children: [
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "flex justify-center w-full bg-gray-100 py-24 mt-10",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "flex flex-col items-center justify-center w-full",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                            className: "text-4xl font-bold tracking-tight",
-                            children: "Join Our Community"
-                        }, void 0, false, {
-                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                            lineNumber: 38,
-                            columnNumber: 21
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            className: "text-md mt-2 ps-5 text-muted-foreground",
-                            children: "Enter your email address to register for our newsletter subscription!"
-                        }, void 0, false, {
-                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                            lineNumber: 41,
-                            columnNumber: 21
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                            className: "w-full flex flex-col items-center",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                    type: "email",
-                                    placeholder: "Enter your email",
-                                    className: "p-2 w-80 mt-2 px-4 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-primary",
-                                    value: email,
-                                    onChange: handleEmailChange,
-                                    required: true
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 45,
-                                    columnNumber: 25
-                                }, this),
-                                message && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: `text-sm mt-1 ${message.includes("⚠️") ? "text-red-500" : "text-green-500"}`,
-                                    children: message
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 54,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    type: "submit",
-                                    className: `bg-orange-500 pt-2 pb-2 hover:bg-teal-600 text-white px-10 mt-2 rounded-full focus:outline-none focus:ring-2 focus:ring-primary 
-                            ${!email.trim() ? "opacity-50 cursor-not-allowed" : ""}`,
-                                    onClick: handleSubscribe,
-                                    disabled: !email.trim(),
-                                    children: "Subscribe"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 58,
-                                    columnNumber: 25
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                            lineNumber: 44,
-                            columnNumber: 21
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                    lineNumber: 37,
-                    columnNumber: 17
-                }, this)
-            }, void 0, false, {
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+            className: "flex justify-center w-full bg-gray-100 py-24 mt-10",
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                className: "flex flex-col items-center justify-center w-full",
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                        className: "text-4xl font-bold tracking-tight",
+                        children: "Join Our Community"
+                    }, void 0, false, {
+                        fileName: "[project]/src/layout/home/community/Community.tsx",
+                        lineNumber: 38,
+                        columnNumber: 21
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "text-md mt-2 ps-5 text-muted-foreground",
+                        children: "Enter your email address to register for our newsletter subscription!"
+                    }, void 0, false, {
+                        fileName: "[project]/src/layout/home/community/Community.tsx",
+                        lineNumber: 41,
+                        columnNumber: 21
+                    }, this)
+                ]
+            }, void 0, true, {
                 fileName: "[project]/src/layout/home/community/Community.tsx",
-                lineNumber: 36,
-                columnNumber: 13
-            }, this),
-            showPopup && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center",
-                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                    className: "bg-white p-6 rounded-lg shadow-lg w-96",
-                    children: [
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "flex justify-between items-center",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    className: "text-lg font-bold",
-                                    children: "🎉 Subscription Successful!"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 74,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    onClick: ()=>setShowPopup(false),
-                                    className: "text-gray-500 hover:text-black",
-                                    children: "✖"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 75,
-                                    columnNumber: 29
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                            lineNumber: 73,
-                            columnNumber: 25
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                            className: "text-gray-600 mt-2",
-                            children: "Please complete your details below:"
-                        }, void 0, false, {
-                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                            lineNumber: 79,
-                            columnNumber: 25
-                        }, this),
-                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
-                            className: "flex flex-col mt-4",
-                            children: [
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                    className: "text-md font-bold",
-                                    children: "Name:"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 81,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                    type: "text",
-                                    placeholder: "Enter your name",
-                                    className: "p-2 border rounded-md",
-                                    required: true
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 82,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                    className: "text-md mt-2 font-bold",
-                                    children: "Phone:"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 84,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                    type: "tel",
-                                    placeholder: "Enter your phone",
-                                    className: "p-2 mb-2 border rounded-md",
-                                    required: true,
-                                    pattern: "[0-9]{10}"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 85,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                    className: "text-md mt-2 font-bold",
-                                    children: "Email:"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 87,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                    type: "email",
-                                    value: email,
-                                    className: "p-2 border rounded-md bg-gray-100",
-                                    disabled: true
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 88,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                    className: "text-md mt-2 font-bold",
-                                    children: "Education Status:"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 90,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
-                                    type: "text",
-                                    placeholder: "Enter your education status",
-                                    className: "p-2 border rounded-md",
-                                    required: true
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 91,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
-                                    className: "text-md mt-2 font-bold",
-                                    children: "Select Course:"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 93,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
-                                    className: "p-2 border rounded-md mt-2",
-                                    required: true,
-                                    children: [
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                            value: "Python",
-                                            children: "Python"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                                            lineNumber: 95,
-                                            columnNumber: 33
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                            value: "Web Development",
-                                            children: "Web Development"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                                            lineNumber: 96,
-                                            columnNumber: 33
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                            value: "Digital Marketing",
-                                            children: "Digital Marketing"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                                            lineNumber: 97,
-                                            columnNumber: 33
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
-                                            value: "Data Engineering",
-                                            children: "Data Engineering"
-                                        }, void 0, false, {
-                                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                                            lineNumber: 98,
-                                            columnNumber: 33
-                                        }, this)
-                                    ]
-                                }, void 0, true, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 94,
-                                    columnNumber: 29
-                                }, this),
-                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                    type: "submit",
-                                    className: "bg-orange-500 text-white p-2 rounded-md mt-4 hover:bg-teal-600",
-                                    children: "Submit"
-                                }, void 0, false, {
-                                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                                    lineNumber: 101,
-                                    columnNumber: 29
-                                }, this)
-                            ]
-                        }, void 0, true, {
-                            fileName: "[project]/src/layout/home/community/Community.tsx",
-                            lineNumber: 80,
-                            columnNumber: 25
-                        }, this)
-                    ]
-                }, void 0, true, {
-                    fileName: "[project]/src/layout/home/community/Community.tsx",
-                    lineNumber: 72,
-                    columnNumber: 21
-                }, this)
-            }, void 0, false, {
-                fileName: "[project]/src/layout/home/community/Community.tsx",
-                lineNumber: 71,
+                lineNumber: 37,
                 columnNumber: 17
             }, this)
-        ]
-    }, void 0, true);
+        }, void 0, false, {
+            fileName: "[project]/src/layout/home/community/Community.tsx",
+            lineNumber: 36,
+            columnNumber: 13
+        }, this)
+    }, void 0, false);
 }
-_s(Community, "NMpPQ9Z8B+OPVBHCma4y2ciNGG0=");
 _c = Community;
 const __TURBOPACK__default__export__ = Community;
 var _c;
@@ -785,7 +546,6 @@ __turbopack_esm__({
     "default": (()=>__TURBOPACK__default__export__)
 });
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/node_modules/next/dist/compiled/react/jsx-dev-runtime.js [app-client] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/node_modules/next/dist/compiled/react/index.js [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/src/components/ui/button.tsx [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$input$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/src/components/ui/input.tsx [app-client] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__ = __turbopack_import__("[project]/src/components/ui/tooltip.tsx [app-client] (ecmascript)");
@@ -797,8 +557,6 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$linkedin$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Linkedin$3e$__ = __turbopack_import__("[project]/node_modules/lucide-react/dist/esm/icons/linkedin.js [app-client] (ecmascript) <export default as Linkedin>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2d$call$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__PhoneCall$3e$__ = __turbopack_import__("[project]/node_modules/lucide-react/dist/esm/icons/phone-call.js [app-client] (ecmascript) <export default as PhoneCall>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$youtube$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Youtube$3e$__ = __turbopack_import__("[project]/node_modules/lucide-react/dist/esm/icons/youtube.js [app-client] (ecmascript) <export default as Youtube>");
-;
-var _s = __turbopack_refresh__.signature();
 "use client";
 ;
 ;
@@ -808,9 +566,8 @@ var _s = __turbopack_refresh__.signature();
 ;
 ;
 const Footer = ()=>{
-    _s();
-    const [email, setEmail] = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__.useState("");
-    const [isValid, setIsValid] = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__.useState(false);
+    // const [email, setEmail] = React.useState("");
+    // const [isValid, setIsValid] = React.useState(false);
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$home$2f$community$2f$Community$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
@@ -897,11 +654,202 @@ const Footer = ()=>{
                                             lineNumber: 25,
                                             columnNumber: 13
                                         }, this),
+                                        showPopup && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center",
+                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                className: "bg-white p-6 rounded-lg shadow-lg w-96",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                                        className: "flex justify-between items-center",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                                                className: "text-lg font-bold",
+                                                                children: "🎉 Subscription Successful!"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 62,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                                onClick: ()=>setShowPopup(false),
+                                                                className: "text-gray-500 hover:text-black",
+                                                                children: "✖"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 63,
+                                                                columnNumber: 29
+                                                            }, this)
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                        lineNumber: 61,
+                                                        columnNumber: 25
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                        className: "text-gray-600 mt-2",
+                                                        children: "Please complete your details below:"
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                        lineNumber: 67,
+                                                        columnNumber: 25
+                                                    }, this),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
+                                                        className: "flex flex-col mt-4",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                                className: "text-md font-bold",
+                                                                children: "Name:"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 69,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                                type: "text",
+                                                                placeholder: "Enter your name",
+                                                                className: "p-2 border rounded-md",
+                                                                required: true
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 70,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                                className: "text-md mt-2 font-bold",
+                                                                children: "Phone:"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 72,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                                type: "tel",
+                                                                placeholder: "Enter your phone",
+                                                                className: "p-2 mb-2 border rounded-md",
+                                                                required: true,
+                                                                pattern: "[0-9]{10}"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 73,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                                className: "text-md mt-2 font-bold",
+                                                                children: "Email:"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 75,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                                type: "email",
+                                                                value: email,
+                                                                className: "p-2 border rounded-md bg-gray-100",
+                                                                disabled: true
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 76,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                                className: "text-md mt-2 font-bold",
+                                                                children: "Education Status:"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 78,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
+                                                                type: "text",
+                                                                placeholder: "Enter your education status",
+                                                                className: "p-2 border rounded-md",
+                                                                required: true
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 79,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("label", {
+                                                                className: "text-md mt-2 font-bold",
+                                                                children: "Select Course:"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 81,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("select", {
+                                                                className: "p-2 border rounded-md mt-2",
+                                                                required: true,
+                                                                children: [
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                                        value: "Python",
+                                                                        children: "Python"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                        lineNumber: 83,
+                                                                        columnNumber: 33
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                                        value: "Web Development",
+                                                                        children: "Web Development"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                        lineNumber: 84,
+                                                                        columnNumber: 33
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                                        value: "Digital Marketing",
+                                                                        children: "Digital Marketing"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                        lineNumber: 85,
+                                                                        columnNumber: 33
+                                                                    }, this),
+                                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
+                                                                        value: "Data Engineering",
+                                                                        children: "Data Engineering"
+                                                                    }, void 0, false, {
+                                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                        lineNumber: 86,
+                                                                        columnNumber: 33
+                                                                    }, this)
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 82,
+                                                                columnNumber: 29
+                                                            }, this),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                                                type: "submit",
+                                                                className: "bg-orange-500 text-white p-2 rounded-md mt-4 hover:bg-teal-600",
+                                                                children: "Submit"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                                lineNumber: 89,
+                                                                columnNumber: 29
+                                                            }, this)
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                        lineNumber: 68,
+                                                        columnNumber: 25
+                                                    }, this)
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                                lineNumber: 60,
+                                                columnNumber: 21
+                                            }, this)
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/layout/home/footer/Footer.tsx",
+                                            lineNumber: 59,
+                                            columnNumber: 17
+                                        }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                             className: "absolute -right-4 top-0 h-24 w-24 rounded-full bg-primary/10 blur-2xl"
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 59,
+                                            lineNumber: 96,
                                             columnNumber: 13
                                         }, this)
                                     ]
@@ -917,7 +865,7 @@ const Footer = ()=>{
                                             children: "Quick Links"
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 62,
+                                            lineNumber: 99,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("nav", {
@@ -929,7 +877,7 @@ const Footer = ()=>{
                                                     children: "Home"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 64,
+                                                    lineNumber: 101,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -938,7 +886,7 @@ const Footer = ()=>{
                                                     children: "About Us"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 67,
+                                                    lineNumber: 104,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -947,7 +895,7 @@ const Footer = ()=>{
                                                     children: "Courses"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 70,
+                                                    lineNumber: 107,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -956,19 +904,19 @@ const Footer = ()=>{
                                                     children: "Contact"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 73,
+                                                    lineNumber: 110,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 63,
+                                            lineNumber: 100,
                                             columnNumber: 13
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                    lineNumber: 61,
+                                    lineNumber: 98,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -978,7 +926,7 @@ const Footer = ()=>{
                                             children: "Contact Us"
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 79,
+                                            lineNumber: 116,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("address", {
@@ -988,7 +936,7 @@ const Footer = ()=>{
                                                     children: "Address: Beside Kamala Hospital, Opposite Pragathi Degree College, Near Pista House, Above Sri Academy, Gaddiannaram X Roads, Dilsukhnagar, Hyderabad, Telangana, India – 500060"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 81,
+                                                    lineNumber: 118,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1000,13 +948,13 @@ const Footer = ()=>{
                                                             children: "+91 8309048425 "
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                            lineNumber: 87,
+                                                            lineNumber: 124,
                                                             columnNumber: 24
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 86,
+                                                    lineNumber: 123,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1018,25 +966,25 @@ const Footer = ()=>{
                                                             children: "info@datapulseinfotech.com"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                            lineNumber: 90,
+                                                            lineNumber: 127,
                                                             columnNumber: 24
                                                         }, this)
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 89,
+                                                    lineNumber: 126,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 80,
+                                            lineNumber: 117,
                                             columnNumber: 13
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                    lineNumber: 78,
+                                    lineNumber: 115,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1047,7 +995,7 @@ const Footer = ()=>{
                                             children: "Follow Us"
                                         }, void 0, false, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 96,
+                                            lineNumber: 133,
                                             columnNumber: 13
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1066,7 +1014,7 @@ const Footer = ()=>{
                                                                             className: "h-4 w-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 102,
+                                                                            lineNumber: 139,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1074,18 +1022,18 @@ const Footer = ()=>{
                                                                             children: "Twitter"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 103,
+                                                                            lineNumber: 140,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 101,
+                                                                    lineNumber: 138,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 100,
+                                                                lineNumber: 137,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipContent"], {
@@ -1093,23 +1041,23 @@ const Footer = ()=>{
                                                                     children: "Follow us on Twitter"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 107,
+                                                                    lineNumber: 144,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 106,
+                                                                lineNumber: 143,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                        lineNumber: 99,
+                                                        lineNumber: 136,
                                                         columnNumber: 17
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 98,
+                                                    lineNumber: 135,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipProvider"], {
@@ -1125,7 +1073,7 @@ const Footer = ()=>{
                                                                             className: "h-4 w-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 115,
+                                                                            lineNumber: 152,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1133,18 +1081,18 @@ const Footer = ()=>{
                                                                             children: "Instagram"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 116,
+                                                                            lineNumber: 153,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 114,
+                                                                    lineNumber: 151,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 113,
+                                                                lineNumber: 150,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipContent"], {
@@ -1152,23 +1100,23 @@ const Footer = ()=>{
                                                                     children: "Follow us on Instagram"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 120,
+                                                                    lineNumber: 157,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 119,
+                                                                lineNumber: 156,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                        lineNumber: 112,
+                                                        lineNumber: 149,
                                                         columnNumber: 17
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 111,
+                                                    lineNumber: 148,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipProvider"], {
@@ -1184,7 +1132,7 @@ const Footer = ()=>{
                                                                             className: "h-4 w-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 128,
+                                                                            lineNumber: 165,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1192,18 +1140,18 @@ const Footer = ()=>{
                                                                             children: "LinkedIn"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 129,
+                                                                            lineNumber: 166,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 127,
+                                                                    lineNumber: 164,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 126,
+                                                                lineNumber: 163,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipContent"], {
@@ -1211,23 +1159,23 @@ const Footer = ()=>{
                                                                     children: "Connect with us on LinkedIn"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 133,
+                                                                    lineNumber: 170,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 132,
+                                                                lineNumber: 169,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                        lineNumber: 125,
+                                                        lineNumber: 162,
                                                         columnNumber: 17
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 124,
+                                                    lineNumber: 161,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipProvider"], {
@@ -1243,7 +1191,7 @@ const Footer = ()=>{
                                                                             className: "h-4 w-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 141,
+                                                                            lineNumber: 178,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1251,18 +1199,18 @@ const Footer = ()=>{
                                                                             children: "LinkedIn"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 142,
+                                                                            lineNumber: 179,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 140,
+                                                                    lineNumber: 177,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 139,
+                                                                lineNumber: 176,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipContent"], {
@@ -1270,23 +1218,23 @@ const Footer = ()=>{
                                                                     children: "Connect with us on LinkedIn"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 146,
+                                                                    lineNumber: 183,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 145,
+                                                                lineNumber: 182,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                        lineNumber: 138,
+                                                        lineNumber: 175,
                                                         columnNumber: 17
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 137,
+                                                    lineNumber: 174,
                                                     columnNumber: 15
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipProvider"], {
@@ -1302,7 +1250,7 @@ const Footer = ()=>{
                                                                             className: "h-4 w-4"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 154,
+                                                                            lineNumber: 191,
                                                                             columnNumber: 23
                                                                         }, this),
                                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -1310,18 +1258,18 @@ const Footer = ()=>{
                                                                             children: "LinkedIn"
                                                                         }, void 0, false, {
                                                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                            lineNumber: 155,
+                                                                            lineNumber: 192,
                                                                             columnNumber: 23
                                                                         }, this)
                                                                     ]
                                                                 }, void 0, true, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 153,
+                                                                    lineNumber: 190,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 152,
+                                                                lineNumber: 189,
                                                                 columnNumber: 19
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$tooltip$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["TooltipContent"], {
@@ -1329,35 +1277,35 @@ const Footer = ()=>{
                                                                     children: "Connect with us on LinkedIn"
                                                                 }, void 0, false, {
                                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                    lineNumber: 159,
+                                                                    lineNumber: 196,
                                                                     columnNumber: 21
                                                                 }, this)
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                                lineNumber: 158,
+                                                                lineNumber: 195,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                        lineNumber: 151,
+                                                        lineNumber: 188,
                                                         columnNumber: 17
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                                    lineNumber: 150,
+                                                    lineNumber: 187,
                                                     columnNumber: 15
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                            lineNumber: 97,
+                                            lineNumber: 134,
                                             columnNumber: 13
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                    lineNumber: 95,
+                                    lineNumber: 132,
                                     columnNumber: 11
                                 }, this)
                             ]
@@ -1374,7 +1322,7 @@ const Footer = ()=>{
                                     children: "Copyright ©2025 Datapulseinfotech. All rights reserved."
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                    lineNumber: 167,
+                                    lineNumber: 204,
                                     columnNumber: 11
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -1382,13 +1330,13 @@ const Footer = ()=>{
                                     children: " Incubated By DRECON"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                                    lineNumber: 170,
+                                    lineNumber: 207,
                                     columnNumber: 11
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/layout/home/footer/Footer.tsx",
-                            lineNumber: 166,
+                            lineNumber: 203,
                             columnNumber: 9
                         }, this)
                     ]
@@ -1405,7 +1353,6 @@ const Footer = ()=>{
         ]
     }, void 0, true);
 };
-_s(Footer, "1YYq21qA756iLD4YVN4bN/zw0KU=");
 _c = Footer;
 const __TURBOPACK__default__export__ = Footer;
 var _c;

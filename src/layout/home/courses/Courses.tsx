@@ -24,7 +24,7 @@ const Courses = () => {
               </span>
             </div>
               <div className="lg:mt-8">
-              <Link href="/courses" className="group transition delay-150 no-underline duration-300 ease-in-out hover:-translate-y-0 hover:scale-110 hover:bg-teal-500 flex flex-row bg-orange-500 w-48 text-white px-6 py-3 rounded-full">
+              <Link href="/courses" className="group transition delay-150 no-underline duration-300 ease-in-out hover:-translate-y-0 hover:scale-110 bg-teal-600 flex flex-row hover:bg-orange-500 w-48 text-white px-6 py-3 rounded-full">
                 View All Courses
                 <ArrowRight className="ml-2 mt-1 h-4 w-4 transition-transform group-hover:translate-x-1" />
               </Link>

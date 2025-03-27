@@ -19,7 +19,7 @@ export default function Hero() {
       <div className="my-auto w-full px-2 md:px-6 lg:px-8">
         <div className="relative flex h-16 items-center justify-center">
           {/* Logo */}
-          <div className="">
+          <div className="py-20">
             <Link href="/">
               <img
                 alt="DPI Logo"

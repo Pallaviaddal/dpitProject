@@ -70,7 +70,7 @@ const Testimonials = () => {
           <>
             {/* <div className="absolute bottom-0 left-0 w-full h-20 bg-gradient-to-t from-background to-transparent" /> */}
             <div className="flex justify-center pb-10 mt-5">
-              <Button variant="default" onClick={() => setShowAll(true)} className="bg-orange-500 text-gray-900 hover:bg-teal-600 hover:text-gray-100">
+              <Button variant="default" onClick={() => setShowAll(true)} className="hover:bg-orange-500 text-gray-900 bg-teal-600 hover:text-gray-100">
                 Load More
               </Button>
             </div>

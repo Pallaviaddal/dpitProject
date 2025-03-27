@@ -20,9 +20,9 @@ const MultiAnimation = () => {
         <h1>What We're All About</h1>
     </div>
     <div className="">
-        <p className="text-md text-muted-foreground">
-        Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do 
-        eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+        <p className="text-md text-muted-foreground text-justify">
+        At Data Pulse Infotech, we believe in unlocking the full potential of every learner—be it students, professionals, or tech enthusiasts. We focus on strengthening skills, eliminating weaknesses, and fostering a lifelong learning mindset. 
+        Our goal is to empower individuals to adapt, evolve, and stay ahead in the ever-changing tech landscape
         </p>
     </div>
       </motion.div>

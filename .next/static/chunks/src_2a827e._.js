@@ -1384,7 +1384,11 @@ function FloatingChatBot() {
                 columnNumber: 7
             }, this),
             showPopup && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+<<<<<<< HEAD
                 className: "fixed inset-0 bg-black bg-opacity-50 flex justify-end p-3 lg:items-end items-center lg:pb-24",
+=======
+                className: "fixed inset-0 bg-black bg-opacity-50 flex justify-end p-3 items-center",
+>>>>>>> 46912e2 (ade changes)
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "bg-white p-6 rounded-lg shadow-lg w-96",
                     children: [

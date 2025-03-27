@@ -7,12 +7,13 @@ import Link from "next/link";
 import AnimationContact from "./AnimationContact";
 import FloatingChatBot from "@/layout/home/hero/FloatingChatBot";
 export default function Contact() {
+  
   return (
     <div className='bodyContainer'>
       <Hero />
-      <div className="relative bg-teal-600 bg-opacity-80 pt-24">
-          <div className="relative max-w-7xl mx-auto p-4 pt-32 pb-32 ">
-            <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
+      <div className="relative bg-teal-600 bg-opacity-80">
+          <div className="relative max-w-7xl mx-auto p-4 pt-32  ">
+            <h1 className="text-6xl font-bold text-white max-w-2xl">
               Contact Us
             </h1>
             <p className="text-white/90 mb-12 max-w-2xl">
@@ -29,8 +30,8 @@ export default function Contact() {
         <div className="grid md:grid-cols-12 gap-6 container max-w-7xl mx-auto">
           <div className="md:col-span-6 p-10">
             <p className="text-3xl font-bold">Contact Us</p>
-            <p className="pt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus,
-                luctus nec ullamcorper mattis, pulvinar dapibus leo</p>
+            <p className="pt-4">Have questions or need guidance? Reach out to Data Pulse Infotech, We're 
+              here to support your learning journey. Let's connect!</p>
             <div className="pt-5 flex flex-row">
               <MapPin className="w-[70px] h-7 pe-3"/>
               <p>Beside Kamala Hospital, Opposite Pragathi Degree College, Near Pista House, Above Sri Academy, 

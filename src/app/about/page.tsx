@@ -14,8 +14,11 @@ export default function About() {
             <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
               About Us
             </h1>
-            <p className=" text-white/90 mb-12 max-w-2xl">
-              Unlock your potential with our comprehensive online courses. Learn from industry experts and advance your career with practical skills that matter.
+            <p className=" text-white/90 text-lg mb-12 max-w-2xl text-justify">
+            We bridge academics and industry by empowering students with real-world skills, 
+            adaptability, and a self-learning mindset. Beyond technology, we cultivate critical thinking, hands-on experience, 
+            and continuous growth, ensuring learners upgrade independently and thrive in evolving careers. 
+            We don’t just teach—we create lifelong learners.
             </p>
           </div>
           <div className="absolute bottom-0 left-0 right-0 ">

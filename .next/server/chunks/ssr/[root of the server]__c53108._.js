@@ -1514,7 +1514,11 @@ const Testimonials = ()=>{
                                     children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Button"], {
                                         variant: "default",
                                         onClick: ()=>setShowAll(true),
+<<<<<<< HEAD
                                         className: "bg-orange-500 text-gray-900 hover:bg-teal-600 hover:text-gray-100",
+=======
+                                        className: "hover:bg-orange-500 text-gray-900 bg-teal-600 hover:text-gray-100",
+>>>>>>> 46912e2 (ade changes)
                                         children: "Load More"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/home/testimonials/testimonials.tsx",
@@ -1800,7 +1804,11 @@ function FloatingChatBot() {
                 columnNumber: 7
             }, this),
             showPopup && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+<<<<<<< HEAD
                 className: "fixed inset-0 bg-black bg-opacity-50 flex justify-end p-3 lg:items-end items-center lg:pb-24",
+=======
+                className: "fixed inset-0 bg-black bg-opacity-50 flex justify-end p-3 items-center",
+>>>>>>> 46912e2 (ade changes)
                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     className: "bg-white p-6 rounded-lg shadow-lg w-96",
                     children: [
