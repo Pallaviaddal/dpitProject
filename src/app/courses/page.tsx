@@ -16,8 +16,8 @@ export default function Courses() {
             <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
               All Courses
             </h1>
-            <p className=" text-white/90 mb-12 max-w-2xl">
-              Unlock your potential with our comprehensive online courses. Learn from industry experts and advance your career with practical skills that matter.
+            <p className=" text-white/90 mb-12 max-w-xl">
+              Unlock your potential with our comprehensive online & offline courses. Learn from industry experts and advance your career with practical skills that matter.
             </p>
           </div>
           <div className="absolute bottom-0 left-0 right-0 ">

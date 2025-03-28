@@ -41,8 +41,9 @@ const MultiAnimation = () => {
             <div className=" flex flex-col justify-center ">
               <h5 className="text-3xl font-bold tracking-tight pb-5 mt-5 underline underline-offset-8 ">Learn Something Every Day</h5>
               <p className="text-md text-muted-foreground leading-relaxed">
-              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do 
-              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                At Data Pulse Infotech, we believe that growth comes from continuous learning. 
+                Every day is an opportunity to explore, adapt, and upgrade your skills. Whether you're a student, professional, or tech enthusiast, 
+                embracing new knowledge and innovation keeps you ahead in an ever-evolving world. Stay curious, stay learning
               </p>
             </div>
       </motion.div>

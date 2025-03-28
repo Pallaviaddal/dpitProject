@@ -2,6 +2,6 @@
   "version": 3,
   "sources": [],
   "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/DreconProjects/dpit/src/app/contactEmail/Style.css"],"sourcesContent":[".bgContainer{\r\n    background-image: url('https://img.freepik.com/free-vector/pink-green-background-design_23-2150304126.jpg');\r\n    background-size: cover;\r\n    height: 100vh;\r\n}"],"names":[],"mappings":"AAAA"}},
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["file://D%3A/Reactjs/dpit/src/app/contactEmail/Style.css"],"sourcesContent":[".bgContainer{\r\n    background-image: url('https://img.freepik.com/free-vector/pink-green-background-design_23-2150304126.jpg');\r\n    background-size: cover;\r\n    height: 100vh;\r\n}"],"names":[],"mappings":"AAAA"}},
     {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
 }

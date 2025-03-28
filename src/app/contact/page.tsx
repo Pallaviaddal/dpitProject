@@ -13,11 +13,11 @@ export default function Contact() {
       <Hero />
       <div className="relative bg-teal-600 bg-opacity-80">
           <div className="relative max-w-7xl mx-auto p-4 pt-32  ">
-            <h1 className="text-6xl font-bold text-white max-w-2xl">
+            <h1 className="text-6xl font-bold text-white max-w-2xl pb-4">
               Contact Us
             </h1>
             <p className="text-white/90 mb-12 max-w-2xl">
-              Unlock your potential with our comprehensive online courses. Learn from industry experts and advance your career with practical skills that matter.
+              Unlock your potential with our comprehensive online & offline courses. Learn from industry experts and advance your career with practical skills that matter.
             </p>
           </div>
           <div className="relative bottom-0 left-0 right-0 ">

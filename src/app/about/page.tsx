@@ -11,7 +11,7 @@ export default function About() {
         <Hero />
         <div className="relative bg-teal-600 bg-opacity-80">
           <div className="relative max-w-7xl mx-auto px-6 pt-32 pb-32 ">
-            <h1 className="text-6xl font-bold text-white mb-6 max-w-2xl">
+            <h1 className="text-6xl font-sans font-bold pb-4 text-white">
               About Us
             </h1>
             <p className=" text-white/90 text-lg mb-12 max-w-2xl text-justify">
@@ -38,51 +38,48 @@ export default function About() {
             <div >
               <div className="grid lg:grid-cols-12 gap-3 container max-w-7xl mx-auto p-4">
                 <div className="flex flex-col justify-center col-span-3">
-                  <h3 className="text-md font-bold text-center">Our Vision</h3>
+                  <h3 className="text-xl font-bold text-center">Our Vision</h3>
                   <h1 className="text-3xl mt-3 text-center font-bold tracking-lose underline underline-offset-8">
                     Who We Are
                   </h1></div>
                 <div className="lg:col-span-9 p-4">
                   <h4 className="text-xl w-lg  mb-4 font-bold tracking-lose">"It is impossible for a man to learn what he thinks he already knows."</h4>
-                  <p className="text-md text-muted-foreground ">
-                  Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do 
-                  eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim.
+                  <p className="text-xl text-muted-foreground ">
+                  
                   </p>
                   <div className="grid lg:col-span-9 gap-4">
                     
-                      <p className="text-md text-muted-foreground text-justify">
-                        Lorem ipsum dolor sit amet, consectetur adipisicing elit, 
-                        sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
-                        Ut enim ad minim veniam, quis nostrud exercitation ullamco 
-                        laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor 
-                        in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
-                        Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. 
-                        Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam,
-                        eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. 
-                        Nemo enim ipsam voluptatem quia voluptas.
+                      <p className="lg:text-xl text-md text-muted-foreground text-justify">
+                      At Data Pulse Infotech, we are a future-focused edtech platform dedicated to bridging the gap 
+                      between academics and industry. Our mission is to empower learners with real-world skills, adaptability, 
+                      and a self-learning mindset to thrive in an evolving job market. We focus on understanding individual strengths, 
+                      eliminating weaknesses, and fostering continuous learning for students, professionals, and tech enthusiasts.
+                       Through industry-driven courses, hands-on projects, and expert mentorship, we create a learning experience that goes beyond textbooks. 
+                       career growth, and lifelong learning for a future-ready generation. 
                       </p>
                   </div>
                 </div>
               </div>
-              <div className="aboutCourse text-white mt-10 ">
-                <div className="bg-teal-600 bg-opacity-70">
-                  <div className="grid gap-6 lg:grid-cols-3 text-center  lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto">
-                    <div className="pt-4 ">
-                        <h3 className="text-md font-bold">Learn From Industry Leaders</h3>
-                        <p>
-                          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.
+              <div className="aboutCourse text-white mt-10">
+                <div className="bg-teal-600 bg-opacity-70 p-6 lg:p-0 duration-75">
+                  <div className="grid gap-6 lg:grid-cols-3 text-md text-start  lg:gap-16 pt-20 pb-20 container max-w-7xl mx-auto">
+                    <div className="pt-6 ">
+                        <h3 className="text-xl font-bold">Learn From Industry Leaders</h3>
+                        <p className="pt-3">
+                          Gain real-world expertise from top industry professionals, 
+                          bridging the gap between academics and practical skills for career success.
                         </p>     
                     </div>
-                    <div className="pt-4">
-                      <h3 className="text-md font-bold">Learn at Your Own Pace</h3>
-                      <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.
+                    <div className="pt-6">
+                      <h3 className="text-xl font-bold">Learn at Your Own Pace</h3>
+                      <p className="pt-3">
+                        At Data Pulse Infotech, we offer flexible, self-paced learning, allowing you to upgrade skills, adapt, and grow on your own terms. 
                       </p>     
                     </div>
-                    <div className="pt-4 ">
-                      <h3 className="text-md font-bold">Professional Certification</h3>
-                      <p>
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper.
+                    <div className="pt-6 ">
+                      <h3 className="text-xl font-bold">Professional Certification</h3>
+                      <p className="pt-3">
+                        Earn industry-recognized certifications from Data Pulse Infotech that validate your skills, enhance your resume, and open doors to exciting career opportunities.
                       </p>     
                     </div>
                   </div>
