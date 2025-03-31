@@ -156,7 +156,7 @@ function FloatingChatBot() {
                 Contact
               </Button>
               <Button  variant="outline" size="sm" >
-                <Link href={'https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy'}>whatsapp</Link>
+                <Link href={'https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy'}>Other</Link>
               </Button>
             </div>
             <form onSubmit={handleSubmit} className="flex gap-2 mt-4">
