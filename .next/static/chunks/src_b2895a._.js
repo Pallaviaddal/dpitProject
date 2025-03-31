@@ -2294,6 +2294,22 @@ function FloatingChatBot() {
                                     fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
                                     lineNumber: 155,
                                     columnNumber: 15
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
+                                    variant: "outline",
+                                    size: "sm",
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
+                                        href: 'https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy',
+                                        children: "whatsapp"
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
+                                        lineNumber: 159,
+                                        columnNumber: 17
+                                    }, this)
+                                }, void 0, false, {
+                                    fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
+                                    lineNumber: 158,
+                                    columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
@@ -2312,7 +2328,7 @@ function FloatingChatBot() {
                                     className: "flex-1"
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
-                                    lineNumber: 160,
+                                    lineNumber: 163,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$button$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Button"], {
@@ -2322,18 +2338,18 @@ function FloatingChatBot() {
                                         className: "h-4 w-4"
                                     }, void 0, false, {
                                         fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
-                                        lineNumber: 167,
+                                        lineNumber: 170,
                                         columnNumber: 17
                                     }, this)
                                 }, void 0, false, {
                                     fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
-                                    lineNumber: 166,
+                                    lineNumber: 169,
                                     columnNumber: 15
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/layout/home/hero/FloatingChatBot.tsx",
-                            lineNumber: 159,
+                            lineNumber: 162,
                             columnNumber: 13
                         }, this)
                     ]

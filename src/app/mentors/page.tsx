@@ -29,7 +29,7 @@ const instructors = [
     {    id: 3,
         name: "Srishma Reddy",
         role: "Founder & C.E.O at Dwarah",
-        image: "/assets/sliders/Image from iOS.jpg",
+        image: "/assets/sliders/image.png",
         description: `Interior Designer with 4+ years of experience in practical design execution and advanced proficiency in AutoCAD, SketchUp, Lumion, Photoshop, V-Ray, and 3ds Max. Passionate about creating functional, aesthetic 
         spaces and dedicated to mentoring aspiring designers in mastering essential industry tools.`
     },
@@ -54,7 +54,7 @@ export default function Instructors() {
       <div className='bodyContainer'>
         <Hero />
         <div className="relative bg-teal-600 bg-opacity-80">
-          <div className="relative max-w-7xl mx-auto px-6 pt-32 pb-32">
+          <div className="relative container max-w-7xl mx-auto px-6 pt-32 pb-32">
             <h1 className="text-5xl font-bold text-white mb-6 max-w-2xl">
             Mentors
             </h1>

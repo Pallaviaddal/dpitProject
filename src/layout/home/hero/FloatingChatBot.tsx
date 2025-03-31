@@ -155,6 +155,9 @@ function FloatingChatBot() {
               <Button variant="outline" size="sm" onClick={() => setMessages([...messages, { type: 'user', text: 'contact' }, { type: 'bot', text: prompts.contact }])}>
                 Contact
               </Button>
+              <Button  variant="outline" size="sm" >
+                <Link href={'https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy'}>whatsapp</Link>
+              </Button>
             </div>
             <form onSubmit={handleSubmit} className="flex gap-2 mt-4">
               <Input

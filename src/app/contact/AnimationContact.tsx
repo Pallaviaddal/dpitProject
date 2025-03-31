@@ -30,7 +30,7 @@ const AnimationContact = () => {
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
       <h1 className="font-bold text-lg">Have Questions?</h1>
-      <p className="mt-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      <p className="mt-4"></p>
       <form className="mt-5" onSubmit={EmailSender}>
         <input type="text" name="name" className="w-full border rounded-lg p-2" placeholder="Enter your name" required />
         <input type="email" name="email" className="w-full mt-3 border rounded-lg p-2" placeholder="Email Address" required />

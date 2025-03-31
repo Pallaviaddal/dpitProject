@@ -15,7 +15,7 @@ function classNames(...classes: string[]) {
 }
 export default function Hero() {
   return (
-    <Disclosure as="nav" className="bg-teal-600 bg-opacity-80 pt-5">
+    <Disclosure as="nav" className="bg-white bg-opacity-90 pt-5">
       <div className="my-auto w-full px-2 md:px-6 lg:px-8">
         <div className="relative flex h-16 items-center justify-center">
           {/* Logo */}
@@ -41,7 +41,7 @@ export default function Hero() {
                     className={classNames(
                       item.current
                         ? 'bg-gray-900 text-white'
-                        : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-white',
+                        : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-blue-600 hover:bg-teal-500',
                       'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[17px]'
                     )}
                   >
@@ -76,7 +76,7 @@ export default function Hero() {
               className={classNames(
                 item.current
                   ? 'bg-gray-900 text-gray-500'
-                  : 'text-gray-900 hover:underline hover:underline-offset-8 hover:text-white',
+                  : 'text-gray-900 hover:underline hover:underline-offset-8 hover:text-blue-600 hover:bg-teal-500',
                 'block rounded-md px-3 py-2 text-md/3 font-medium font-sans text-[15px]'
               )}
             >

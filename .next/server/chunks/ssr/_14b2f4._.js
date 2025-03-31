@@ -49,7 +49,7 @@ function classNames(...classes) {
 function Hero() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$headlessui$2f$react$2f$dist$2f$headlessui$2e$esm$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__$3c$exports$3e$__["Disclosure"], {
         as: "nav",
-        className: "bg-teal-600 bg-opacity-80 pt-5",
+        className: "bg-white bg-opacity-90 pt-5",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "my-auto w-full px-2 md:px-6 lg:px-8",
@@ -90,7 +90,7 @@ function Hero() {
                                         navigation.map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                                 href: item.href,
                                                 "aria-current": item.current ? 'page' : undefined,
-                                                className: classNames(item.current ? 'bg-gray-900 text-white' : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-white', 'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[17px]'),
+                                                className: classNames(item.current ? 'bg-gray-900 text-white' : 'text-gray-800 font-medium font-sans text-[15px] hover:underline hover:underline-offset-8 hover:text-blue-600 hover:bg-teal-500', 'rounded-md px-4 py-2 text-md/3 font-medium font-sans text-[17px]'),
                                                 children: item.name
                                             }, item.name, false, {
                                                 fileName: "[project]/src/layout/home/hero/Hero.tsx",
@@ -164,7 +164,7 @@ function Hero() {
                                 as: "a",
                                 href: item.href,
                                 "aria-current": item.current ? 'page' : undefined,
-                                className: classNames(item.current ? 'bg-gray-900 text-gray-500' : 'text-gray-900 hover:underline hover:underline-offset-8 hover:text-white', 'block rounded-md px-3 py-2 text-md/3 font-medium font-sans text-[15px]'),
+                                className: classNames(item.current ? 'bg-gray-900 text-gray-500' : 'text-gray-900 hover:underline hover:underline-offset-8 hover:text-blue-600 hover:bg-teal-500', 'block rounded-md px-3 py-2 text-md/3 font-medium font-sans text-[15px]'),
                                 children: item.name
                             }, item.name, false, {
                                 fileName: "[project]/src/layout/home/hero/Hero.tsx",
@@ -562,7 +562,7 @@ function Contact() {
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                children: "+91 8309048425"
+                                                children: "+91 8688503209"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/contact/page.tsx",
                                                 lineNumber: 46,

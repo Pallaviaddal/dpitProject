@@ -1,10 +1,11 @@
 {
   "/page": "app/page.js",
   "/favicon.ico/route": "app/favicon.ico/route.js",
-  "/getStarted/page": "app/getStarted/page.js",
   "/courses/page": "app/courses/page.js",
-  "/courses/[courseId]/page": "app/courses/[courseId]/page.js",
   "/mentors/page": "app/mentors/page.js",
   "/about/page": "app/about/page.js",
-  "/contact/page": "app/contact/page.js"
+  "/contact/page": "app/contact/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/contactEmail/page": "app/contactEmail/page.js",
+  "/getStarted/page": "app/getStarted/page.js"
 }

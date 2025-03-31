@@ -43,7 +43,7 @@ export default function Contact() {
             </div>
             <div className="flex mt-2 flex-row">
               <Phone className="pe-2 me-2"/>
-              <p>+91 8309048425</p>
+              <p>+91 8688503209</p>
             </div>
             <div className="mt-3 flex-row grid md:grid-cols-12 sm:grid-cols-12 gap-2">
               <div className="md:col-span-3">
