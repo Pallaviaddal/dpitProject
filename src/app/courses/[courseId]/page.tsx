@@ -4,7 +4,7 @@ import CourseDropdown from "./dropdown";
 const courseData: Record<string, { title: string; description: string; image: string; headLine?: string; keyPointsHeading?: string; keyPoints?: string | JSX.Element; courseDescription?: string; mainContant?: string }> = {
 
   react: {
-        image: "https://5.imimg.com/data5/SELLER/Default/2023/7/322900116/XE/OI/SN/107827373/react-js-development-service.jpg",
+        image: "/assets/sliders/reactjsCourses.jpg",
         headLine:'React Essentials',
         title: "Course Description",
         description: `React.js is a JavaScript library for building 
@@ -17,11 +17,11 @@ const courseData: Record<string, { title: string; description: string; image: st
                         Its ecosystem includes Next.js for server-side rendering and React Native for mobile apps.`,
         keyPointsHeading:'Key Concepts Covered Include:',
         keyPoints: <span>
-                <li>React Components</li>
-                <li>React Hooks</li>
-                <li>React Context</li>
-                <li>React Router</li>
-                <li>React Testing</li>
+                <li className="py-2">React Components</li>
+                <li className="py-2">React Hooks</li>
+                <li className="py-2">React Context</li>
+                <li className="py-2">React Router</li>
+                <li className="py-2">React Testing</li>
         </span>,
         courseDescription: `A React.js course covers fundamentals like components, 
                         props, state, and lifecycle methods. It includes hooks, context API, 
@@ -31,7 +31,7 @@ const courseData: Record<string, { title: string; description: string; image: st
         
   },
   javascript: {
-      image: "https://www.inovex.de/wp-content/uploads/2020/10/Zeichenfla%CC%88che-1.png",
+      image: "/assets/sliders/javascriptcourses.png",
       headLine:'Full Stack JavaScript Essentials',
         title: "Course Description",
         description:`JavaScript is a versatile, high-level programming language primarily used for web development. 
@@ -43,11 +43,11 @@ const courseData: Record<string, { title: string; description: string; image: st
                     Its vast ecosystem, including libraries and frameworks, makes it essential for modern web and full-stack development.`,
         keyPointsHeading:'Key Concepts Covered Include:',
         keyPoints: <span>
-                <li>Asynchronous JavaScript (Promises, Async/Await, Callbacks)</li>
-                <li>Closures & Scope</li>
-                <li>Prototype & Inheritance (OOP in JavaScript)</li>
-                <li>ES6+ Features</li>
-                <li>Higher-Order Functions & Functional Programming</li>
+                <li className="py-2">Asynchronous JavaScript (Promises, Async/Await, Callbacks)</li>
+                <li className="py-2">Closures & Scope</li>
+                <li className="py-2">Prototype & Inheritance (OOP in JavaScript)</li>
+                <li className="py-2">ES6+ Features</li>
+                <li  className="py-2">Higher-Order Functions & Functional Programming</li>
         </span>,
         courseDescription: `A JavaScript course covers fundamentals like variables, functions, loops, and DOM manipulation.
                             It includes ES6+ features, asynchronous programming, event handling, and APIs. Advanced topics may include frameworks, 
@@ -56,7 +56,7 @@ const courseData: Record<string, { title: string; description: string; image: st
       
   },
   cloud: {
-      image: "https://static.vecteezy.com/system/resources/previews/005/879/539/non_2x/cloud-computing-modern-flat-concept-for-web-banner-design-man-enters-password-and-login-to-access-cloud-storage-for-uploading-and-processing-files-illustration-with-isolated-people-scene-free-vector.jpg",
+      image: "/assets/sliders/cloudCourses.jpg",
       headLine:'Cloud Architecture Essentials',
         title: "Course Description",
         description: `Cloud architecture is the design of computing systems in cloud environments, 
@@ -70,11 +70,11 @@ const courseData: Record<string, { title: string; description: string; image: st
         keyPointsHeading:'Key Concepts Covered Include:',
         keyPoints: <span>
             
-                <li>Cloud Service Models (IaaS, PaaS, SaaS)</li>
-                <li>Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)</li>
-                <li>Scalability & High Availability</li>
-                <li>Security & Compliance in the Cloud</li>
-                <li>Serverless & Microservices Architecture</li>
+                <li className="py-2">Cloud Service Models (IaaS, PaaS, SaaS)</li>
+                <li className="py-2">Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)</li>
+                <li className="py-2">Scalability & High Availability</li>
+                <li className="py-2">Security & Compliance in the Cloud</li>
+                <li className="py-2">Serverless & Microservices Architecture</li>
         </span>,
         courseDescription: `A cloud architecture course covers computing models, virtualization, storage, networking, and security. 
                             It includes IaaS, PaaS, SaaS, containerization, microservices, and automation. 
@@ -82,6 +82,63 @@ const courseData: Record<string, { title: string; description: string; image: st
         mainContant:'Course Content',
       
   },
+  python: {
+      image: "/assets/sliders/pythonCourses.webp",
+      headLine:'Full Stack Python Essentials',
+      description: `Full Stack Python development involves building both the front-end 
+        and back-end of web applications using Python-based technologies. It includes working with 
+        frameworks like Django or Flask for the back-end, handling databases with PostgreSQL or MongoDB, 
+        and creating interactive user interfaces with HTML, CSS, JavaScript, and frameworks like React or Vue.js. 
+        Developers manage server-side logic, APIs, authentication, and deployment using tools like Docker, AWS, and CI/CD pipelines. 
+        Full Stack Python developers need expertise in RESTful APIs, security, version control (Git), and agile methodologies. This role enables 
+        seamless integration between databases, business logic, 
+        and user experience for dynamic and scalable applications.`,
+      keyPointsHeading:'Key Concepts Covered Include:',
+        title: "Course Description",
+        keyPoints: <span>
+            
+                <li className="py-2">Backend Development (Django/Flask)</li>
+                <li className="py-2">Frontend Development (HTML, CSS, JavaScript, React)</li>
+                <li className="py-2">Database Management (SQL & NoSQL)</li>
+                <li className="py-2">RESTful APIs & Authentication</li>
+                <li className="py-2">Deployment & DevOps</li>
+        </span>,
+        courseDescription: `A Python Full Stack Development course covers front-end (HTML, CSS, JavaScript, React) 
+            and back-end (Python, Django/Flask, REST APIs, Databases) development. It includes database management (SQL & NoSQL), 
+            authentication, and deployment using Docker, AWS, and Git. The course equips learners with industry-relevant skills to build, 
+            deploy, and maintain dynamic web applications efficiently.`,
+        mainContant:'Course Content',
+      
+  },
+  DataScience: {
+      image: "/assets/sliders/datascienceCourses.webp",
+      headLine:'Data Science Essentials',
+        title: "Course Description",
+        description: `Data Science is an interdisciplinary field that combines statistics, machine learning,
+            programming, and domain expertise to extract insights from data. It involves data collection, cleaning, 
+            analysis, visualization, and predictive modeling using tools like Python, R, SQL, and AI frameworks.
+            Key techniques include machine learning, deep learning, and natural language processing (NLP). 
+            Data scientists work with big data technologies (Hadoop, Spark) and deploy models using cloud platforms. 
+            Applications span healthcare, finance, marketing, and more, enabling data-driven decision-making. 
+            With increasing data availability, Data Science is essential for solving complex problems and optimizing business 
+            strategies through analytical insights and automation.`,
+        keyPointsHeading:'Key Concepts Covered Include:',
+        keyPoints: <span>
+            
+                <li className="py-2">Data Wrangling & Preprocessing</li>
+                <li className="py-2">Machine Learning & AI</li>
+                <li className="py-2">Statistics & Probability</li>
+                <li className="py-2">Data Visualization & EDA</li>
+                <li className="py-2">Big Data & Cloud Deployment</li>
+        </span>,
+        courseDescription: `Data Science is an interdisciplinary field that combines statistics, machine learning, 
+            and programming to extract insights from data. It involves data collection, cleaning, analysis, visualization, 
+            and predictive modeling using tools like Python, R, SQL, and AI frameworks. Data science is widely used in business, 
+            healthcare, finance, and technology to drive decision-making and automation.`,
+        mainContant:'Course Content',
+      
+  },
+  
 };
 
 export default function CoursePage({ params }: { params: { courseId: string } }) {

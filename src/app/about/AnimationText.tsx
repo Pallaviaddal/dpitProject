@@ -36,7 +36,7 @@ const MultiAnimation = () => {
         className="grid gap-6 lg:grid-cols-2 py-10 lg:gap-12 container max-w-7xl mx-auto"
       >
        <div className="">
-              <img src="https://thescalers.com/wp-content/uploads/2022/08/Software-engineers-are-in-the-US.jpg" className="bg-cyan-300 shadow-xl hover:hue-rotate-15 hover:shadow-blue-300/60 drop-shadow-[0_35px_35px_rgba(0,0,0,0.25)]" alt="about us" />
+              <img src="/assets/sliders/about.jpg" className="bg-cyan-300 shadow-xl hover:hue-rotate-15 hover:shadow-blue-300/60 drop-shadow-[0_35px_35px_rgba(0,0,0,0.25)]" alt="about us" />
             </div>
             <div className=" flex flex-col justify-center ">
               <h5 className="text-3xl font-bold tracking-tight pb-5 mt-5 underline underline-offset-8 ">Learn Something Every Day</h5>

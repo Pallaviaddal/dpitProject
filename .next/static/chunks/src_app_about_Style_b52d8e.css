@@ -7,7 +7,7 @@
 .bodyContainer {
   font-family: Roboto, sans-serif;
   background-color: #22323d;
-  background-image: url("https://w0.peakpx.com/wallpaper/445/559/HD-wallpaper-programming-pc-code-artwork-for-your-mobile-tablet-explore-coding-code-geass-coding-blue-matrix-code-programmer.jpg");
+  background-image: url("/assets/sliders/bgabout.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
@@ -21,7 +21,7 @@
 }
 
 .aboutCourse {
-  background-image: url("https://ik.imagekit.io/edtechdigit/usaii/content/images/impact-of-integrating-artificial-intelligence-in-software-engineering.jpg");
+  background-image: url("/assets/sliders/about1.webp");
   height: max-content;
   background-size: cover;
   background-attachment: fixed;

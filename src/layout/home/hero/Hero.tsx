@@ -5,7 +5,7 @@ import Link from 'next/link'
 const navigation = [
   { name: 'Home', href: '/', current: false },
   { name: 'All Courses', href: '/courses', current: false },
-  { name: 'Instructors', href: '/instructors', current: false },
+  { name: 'Mentors', href: '/mentors', current: false },
   { name: 'About', href: '/about', current: false },
   { name: 'Contact', href: '/contact', current: false },
 ]
@@ -23,7 +23,7 @@ export default function Hero() {
             <Link href="/">
               <img
                 alt="DPI Logo"
-                src="https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png"
+                src="/assets/sliders/logo-Photoroom_odsita.png"
                 width={"200"} className=''
               />
             </Link>
@@ -48,7 +48,7 @@ export default function Hero() {
                     {item.name}
                   </a>
                 ))}
-              <a href="/get-started" className=" bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-3 rounded-full lg:text-sm transition-colors duration-200">
+              <a href="/getStarted" className=" bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-3 rounded-full lg:text-sm transition-colors duration-200">
               START LEARNING</a>
               </div>
             </div>
@@ -84,7 +84,7 @@ export default function Hero() {
             </DisclosureButton>
           ))}
               <div className='py-5 lg:py-0'>
-              <a href="/get-started" className=" bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-3 rounded-full transition-colors duration-200">
+              <a href="/getStarted" className=" bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-3 rounded-full transition-colors duration-200">
               START LEARNING</a>
               </div>
         </div>

@@ -28,8 +28,8 @@ const navigation = [
         current: false
     },
     {
-        name: 'Instructors',
-        href: '/instructors',
+        name: 'Mentors',
+        href: '/mentors',
         current: false
     },
     {
@@ -57,11 +57,7 @@ function Hero() {
                     className: "relative flex h-16 items-center justify-center",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-<<<<<<< HEAD
-                            className: "",
-=======
                             className: "py-20",
->>>>>>> 46912e2 (ade changes)
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$client$2f$app$2d$dir$2f$link$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                 href: "/",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
@@ -239,20 +235,20 @@ const Instructor = (props)=>{
                 className: "ps-3 pt-3",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                        className: "text-lg font-bold",
+                        children: name
+                    }, void 0, false, {
+                        fileName: "[project]/src/app/instructors/Insturctor.tsx",
+                        lineNumber: 19,
+                        columnNumber: 15
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                         className: "text-md font-bold",
                         children: [
                             role,
                             " "
                         ]
                     }, void 0, true, {
-                        fileName: "[project]/src/app/instructors/Insturctor.tsx",
-                        lineNumber: 19,
-                        columnNumber: 15
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                        className: "text-lg font-bold",
-                        children: name
-                    }, void 0, false, {
                         fileName: "[project]/src/app/instructors/Insturctor.tsx",
                         lineNumber: 20,
                         columnNumber: 15
@@ -377,24 +373,43 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$home$2f$her
 const instructors = [
     {
         id: 1,
-        name: "Manideep",
-        role: "Marketing Instructor",
         image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2021/03/instructor-02-free-img.jpg",
-        description: "Experienced marketing instructor with a passion for teaching."
+        name: "Rajashekar",
+        role: "Founder & C.E.O at DataPulse InfoTech",
+        description: "Data Engineer | Pyspark | SQL | Databricks | Aws | Certified Databricks data engineer | Apache spark developer| Power BI | Data Analyst"
     },
     {
         id: 2,
-        name: "Rajashekar",
-        role: "Marketing Instructor",
+        name: "Manideep",
+        role: "Founder & C.T.O at Happening Hub",
         image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2020/02/instructor-04-free-img.jpg",
-        description: "Expert in digital marketing and social media strategies."
+        description: `React Developer with 5+ years of experience building accessible web applications using the MERN stack 
+        (MongoDB, Express, React, Node.js) and TypeScript.Proficient in HTML, CSS, JavaScript, Node.js frameworks (Express), 
+        MongoDB integration, and Agile methodologies`
     },
     {
         id: 3,
-        name: "Rajashekar",
-        role: "Marketing Instructor",
+        name: "Srishma Reddy",
+        role: "Founder & C.E.O at Dwarah",
         image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2020/02/instructor-03-free-img.jpg",
-        description: "Specializes in content marketing and brand management."
+        description: `Interior Designer with 4+ years of experience in practical design execution and advanced proficiency in AutoCAD, SketchUp, Lumion, Photoshop, V-Ray, and 3ds Max. Passionate about creating functional, aesthetic 
+        spaces and dedicated to mentoring aspiring designers in mastering essential industry tools.`
+    },
+    {
+        id: 4,
+        name: "Sai Dinesh",
+        role: "M.S Robotics at UMD",
+        image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2020/02/instructor-03-free-img.jpg",
+        description: `Former R&D Design Engineer at Medha Servo Drives | Expert in EV Motor Design, Battery Thermal Management Systems (BTMS), and Structural Integration | Experienced in converting diesel trucks to 
+        electric, optimizing thermal performance, and enhancing EV reliability. Passionate about Robotics and EV innovation.`
+    },
+    {
+        id: 5,
+        name: "Harish M",
+        role: "Azure Data Engineer at TCS",
+        image: "https://websitedemos.net/online-courses-02/wp-content/uploads/sites/542/2020/02/instructor-03-free-img.jpg",
+        description: `Experienced Data Engineer with 3+ years of professional experience designing scalable data pipelines and orchestrating ETL workflows 
+        using Apache Airflow. Skilled in automating data ingestion, optimizing Airflow DAGs, and ensuring data reliability and quality.`
     }
 ];
 function Instructors() {
@@ -403,7 +418,7 @@ function Instructors() {
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$home$2f$hero$2f$Hero$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/app/instructors/page.tsx",
-                lineNumber: 32,
+                lineNumber: 49,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -417,7 +432,7 @@ function Instructors() {
                                 children: "Instructors"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/instructors/page.tsx",
-                                lineNumber: 35,
+                                lineNumber: 52,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -425,13 +440,13 @@ function Instructors() {
                                 children: "At Pulse Infotech Edutech, our instructors are more than just teachers—they are industry experts, mentors, and innovators dedicated to shaping the future of learning. With extensive experience in cutting-edge technologies, real-world problem-solving, and industry best practices, they bring practical knowledge and hands-on expertise to every lesson."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/instructors/page.tsx",
-                                lineNumber: 38,
+                                lineNumber: 55,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/instructors/page.tsx",
-                        lineNumber: 34,
+                        lineNumber: 51,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -444,23 +459,23 @@ function Instructors() {
                                 d: "M0 120L48 105C96 90 192 60 288 47.5C384 35 480 40 576 55C672 70 768 95 864 100C960 105 1056 90 1152 75C1248 60 1344 45 1392 37.5L1440 30V120H1392C1344 120 1248 120 1152 120C1056 120 960 120 864 120C768 120 672 120 576 120C480 120 384 120 288 120C192 120 96 120 48 120H0Z"
                             }, void 0, false, {
                                 fileName: "[project]/src/app/instructors/page.tsx",
-                                lineNumber: 46,
+                                lineNumber: 63,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/instructors/page.tsx",
-                            lineNumber: 45,
+                            lineNumber: 62,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/instructors/page.tsx",
-                        lineNumber: 44,
+                        lineNumber: 61,
                         columnNumber: 11
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/instructors/page.tsx",
-                lineNumber: 33,
+                lineNumber: 50,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -476,7 +491,7 @@ function Instructors() {
                                     children: "Teacher With Vision"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/instructors/page.tsx",
-                                    lineNumber: 53,
+                                    lineNumber: 70,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -484,13 +499,13 @@ function Instructors() {
                                     children: "Our Instructors"
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/instructors/page.tsx",
-                                    lineNumber: 54,
+                                    lineNumber: 71,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/instructors/page.tsx",
-                            lineNumber: 52,
+                            lineNumber: 69,
                             columnNumber: 13
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -499,23 +514,23 @@ function Instructors() {
                                 children: "At Data Pulse Infotech, our instructors don’t just impart knowledge—they ignite curiosity, inspire innovation, and empower learners to take control of their future."
                             }, void 0, false, {
                                 fileName: "[project]/src/app/instructors/page.tsx",
-                                lineNumber: 57,
+                                lineNumber: 74,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/instructors/page.tsx",
-                            lineNumber: 56,
+                            lineNumber: 73,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/instructors/page.tsx",
-                    lineNumber: 51,
+                    lineNumber: 68,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/app/instructors/page.tsx",
-                lineNumber: 50,
+                lineNumber: 67,
                 columnNumber: 9
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -524,44 +539,44 @@ function Instructors() {
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                         className: "bg-white p-4",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "grid md:grid-cols-12 pb-10  gap-20  container max-w-7xl mx-auto",
+                            className: "grid md:grid-cols-12 pb-10 mx-auto my-auto  gap-10  container max-w-7xl mx-auto",
                             children: instructors.map((instructor)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$instructors$2f$Insturctor$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {
                                     details: instructor
                                 }, instructor.id, false, {
                                     fileName: "[project]/src/app/instructors/page.tsx",
-                                    lineNumber: 66,
+                                    lineNumber: 83,
                                     columnNumber: 19
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/app/instructors/page.tsx",
-                            lineNumber: 64,
+                            lineNumber: 81,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/app/instructors/page.tsx",
-                        lineNumber: 63,
+                        lineNumber: 80,
                         columnNumber: 11
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$home$2f$footer$2f$Footer$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/src/app/instructors/page.tsx",
-                        lineNumber: 70,
+                        lineNumber: 87,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$layout$2f$home$2f$hero$2f$FloatingChatBot$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                         fileName: "[project]/src/app/instructors/page.tsx",
-                        lineNumber: 71,
+                        lineNumber: 88,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/instructors/page.tsx",
-                lineNumber: 62,
+                lineNumber: 79,
                 columnNumber: 9
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/instructors/page.tsx",
-        lineNumber: 31,
+        lineNumber: 48,
         columnNumber: 7
     }, this);
 }

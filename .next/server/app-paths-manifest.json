@@ -1,17 +1,11 @@
 {
   "/page": "app/page.js",
   "/favicon.ico/route": "app/favicon.ico/route.js",
-<<<<<<< HEAD
   "/courses/page": "app/courses/page.js",
+  "/getStarted/page": "app/getStarted/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/mentors/page": "app/mentors/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
   "/courses/[courseId]/page": "app/courses/[courseId]/page.js",
-  "/about/page": "app/about/page.js",
-  "/instructors/page": "app/instructors/page.js",
-  "/contact/page": "app/contact/page.js",
-=======
-  "/contact/page": "app/contact/page.js",
-  "/courses/page": "app/courses/page.js",
-  "/instructors/page": "app/instructors/page.js",
-  "/about/page": "app/about/page.js",
->>>>>>> 46912e2 (ade changes)
-  "/_not-found/page": "app/_not-found/page.js"
+  "/about/page": "app/about/page.js"
 }

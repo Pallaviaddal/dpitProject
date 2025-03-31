@@ -12,7 +12,7 @@ const AnimationContact = () => {
   const EmailSender = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    emailjs.sendForm('service_v257e7w', 'template_eltba09', e.target as HTMLFormElement, '5ISGpf489MjrKOJ6O')
+    emailjs.sendForm('service_rao5toe', 'template_eltba09', e.target as HTMLFormElement, '5ISGpf489MjrKOJ6O')
       .then(() => {
         console.log("Email sent successfully!");
         router.push('/contactEmail'); 

@@ -9,7 +9,7 @@
     "static/chunks/src_2429bd._.js",
     "static/chunks/node_modules_@headlessui_react_dist_dcb3a6._.js",
     "static/chunks/node_modules_@floating-ui_react_dist_c1a64d._.js",
-    "static/chunks/node_modules_f779e2._.js"
+    "static/chunks/node_modules_b486dc._.js"
   ],
   "source": "dynamic"
 });

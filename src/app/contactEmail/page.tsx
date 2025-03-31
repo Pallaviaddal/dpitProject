@@ -12,7 +12,7 @@ function page() {
                 <div className='flex justify-center py-10'>
                     <img
                         alt="DPI Logo"
-                        src="https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png"
+                        src="/assets/sliders/koti.jpg"
                         width={"300"} className=''
                     />
                 </div>

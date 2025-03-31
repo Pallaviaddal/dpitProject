@@ -787,6 +787,10 @@ body {
   margin-top: auto;
 }
 
+.mt-20 {
+  margin-top: 5rem;
+}
+
 .block {
   display: block;
 }
@@ -1280,13 +1284,6 @@ body {
   list-style-type: none;
 }
 
-<<<<<<< HEAD
-=======
-.grid-cols-12 {
-  grid-template-columns: repeat(12, minmax(0, 1fr));
-}
-
->>>>>>> 46912e2 (ade changes)
 .flex-row {
   flex-direction: row;
 }
@@ -1355,10 +1352,6 @@ body {
   gap: .5rem;
 }
 
-.gap-20 {
-  gap: 5rem;
-}
-
 .gap-3 {
   gap: .75rem;
 }
@@ -1425,6 +1418,10 @@ body {
   --tw-space-y-reverse: 0;
   margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
   margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}
+
+.justify-self-center {
+  justify-self: center;
 }
 
 .overflow-auto {
@@ -1496,14 +1493,11 @@ body {
   border-top-right-radius: 10px;
 }
 
-<<<<<<< HEAD
-=======
 .rounded-t-lg {
   border-top-left-radius: var(--radius);
   border-top-right-radius: var(--radius);
 }
 
->>>>>>> 46912e2 (ade changes)
 .rounded-tl-md {
   border-top-left-radius: calc(var(--radius)  - 2px);
 }
@@ -1777,8 +1771,23 @@ body {
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 
+.from-violet-700 {
+  --tw-gradient-from: #6d28d9 var(--tw-gradient-from-position);
+  --tw-gradient-to: #6d28d900 var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.via-lime-300 {
+  --tw-gradient-to: #bef26400 var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), #bef264 var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
 .to-transparent {
   --tw-gradient-to: transparent var(--tw-gradient-to-position);
+}
+
+.to-violet-700 {
+  --tw-gradient-to: #6d28d9 var(--tw-gradient-to-position);
 }
 
 .fill-current {
@@ -1831,10 +1840,6 @@ body {
 
 .p-\[1px\] {
   padding: 1px;
-}
-
-.p-8 {
-  padding: 2rem;
 }
 
 .px-1 {
@@ -1957,9 +1962,9 @@ body {
   padding-bottom: 1.5rem;
 }
 
-.py-8 {
-  padding-top: 2rem;
-  padding-bottom: 2rem;
+.px-20 {
+  padding-left: 5rem;
+  padding-right: 5rem;
 }
 
 .pb-10 {
@@ -2038,6 +2043,10 @@ body {
   padding-inline-start: 2.5rem;
 }
 
+.ps-2 {
+  padding-inline-start: .5rem;
+}
+
 .ps-3 {
   padding-inline-start: .75rem;
 }
@@ -2092,6 +2101,10 @@ body {
 
 .pt-8 {
   padding-top: 2rem;
+}
+
+.pe-20 {
+  padding-inline-end: 5rem;
 }
 
 .text-left {
@@ -2249,6 +2262,11 @@ body {
 
 .text-accent-foreground {
   color: hsl(var(--accent-foreground));
+}
+
+.text-blue-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 64 175 / var(--tw-text-opacity, 1));
 }
 
 .text-card-foreground {
@@ -3871,6 +3889,14 @@ Link:hover {
     margin-left: 1rem;
   }
 
+  .md\:mt-10 {
+    margin-top: 2.5rem;
+  }
+
+  .md\:mt-20 {
+    margin-top: 5rem;
+  }
+
   .md\:block {
     display: block;
   }
@@ -3911,6 +3937,10 @@ Link:hover {
     flex-direction: row;
   }
 
+  .md\:items-center {
+    align-items: center;
+  }
+
   .md\:justify-center {
     justify-content: center;
   }
@@ -3941,25 +3971,22 @@ Link:hover {
     padding-inline-end: 2.5rem;
   }
 
-  .md\:pe-48 {
-    padding-inline-end: 12rem;
+  .md\:pe-20 {
+    padding-inline-end: 5rem;
   }
 
   .md\:ps-10 {
     padding-inline-start: 2.5rem;
   }
 
-<<<<<<< HEAD
-=======
-  .md\:ps-20 {
-    padding-inline-start: 5rem;
-  }
-
   .md\:pt-10 {
     padding-top: 2.5rem;
   }
 
->>>>>>> 46912e2 (ade changes)
+  .md\:pe-2 {
+    padding-inline-end: .5rem;
+  }
+
   .md\:text-sm {
     font-size: .875rem;
     line-height: 1.25rem;
@@ -4002,11 +4029,6 @@ Link:hover {
     grid-column: span 9 / span 9;
   }
 
-  .lg\:my-0 {
-    margin-top: 0;
-    margin-bottom: 0;
-  }
-
   .lg\:ms-64 {
     margin-inline-start: 16rem;
   }
@@ -4023,13 +4045,6 @@ Link:hover {
     display: flex;
   }
 
-<<<<<<< HEAD
-=======
-  .lg\:w-2\/6 {
-    width: 33.3333%;
-  }
-
->>>>>>> 46912e2 (ade changes)
   .lg\:w-4\/6 {
     width: 66.6667%;
   }
@@ -4058,7 +4073,6 @@ Link:hover {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-<<<<<<< HEAD
   .lg\:flex-nowrap {
     flex-wrap: nowrap;
   }
@@ -4067,19 +4081,12 @@ Link:hover {
     align-items: flex-end;
   }
 
-=======
->>>>>>> 46912e2 (ade changes)
   .lg\:justify-center {
     justify-content: center;
   }
 
-<<<<<<< HEAD
   .lg\:gap-10 {
     gap: 2.5rem;
-=======
-  .lg\:justify-between {
-    justify-content: space-between;
->>>>>>> 46912e2 (ade changes)
   }
 
   .lg\:gap-12 {
@@ -4138,17 +4145,12 @@ Link:hover {
     padding-bottom: .75rem;
   }
 
-<<<<<<< HEAD
   .lg\:pb-24 {
     padding-bottom: 6rem;
   }
 
   .lg\:pe-20 {
     padding-inline-end: 5rem;
-=======
-  .lg\:ps-32 {
-    padding-inline-start: 8rem;
->>>>>>> 46912e2 (ade changes)
   }
 
   .lg\:text-4xl {
