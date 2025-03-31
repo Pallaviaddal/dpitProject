@@ -18,14 +18,14 @@ function EmailFunction() {
 
     return (
         <>
-            <div className="md:flex justify-center container max-w-7xl mx-auto  items-center">
+            <div className="md:flex justify-center container max-w-7xl mx-auto  mt-5 items-center">
                 <div className='md:pe-20 px-10'>
                     <img src="/assets/sliders/rigistration.jpg" alt="" className='border rounded-sm'/>
                 </div>
-                <div className="bg-white p-6 md:mt-20 rounded-lg shadow-xl md:w-96 md:pe-10">
+                <div className="bg-white p-6 md:mt-20 rounded-lg shadow-lg md:w-96">
                     <p className="text-gray-600 mt-2">Please complete your details below:</p>
 
-                    <form className="flex flex-col mt-4 md:pe-10" onSubmit={sendEmail}>
+                    <form className="flex flex-col mt-4" onSubmit={sendEmail}>
                         <label className="text-md font-bold">Name:</label>
                         <input type="text" name='name' placeholder="Enter your name" className="p-2 border rounded-md" required />
 

@@ -1297,10 +1297,6 @@ body {
   flex-wrap: wrap;
 }
 
-.place-items-center {
-  place-items: center;
-}
-
 .items-start {
   align-items: flex-start;
 }
@@ -3870,38 +3866,9 @@ Link:hover {
     grid-column: span 6 / span 6;
   }
 
-  .md\:m-auto {
-    margin: auto;
-  }
-
   .md\:mx-auto {
     margin-left: auto;
     margin-right: auto;
-  }
-
-  .md\:my-auto {
-    margin-top: auto;
-    margin-bottom: auto;
-  }
-
-  .md\:my-64 {
-    margin-top: 16rem;
-    margin-bottom: 16rem;
-  }
-
-  .md\:my-8 {
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-  }
-
-  .md\:my-80 {
-    margin-top: 20rem;
-    margin-bottom: 20rem;
-  }
-
-  .md\:my-96 {
-    margin-top: 24rem;
-    margin-bottom: 24rem;
   }
 
   .md\:ml-4 {
@@ -3950,14 +3917,6 @@ Link:hover {
 
   .md\:flex-row {
     flex-direction: row;
-  }
-
-  .md\:place-items-center {
-    place-items: center;
-  }
-
-  .md\:content-center {
-    align-content: center;
   }
 
   .md\:justify-center {
@@ -4011,10 +3970,6 @@ Link:hover {
     padding-top: 2.5rem;
   }
 
-  .md\:pe-0 {
-    padding-inline-end: 0;
-  }
-
   .md\:text-sm {
     font-size: .875rem;
     line-height: 1.25rem;
@@ -4055,11 +4010,6 @@ Link:hover {
 @media (width >= 1024px) {
   .lg\:col-span-9 {
     grid-column: span 9 / span 9;
-  }
-
-  .lg\:my-96 {
-    margin-top: 24rem;
-    margin-bottom: 24rem;
   }
 
   .lg\:ms-64 {
@@ -4207,20 +4157,6 @@ Link:hover {
   .lg\:text-xl {
     font-size: 1.25rem;
     line-height: 1.75rem;
-  }
-}
-
-@media (width >= 1280px) {
-  .xl\:my-96 {
-    margin-top: 24rem;
-    margin-bottom: 24rem;
-  }
-}
-
-@media (width >= 1536px) {
-  .\32 xl\:my-96 {
-    margin-top: 24rem;
-    margin-bottom: 24rem;
   }
 }
 
