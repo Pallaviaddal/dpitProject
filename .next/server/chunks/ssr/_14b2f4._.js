@@ -28,8 +28,8 @@ const navigation = [
         current: false
     },
     {
-        name: 'Instructors',
-        href: '/instructors',
+        name: 'Mentors',
+        href: '/mentors',
         current: false
     },
     {
@@ -62,7 +62,7 @@ function Hero() {
                                 href: "/",
                                 children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("img", {
                                     alt: "DPI Logo",
-                                    src: "https://res.cloudinary.com/diht3xqze/image/upload/v1740121472/logo-Photoroom_odsita.png",
+                                    src: "/assets/sliders/logo-Photoroom_odsita.png",
                                     width: "200",
                                     className: ""
                                 }, void 0, false, {
@@ -98,7 +98,7 @@ function Hero() {
                                                 columnNumber: 19
                                             }, this)),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                            href: "/get-started",
+                                            href: "/getStarted",
                                             className: " bg-orange-500 text-gray-900  hover:bg-teal-600 px-3 py-3 rounded-full lg:text-sm transition-colors duration-200",
                                             children: "START LEARNING"
                                         }, void 0, false, {
@@ -174,7 +174,7 @@ function Hero() {
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             className: "py-5 lg:py-0",
                             children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                href: "/get-started",
+                                href: "/getStarted",
                                 className: " bg-orange-500 mx-2 text-gray-900 hover:bg-teal-600 px-3 py-3 rounded-full transition-colors duration-200",
                                 children: "START LEARNING"
                             }, void 0, false, {

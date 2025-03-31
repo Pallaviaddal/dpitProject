@@ -44,6 +44,22 @@ const courseContent = [
             "Scalability & High Availability",
             "Security & Compliance"
         ]
+    },
+    {
+        id: "python",
+        title: "Python Full Stack",
+        topics: [
+            "Backend Development with Django or Flask",
+            "Frontend Development with React.js"
+        ]
+    },
+    {
+        id: "DataScience",
+        title: "Data Science Fundamentals",
+        topics: [
+            "Machine Learning & AI",
+            "Data Wrangling & Visualization"
+        ]
     }
 ];
 const CoursePage = ()=>{
@@ -57,7 +73,7 @@ const CoursePage = ()=>{
             children: "Course not found"
         }, void 0, false, {
             fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-            lineNumber: 30,
+            lineNumber: 41,
             columnNumber: 12
         }, this);
     }
@@ -69,7 +85,7 @@ const CoursePage = ()=>{
                 children: selectedCourse.title
             }, void 0, false, {
                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                lineNumber: 35,
+                lineNumber: 46,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -86,7 +102,7 @@ const CoursePage = ()=>{
                                         children: selectedCourse.title
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                        lineNumber: 44,
+                                        lineNumber: 55,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -97,13 +113,13 @@ const CoursePage = ()=>{
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                        lineNumber: 45,
+                                        lineNumber: 56,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                lineNumber: 43,
+                                lineNumber: 54,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -114,25 +130,25 @@ const CoursePage = ()=>{
                                         className: "ml-2"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                        lineNumber: 50,
+                                        lineNumber: 61,
                                         columnNumber: 23
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$react$2d$icons$2f$fa$2f$index$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["FaChevronDown"], {
                                         className: "ml-2"
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                        lineNumber: 50,
+                                        lineNumber: 61,
                                         columnNumber: 58
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                lineNumber: 48,
+                                lineNumber: 59,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                        lineNumber: 39,
+                        lineNumber: 50,
                         columnNumber: 9
                     }, this),
                     isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
@@ -152,18 +168,18 @@ const CoursePage = ()=>{
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                            lineNumber: 58,
+                                            lineNumber: 69,
                                             columnNumber: 35
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                    lineNumber: 57,
+                                    lineNumber: 68,
                                     columnNumber: 15
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                lineNumber: 56,
+                                lineNumber: 67,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -175,19 +191,19 @@ const CoursePage = ()=>{
                                                 className: "w-4 h-4 border-2 rounded-full mr-3"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                                lineNumber: 65,
+                                                lineNumber: 76,
                                                 columnNumber: 19
                                             }, this),
                                             topic
                                         ]
                                     }, idx, true, {
                                         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                        lineNumber: 64,
+                                        lineNumber: 75,
                                         columnNumber: 17
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                                lineNumber: 62,
+                                lineNumber: 73,
                                 columnNumber: 13
                             }, this)
                         ]
@@ -195,13 +211,13 @@ const CoursePage = ()=>{
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-                lineNumber: 38,
+                lineNumber: 49,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/app/courses/[courseId]/dropdown.tsx",
-        lineNumber: 34,
+        lineNumber: 45,
         columnNumber: 5
     }, this);
 };

@@ -8,7 +8,7 @@
 .bodyContainer {
   font-family: Roboto, sans-serif;
   background-color: #22323d;
-  background-image: url("https://cdn.pixabay.com/video/2023/07/21/172655-847860558_tiny.jpg");
+  background-image: url("/assets/sliders/bgmenter.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;

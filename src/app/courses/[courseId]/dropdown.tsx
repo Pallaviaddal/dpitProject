@@ -19,6 +19,17 @@ const courseContent = [
     title: "Introduction and Basics of Cloud",
     topics: ["Scalability & High Availability", "Security & Compliance"],
   },
+  {
+    id: "python",
+    title: "Python Full Stack",
+    topics: ["Backend Development with Django or Flask", "Frontend Development with React.js"],
+  },
+  {
+    id: "DataScience",
+    title: "Data Science Fundamentals",
+    topics: ["Machine Learning & AI", "Data Wrangling & Visualization"],
+  },
+  
 ];
 
 const CoursePage = () => {

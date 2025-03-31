@@ -55,7 +55,7 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 const courseData = {
     react: {
-        image: "https://5.imimg.com/data5/SELLER/Default/2023/7/322900116/XE/OI/SN/107827373/react-js-development-service.jpg",
+        image: "/assets/sliders/reactjsCourses.jpg",
         headLine: 'React Essentials',
         title: "Course Description",
         description: `React.js is a JavaScript library for building 
@@ -70,6 +70,7 @@ const courseData = {
         keyPoints: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "React Components"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -77,6 +78,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "React Hooks"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -84,6 +86,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "React Context"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -91,6 +94,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "React Router"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -98,6 +102,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "React Testing"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -117,7 +122,7 @@ const courseData = {
         mainContant: 'Course Content'
     },
     javascript: {
-        image: "https://www.inovex.de/wp-content/uploads/2020/10/Zeichenfla%CC%88che-1.png",
+        image: "/assets/sliders/javascriptcourses.png",
         headLine: 'Full Stack JavaScript Essentials',
         title: "Course Description",
         description: `JavaScript is a versatile, high-level programming language primarily used for web development. 
@@ -131,6 +136,7 @@ const courseData = {
         keyPoints: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Asynchronous JavaScript (Promises, Async/Await, Callbacks)"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -138,6 +144,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Closures & Scope"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -145,6 +152,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Prototype & Inheritance (OOP in JavaScript)"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -152,6 +160,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "ES6+ Features"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -159,6 +168,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Higher-Order Functions & Functional Programming"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -177,7 +187,7 @@ const courseData = {
         mainContant: 'Course Content'
     },
     cloud: {
-        image: "https://static.vecteezy.com/system/resources/previews/005/879/539/non_2x/cloud-computing-modern-flat-concept-for-web-banner-design-man-enters-password-and-login-to-access-cloud-storage-for-uploading-and-processing-files-illustration-with-isolated-people-scene-free-vector.jpg",
+        image: "/assets/sliders/cloudCourses.jpg",
         headLine: 'Cloud Architecture Essentials',
         title: "Course Description",
         description: `Cloud architecture is the design of computing systems in cloud environments, 
@@ -192,6 +202,7 @@ const courseData = {
         keyPoints: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Cloud Service Models (IaaS, PaaS, SaaS)"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -199,6 +210,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Cloud Deployment Models (Public, Private, Hybrid, Multi-Cloud)"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -206,6 +218,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Scalability & High Availability"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -213,6 +226,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Security & Compliance in the Cloud"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -220,6 +234,7 @@ const courseData = {
                     columnNumber: 17
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
                     children: "Serverless & Microservices Architecture"
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
@@ -235,6 +250,140 @@ const courseData = {
         courseDescription: `A cloud architecture course covers computing models, virtualization, storage, networking, and security. 
                             It includes IaaS, PaaS, SaaS, containerization, microservices, and automation. 
                             Hands-on labs with AWS, Azure, or Google Cloud teach scalability, high availability, and DevOps for modern cloud solutions.`,
+        mainContant: 'Course Content'
+    },
+    python: {
+        image: "/assets/sliders/pythonCourses.webp",
+        headLine: 'Full Stack Python Essentials',
+        description: `Full Stack Python development involves building both the front-end 
+        and back-end of web applications using Python-based technologies. It includes working with 
+        frameworks like Django or Flask for the back-end, handling databases with PostgreSQL or MongoDB, 
+        and creating interactive user interfaces with HTML, CSS, JavaScript, and frameworks like React or Vue.js. 
+        Developers manage server-side logic, APIs, authentication, and deployment using tools like Docker, AWS, and CI/CD pipelines. 
+        Full Stack Python developers need expertise in RESTful APIs, security, version control (Git), and agile methodologies. This role enables 
+        seamless integration between databases, business logic, 
+        and user experience for dynamic and scalable applications.`,
+        keyPointsHeading: 'Key Concepts Covered Include:',
+        title: "Course Description",
+        keyPoints: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Backend Development (Django/Flask)"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 100,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Frontend Development (HTML, CSS, JavaScript, React)"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 101,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Database Management (SQL & NoSQL)"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 102,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "RESTful APIs & Authentication"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 103,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Deployment & DevOps"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 104,
+                    columnNumber: 17
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+            lineNumber: 98,
+            columnNumber: 20
+        }, this),
+        courseDescription: `A Python Full Stack Development course covers front-end (HTML, CSS, JavaScript, React) 
+            and back-end (Python, Django/Flask, REST APIs, Databases) development. It includes database management (SQL & NoSQL), 
+            authentication, and deployment using Docker, AWS, and Git. The course equips learners with industry-relevant skills to build, 
+            deploy, and maintain dynamic web applications efficiently.`,
+        mainContant: 'Course Content'
+    },
+    DataScience: {
+        image: "/assets/sliders/datascienceCourses.webp",
+        headLine: 'Data Science Essentials',
+        title: "Course Description",
+        description: `Data Science is an interdisciplinary field that combines statistics, machine learning,
+            programming, and domain expertise to extract insights from data. It involves data collection, cleaning, 
+            analysis, visualization, and predictive modeling using tools like Python, R, SQL, and AI frameworks.
+            Key techniques include machine learning, deep learning, and natural language processing (NLP). 
+            Data scientists work with big data technologies (Hadoop, Spark) and deploy models using cloud platforms. 
+            Applications span healthcare, finance, marketing, and more, enabling data-driven decision-making. 
+            With increasing data availability, Data Science is essential for solving complex problems and optimizing business 
+            strategies through analytical insights and automation.`,
+        keyPointsHeading: 'Key Concepts Covered Include:',
+        keyPoints: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Data Wrangling & Preprocessing"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 128,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Machine Learning & AI"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 129,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Statistics & Probability"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 130,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Data Visualization & EDA"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 131,
+                    columnNumber: 17
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("li", {
+                    className: "py-2",
+                    children: "Big Data & Cloud Deployment"
+                }, void 0, false, {
+                    fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+                    lineNumber: 132,
+                    columnNumber: 17
+                }, this)
+            ]
+        }, void 0, true, {
+            fileName: "[project]/src/app/courses/[courseId]/page.tsx",
+            lineNumber: 126,
+            columnNumber: 20
+        }, this),
+        courseDescription: `Data Science is an interdisciplinary field that combines statistics, machine learning, 
+            and programming to extract insights from data. It involves data collection, cleaning, analysis, visualization, 
+            and predictive modeling using tools like Python, R, SQL, and AI frameworks. Data science is widely used in business, 
+            healthcare, finance, and technology to drive decision-making and automation.`,
         mainContant: 'Course Content'
     }
 };
@@ -255,12 +404,12 @@ function CoursePage({ params }) {
                         className: "h-5/6 w-3/6 shadow-lg shadow-blue-300/50"
                     }, void 0, false, {
                         fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                        lineNumber: 99,
+                        lineNumber: 156,
                         columnNumber: 17
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                    lineNumber: 98,
+                    lineNumber: 155,
                     columnNumber: 13
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -274,7 +423,7 @@ function CoursePage({ params }) {
                                     children: course.headLine
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                    lineNumber: 103,
+                                    lineNumber: 160,
                                     columnNumber: 21
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -282,13 +431,13 @@ function CoursePage({ params }) {
                                     children: course.description
                                 }, void 0, false, {
                                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                    lineNumber: 104,
+                                    lineNumber: 161,
                                     columnNumber: 21
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                            lineNumber: 102,
+                            lineNumber: 159,
                             columnNumber: 17
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -306,7 +455,7 @@ function CoursePage({ params }) {
                                                     children: course.keyPointsHeading
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                                    lineNumber: 110,
+                                                    lineNumber: 167,
                                                     columnNumber: 33
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -316,23 +465,23 @@ function CoursePage({ params }) {
                                                         children: course.keyPoints
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                                        lineNumber: 112,
+                                                        lineNumber: 169,
                                                         columnNumber: 37
                                                     }, this)
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                                    lineNumber: 111,
+                                                    lineNumber: 168,
                                                     columnNumber: 33
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                            lineNumber: 109,
+                                            lineNumber: 166,
                                             columnNumber: 29
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                        lineNumber: 108,
+                                        lineNumber: 165,
                                         columnNumber: 25
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -345,7 +494,7 @@ function CoursePage({ params }) {
                                                     children: "Course Details"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                                    lineNumber: 118,
+                                                    lineNumber: 175,
                                                     columnNumber: 33
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -353,46 +502,46 @@ function CoursePage({ params }) {
                                                     children: course.courseDescription
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                                    lineNumber: 119,
+                                                    lineNumber: 176,
                                                     columnNumber: 33
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                            lineNumber: 117,
+                                            lineNumber: 174,
                                             columnNumber: 29
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                        lineNumber: 116,
+                                        lineNumber: 173,
                                         columnNumber: 25
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                                lineNumber: 107,
+                                lineNumber: 164,
                                 columnNumber: 21
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                            lineNumber: 106,
+                            lineNumber: 163,
                             columnNumber: 17
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                    lineNumber: 101,
+                    lineNumber: 158,
                     columnNumber: 13
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$app$2f$courses$2f5b$courseId$5d2f$dropdown$2e$tsx__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                     fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-                    lineNumber: 125,
+                    lineNumber: 182,
                     columnNumber: 13
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/app/courses/[courseId]/page.tsx",
-            lineNumber: 97,
+            lineNumber: 154,
             columnNumber: 9
         }, this)
     }, void 0, false);

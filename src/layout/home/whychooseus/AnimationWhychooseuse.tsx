@@ -18,9 +18,9 @@ const AnimationWhychooseuse = () => {
             <h2 className="text-lg font-medium text-muted-foreground">Features of Our Courses</h2>
             <h3 className="text-4xl font-bold tracking-tight">Why Choose Us?</h3>
             <p className="text-lg text-muted-foreground">
-            At DataPulse Info Tech, we are committed to providing top-tier software education, 
-            ensuring that every student gains the skills needed to excel in the tech industry. 
-            Here’s why thousands of learners trust us:
+              At DataPulse Info Tech, we are committed to providing top-tier software education, 
+              ensuring that every student gains the skills needed to excel in the tech industry. 
+              Here’s why thousands of learners trust us:
             </p>
           </div>
     </motion.div>

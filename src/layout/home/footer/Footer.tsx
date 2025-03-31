@@ -6,6 +6,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/comp
 import { Instagram, Linkedin, Send, Twitter,PhoneCall, Youtube } from "lucide-react";
 import Link from "next/link";
 import Community from "../community/Community";
+import emailjs from '@emailjs/browser'
 
 import { Button, Input } from "@headlessui/react";
 
@@ -18,11 +19,25 @@ const Footer = () => {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/; // Basic email validation
         return emailRegex.test(email);
     }
-
+    
+    const [loading,setLoding] = useState(false)
+    const headleSubmit = () => {
+        if (loading === false){
+            alert('Form Submited Successfully🎉')
+            setLoding(true)
+        }
+    }
+    const sendEmail = (e: React.FormEvent<HTMLFormElement>) => {
+        e.preventDefault()
+        emailjs.sendForm('service_rao5toe', 'template_hlvyn1f', e.currentTarget, '5ISGpf489MjrKOJ6O');
+    }
 
     const handleEmailChange = (e: { target: { value: SetStateAction<string>; }; }) => {
         setEmail(e.target.value);
         setMessage(""); // Clear previous messages
+    };
+    const handleCloseChat = () => {
+      setShowPopup(false);
     };
 
     const handleSubscribe = (e: { preventDefault: () => void; }) => {
@@ -75,42 +90,44 @@ const Footer = () => {
                 </Button>
             </form>
             {showPopup && (
-                <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center">
-                    <div className="bg-white p-6 rounded-lg shadow-lg w-96">
-                        <div className="flex justify-between items-center">
-                            <h3 className="text-lg font-bold">🎉 Subscription Successful!</h3>
-                            <button onClick={() => setShowPopup(false)} className="text-gray-500 hover:text-black">
-                                ✖
-                            </button>
-                        </div>
-                        <p className="text-gray-600 mt-2">Please complete your details below:</p>
-                        <form className="flex flex-col mt-4">
-                            <label className="text-md font-bold">Name:</label>
-                            <input type="text" placeholder="Enter your name" className="p-2 border rounded-md" required />
-
-                            <label className="text-md mt-2 font-bold">Phone:</label>
-                            <input type="tel" placeholder="Enter your phone" className="p-2 mb-2 border rounded-md" required  pattern="[0-9]{10}"/>
-
-                            <label className="text-md mt-2 font-bold">Email:</label>
-                            <input type="email" value={email} className="p-2 border rounded-md bg-gray-100" disabled />
-
-                            <label className="text-md mt-2 font-bold">Education Status:</label>
-                            <input type="text" placeholder="Enter your education status" className="p-2 border rounded-md" required />
-
-                            <label className="text-md mt-2 font-bold">Select Course:</label>
-                            <select className="p-2 border rounded-md mt-2" required>
-                                <option value="Python">Python</option>
-                                <option value="Web Development">Web Development</option>
-                                <option value="Digital Marketing">Digital Marketing</option>
-                                <option value="Data Engineering">Data Engineering</option>
-                            </select>
-
-                            <button type="submit" className="bg-orange-500 text-white p-2 rounded-md mt-4 hover:bg-teal-600">
-                                Submit
-                            </button>
-                        </form>
+                 <div className="fixed inset-0 bg-black bg-opacity-50 flex justify-center items-center">
+                 <div className="bg-white p-6 rounded-lg shadow-lg w-96">
+                    <div className="flex justify-between">
+                      <p className="text-gray-600">Please complete your details below:</p>
+                      <button onClick={handleCloseChat} className="text-gray-500 text-xl hover:text-black">
+                        ✖
+                      </button>
                     </div>
-                </div>
+                     <form className="flex flex-col mt-4" onSubmit={sendEmail}>
+                         <label className="text-md font-bold">Name:</label>
+                         <input type="text" name='name' placeholder="Enter your name" className="p-2 border rounded-md" required />
+ 
+                         <label className="text-md mt-2 font-bold">Phone:</label>
+                         <input type="tel" name='phone' placeholder="Enter your phone" className="p-2 mb-2 border rounded-md" required pattern="[0-9]{10}" />
+                         
+                         <label htmlFor="email" className="text-md mt-2 font-bold">email:</label>
+                         <input type="email" id="email" name='email' value={email} placeholder="Enter your email" className="p-2 mb-2 border rounded-md" disabled  />
+ 
+                         <label className="text-md mt-2 font-bold">Education Status:</label>
+                         <input type="text" name='estatus' placeholder="Enter your education status" className="p-2 border rounded-md" required />
+ 
+                         <label className="text-md mt-2 font-bold">Select Course:</label>
+                         <select name='courses' className="p-2 border rounded-md mt-2" required>
+                             <option value="Python">Python</option>
+                             <option value="Web Development">Web Development</option>
+                             <option value="Digital Marketing">Digital Marketing</option>
+                             <option value="Data Engineering">Data Engineering</option>
+                         </select>
+ 
+                         <div className="">
+                          <button type="submit" onClick={headleSubmit} className="bg-orange-500 text-white p-2 rounded-md mt-4 hover:bg-teal-600">
+                              Submit
+                          </button>
+                          
+                         </div>
+                     </form>
+                 </div>
+             </div>
             )}
             <div className="absolute -right-4 top-0 h-24 w-24 rounded-full bg-primary/10 blur-2xl" />
           </div>
@@ -140,9 +157,10 @@ const Footer = () => {
                 500060
               </p>
               <p>
-                Phone: <a href="tel:+918309048425" className=" text-gray-900">+91 8309048425 </a>
+                Phone: <a href="tel:+918688503209" className=" text-gray-900">+91 8688503209 </a>
               </p>
               <p>
+
                 Email: <a href="mailto:info@datapulseinfotech.com" className=" text-gray-900"
                 >info@datapulseinfotech.com</a>
               </p>
@@ -223,7 +241,7 @@ const Footer = () => {
           <p className="text-sm text-muted-foreground">
             Copyright ©2025 Datapulseinfotech. All rights reserved.
           </p>
-          <p className="text-sm text-muted-foreground"> Incubated By DRECON</p>
+          <p className="text-sm text-muted-foreground"> Incubated By <Link href='https://drecon.io' className="text-blue-800 hover:underline hover:underline-offset-4">DRECON</Link></p>
         </div>
       </div>
     </footer>
