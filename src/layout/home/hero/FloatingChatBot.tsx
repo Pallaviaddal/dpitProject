@@ -33,12 +33,16 @@ const prompts = {
       <br />
       - <Link href="/courses/python" className="text-teal-500 hover:text-blue-500">Python</Link>
       <br />
-      - <Link href="/courses/web-development" className="text-teal-500 hover:text-blue-500">Web Development</Link>
+      - <Link href="/courses/javascript" className="text-teal-500 hover:text-blue-500">Java Script</Link>
       <br />
-      - <Link href="/courses/data-science" className="text-teal-500 hover:text-blue-500">Data Science</Link>
+      - <Link href="/courses/DataScience" className="text-teal-500 hover:text-blue-500">Data Science</Link>
+      <br />
+      - <Link href="/courses/cloud" className="text-teal-500 hover:text-blue-500">Cloud Architecture</Link>
+      <br />
+      - <Link href="/courses/react" className="text-teal-500 hover:text-blue-500">React js</Link>
     </span>
   ),
-  instructor: "Python (Rajashekar)\nWeb Development (Banesh)\nData Science (Rajashekar)"
+  instructor: "Python (Rajashekar)\nJava Script (Banesh)\nData Science (Rajashekar)\nReact js (Manideep)\nCloud Architecture (Rajashekar)"
 };
 
 function FloatingChatBot() {
@@ -112,7 +116,7 @@ function FloatingChatBot() {
           <div className="bg-white p-6 rounded-lg shadow-lg w-96">
             
             <div className="flex justify-between items-center">
-              <h3 className="text-lg font-bold">💬 AI Chat Assistant</h3>
+              <h3 className="text-lg font-bold">💬 Data Pluse Assistance</h3>
               <button onClick={handleCloseChat} className="text-gray-500 hover:text-black">
                 ✖
               </button>
@@ -152,11 +156,11 @@ function FloatingChatBot() {
               <Button variant="outline" size="sm" onClick={() => setMessages([...messages, { type: 'user', text: 'features' }, { type: 'bot', text: prompts.features }])}>
                 Features
               </Button>
-              <Button variant="outline" size="sm" onClick={() => setMessages([...messages, { type: 'user', text: 'contact' }, { type: 'bot', text: prompts.contact }])}>
-                Contact
+              <Button variant="outline" size="sm" >
+                <Link href={'/contact'}>Contact</Link>  
               </Button>
               <Button  variant="outline" size="sm" >
-                <Link href={'https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy'}>whatsapp</Link>
+                <Link href={'https://chat.whatsapp.com/HQy3xVIeHnf4VXyJMXbzhy'}>Other</Link>
               </Button>
             </div>
             <form onSubmit={handleSubmit} className="flex gap-2 mt-4">
