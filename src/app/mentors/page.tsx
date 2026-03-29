@@ -84,7 +84,7 @@ export default function Instructors() {
         </div>
         <div className="bg-white">
           <div className="bg-white p-4">
-            <div className="grid md:grid-cols-12 pb-10 mx-auto my-auto  gap-10  container max-w-7xl mx-auto">
+            <div className="grid md:grid-cols-12 pb-10 mx-auto my-auto  gap-10  container max-w-7xl">
               {instructors.map((instructor) => (
                   <Instructor key={instructor.id} details={instructor}/>
               ))}

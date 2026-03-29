@@ -161,7 +161,7 @@ export default function CoursePage({ params }: { params: { courseId: string } })
                     <p className="mt-4 text-center text-justify text-gray-900">{course.description}</p>
                 </div>
                 <div className="mt-10">
-                    <div className=" flex justify-center lg:space-x-8 grid gap-4 sm:grid-cols-1 lg:grid-cols-2">
+                    <div className="flex justify-center lg:space-x-8 grid gap-4 sm:grid-cols-1 lg:grid-cols-2">
                         <div className="bg-white flex w-80 justify-center shadow rounded-lg lg:ms-64">
                             <div className="p-6">
                                 <h2 className="text-lg font-semibold text-gray-900">{course.keyPointsHeading}</h2>
